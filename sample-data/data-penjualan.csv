@@ -1,0 +1,481 @@
+Tanggal,Produk,Kategori,Wilayah,Channel,Jumlah,Harga_Satuan,Diskon_Persen,Total_Penjualan
+2026-01-04,Kaos Polos Katun,Fashion,Bandung,Instagram,2,75000,0,150000
+2026-01-04,Earphone Bluetooth,Elektronik,Bandung,Marketplace,1,180000,15,153000
+2026-01-04,Lampu LED Meja,Elektronik,Jakarta,Instagram,3,95000,0,285000
+2026-01-05,Power Bank 10000mAh,Elektronik,Jakarta,Marketplace,3,165000,10,445500
+2026-01-05,Botol Minum Stainless,Rumah Tangga,Bali,Marketplace,5,68000,20,272000
+2026-01-05,Jaket Hoodie,Fashion,Surabaya,Instagram,3,220000,0,660000
+2026-01-07,Botol Minum Stainless,Rumah Tangga,Medan,Instagram,1,68000,5,64600
+2026-01-08,Diffuser Aroma,Rumah Tangga,Jakarta,Marketplace,2,140000,0,280000
+2026-01-08,Sepatu Sneakers,Fashion,Yogyakarta,Instagram,4,350000,0,1400000
+2026-01-09,Madu Hutan 500ml,Makanan & Minuman,Bali,Offline Store,1,120000,0,120000
+2026-01-09,Sepatu Sneakers,Fashion,Bandung,Marketplace,4,350000,0,1400000
+2026-01-11,Botol Minum Stainless,Rumah Tangga,Bandung,Marketplace,3,68000,10,183600
+2026-01-13,Madu Hutan 500ml,Makanan & Minuman,Medan,Website,4,120000,0,480000
+2026-01-13,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Marketplace,1,85000,5,80750
+2026-01-14,Earphone Bluetooth,Elektronik,Surabaya,Website,1,180000,10,162000
+2026-01-16,Kaos Polos Katun,Fashion,Yogyakarta,Website,1,75000,0,75000
+2026-01-19,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Marketplace,2,120000,10,216000
+2026-01-19,Set Panci 3pcs,Rumah Tangga,Jakarta,Instagram,1,310000,0,310000
+2026-01-20,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,3,45000,0,135000
+2026-01-21,Kaos Polos Katun,Fashion,Yogyakarta,Website,4,75000,5,285000
+2026-01-23,Diffuser Aroma,Rumah Tangga,Medan,Marketplace,2,140000,0,280000
+2026-01-23,Earphone Bluetooth,Elektronik,Bandung,Offline Store,2,180000,15,306000
+2026-01-24,Botol Minum Stainless,Rumah Tangga,Bandung,Marketplace,5,68000,15,289000
+2026-01-26,Set Panci 3pcs,Rumah Tangga,Jakarta,Marketplace,10,310000,20,2480000
+2026-01-26,Lampu LED Meja,Elektronik,Jakarta,Offline Store,1,95000,20,76000
+2026-01-26,Sepatu Sneakers,Fashion,Yogyakarta,Website,1,350000,0,350000
+2026-01-26,Jaket Hoodie,Fashion,Yogyakarta,Offline Store,8,220000,20,1408000
+2026-01-26,Set Panci 3pcs,Rumah Tangga,Bali,Website,6,310000,0,1860000
+2026-01-27,Botol Minum Stainless,Rumah Tangga,Bali,Offline Store,2,68000,10,122400
+2026-01-27,Teh Hijau Premium,Makanan & Minuman,Medan,Marketplace,2,45000,15,76500
+2026-01-29,Kaos Polos Katun,Fashion,Surabaya,Offline Store,5,75000,20,300000
+2026-01-29,Jaket Hoodie,Fashion,Bandung,Website,2,220000,5,418000
+2026-01-29,Madu Hutan 500ml,Makanan & Minuman,Bandung,Instagram,2,120000,0,240000
+2026-01-30,Kaos Polos Katun,Fashion,Jakarta,Offline Store,5,75000,0,375000
+2026-01-30,Lampu LED Meja,Elektronik,Jakarta,Marketplace,1,95000,0,95000
+2026-01-31,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,2,120000,5,228000
+2026-02-01,Kaos Polos Katun,Fashion,Yogyakarta,Marketplace,5,75000,5,356250
+2026-02-02,Earphone Bluetooth,Elektronik,Medan,Offline Store,2,180000,10,324000
+2026-02-03,Earphone Bluetooth,Elektronik,Bali,Marketplace,2,180000,10,324000
+2026-02-04,Kaos Polos Katun,Fashion,Surabaya,Offline Store,4,75000,0,300000
+2026-02-04,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Marketplace,3,45000,5,128250
+2026-02-05,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Marketplace,3,85000,20,204000
+2026-02-05,Lampu LED Meja,Elektronik,Bali,Offline Store,4,95000,0,380000
+2026-02-05,Lampu LED Meja,Elektronik,Bandung,Instagram,1,95000,0,95000
+2026-02-05,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Website,4,120000,0,480000
+2026-02-05,Power Bank 10000mAh,Elektronik,Bandung,Website,1,165000,5,156750
+2026-02-06,Diffuser Aroma,Rumah Tangga,Jakarta,Marketplace,3,140000,0,420000
+2026-02-06,Earphone Bluetooth,Elektronik,Medan,Marketplace,5,180000,0,900000
+2026-02-07,Teh Hijau Premium,Makanan & Minuman,Jakarta,Website,2,45000,0,90000
+2026-02-07,Earphone Bluetooth,Elektronik,Yogyakarta,Instagram,2,180000,20,288000
+2026-02-07,Kaos Polos Katun,Fashion,Bali,Website,5,75000,10,337500
+2026-02-09,Diffuser Aroma,Rumah Tangga,Surabaya,Instagram,1,140000,0,140000
+2026-02-09,Botol Minum Stainless,Rumah Tangga,Medan,Instagram,1,68000,0,68000
+2026-02-10,Earphone Bluetooth,Elektronik,Bandung,Instagram,3,180000,20,432000
+2026-02-12,Jaket Hoodie,Fashion,Bali,Website,1,220000,15,187000
+2026-02-14,Earphone Bluetooth,Elektronik,Bandung,Offline Store,3,180000,0,540000
+2026-02-16,Kopi Arabika 250g,Makanan & Minuman,Bali,Website,5,85000,0,425000
+2026-02-16,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,1,45000,0,45000
+2026-02-16,Lampu LED Meja,Elektronik,Medan,Website,2,95000,0,190000
+2026-02-17,Earphone Bluetooth,Elektronik,Surabaya,Instagram,1,180000,20,144000
+2026-02-17,Kaos Polos Katun,Fashion,Bandung,Website,3,75000,0,225000
+2026-02-17,Earphone Bluetooth,Elektronik,Medan,Marketplace,2,180000,10,324000
+2026-02-20,Diffuser Aroma,Rumah Tangga,Bali,Website,1,140000,15,119000
+2026-02-21,Kaos Polos Katun,Fashion,Bandung,Instagram,1,75000,0,75000
+2026-02-22,Diffuser Aroma,Rumah Tangga,Bali,Marketplace,4,140000,20,448000
+2026-02-22,Sepatu Sneakers,Fashion,Yogyakarta,Website,10,350000,0,3500000
+2026-02-22,Kopi Arabika 250g,Makanan & Minuman,Jakarta,Instagram,1,85000,10,76500
+2026-02-23,Madu Hutan 500ml,Makanan & Minuman,Bali,Website,1,120000,0,120000
+2026-02-23,Madu Hutan 500ml,Makanan & Minuman,Medan,Instagram,2,120000,15,204000
+2026-02-24,Earphone Bluetooth,Elektronik,Bali,Offline Store,1,180000,20,144000
+2026-02-24,Earphone Bluetooth,Elektronik,Medan,Website,8,180000,15,1224000
+2026-02-24,Kaos Polos Katun,Fashion,Yogyakarta,Instagram,2,75000,0,150000
+2026-02-24,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Website,1,85000,0,85000
+2026-02-25,Kaos Polos Katun,Fashion,Bandung,Marketplace,3,75000,0,225000
+2026-02-26,Jaket Hoodie,Fashion,Jakarta,Website,1,220000,0,220000
+2026-02-27,Teh Hijau Premium,Makanan & Minuman,Bandung,Marketplace,8,45000,15,306000
+2026-02-28,Power Bank 10000mAh,Elektronik,Bandung,Offline Store,8,165000,0,1320000
+2026-02-28,Botol Minum Stainless,Rumah Tangga,Bandung,Marketplace,1,68000,10,61200
+2026-03-01,Teh Hijau Premium,Makanan & Minuman,Bandung,Offline Store,1,45000,10,40500
+2026-03-01,Diffuser Aroma,Rumah Tangga,Surabaya,Offline Store,1,140000,0,140000
+2026-03-02,Lampu LED Meja,Elektronik,Yogyakarta,Website,4,95000,10,342000
+2026-03-02,Set Panci 3pcs,Rumah Tangga,Surabaya,Website,6,310000,0,1860000
+2026-03-03,Diffuser Aroma,Rumah Tangga,Bali,Website,1,140000,0,140000
+2026-03-04,Power Bank 10000mAh,Elektronik,Bali,Marketplace,1,165000,0,165000
+2026-03-04,Earphone Bluetooth,Elektronik,Medan,Marketplace,2,180000,15,306000
+2026-03-05,Diffuser Aroma,Rumah Tangga,Surabaya,Offline Store,6,140000,10,756000
+2026-03-06,Sepatu Sneakers,Fashion,Medan,Instagram,3,350000,5,997500
+2026-03-06,Set Panci 3pcs,Rumah Tangga,Jakarta,Website,2,310000,10,558000
+2026-03-07,Lampu LED Meja,Elektronik,Bandung,Offline Store,3,95000,0,285000
+2026-03-08,Lampu LED Meja,Elektronik,Yogyakarta,Instagram,1,95000,10,85500
+2026-03-08,Sepatu Sneakers,Fashion,Surabaya,Website,2,350000,0,700000
+2026-03-09,Set Panci 3pcs,Rumah Tangga,Surabaya,Marketplace,3,310000,5,883500
+2026-03-10,Power Bank 10000mAh,Elektronik,Yogyakarta,Instagram,3,165000,10,445500
+2026-03-11,Power Bank 10000mAh,Elektronik,Medan,Instagram,1,165000,0,165000
+2026-03-11,Teh Hijau Premium,Makanan & Minuman,Jakarta,Instagram,4,45000,5,171000
+2026-03-12,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Marketplace,1,120000,20,96000
+2026-03-12,Lampu LED Meja,Elektronik,Bali,Offline Store,1,95000,0,95000
+2026-03-12,Teh Hijau Premium,Makanan & Minuman,Bandung,Website,3,45000,10,121500
+2026-03-12,Kopi Arabika 250g,Makanan & Minuman,Medan,Offline Store,8,85000,0,680000
+2026-03-14,Teh Hijau Premium,Makanan & Minuman,Surabaya,Instagram,1,45000,20,36000
+2026-03-15,Jaket Hoodie,Fashion,Surabaya,Website,2,220000,10,396000
+2026-03-15,Botol Minum Stainless,Rumah Tangga,Jakarta,Website,3,68000,5,193800
+2026-03-17,Botol Minum Stainless,Rumah Tangga,Bandung,Website,1,68000,20,54400
+2026-03-17,Set Panci 3pcs,Rumah Tangga,Bali,Marketplace,1,310000,10,279000
+2026-03-18,Power Bank 10000mAh,Elektronik,Surabaya,Offline Store,2,165000,0,330000
+2026-03-19,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Website,5,120000,0,600000
+2026-03-19,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Marketplace,1,85000,5,80750
+2026-03-20,Sepatu Sneakers,Fashion,Yogyakarta,Marketplace,4,350000,10,1260000
+2026-03-21,Kaos Polos Katun,Fashion,Yogyakarta,Marketplace,1,75000,0,75000
+2026-03-21,Set Panci 3pcs,Rumah Tangga,Jakarta,Instagram,2,310000,20,496000
+2026-03-21,Jaket Hoodie,Fashion,Jakarta,Marketplace,1,220000,15,187000
+2026-03-22,Diffuser Aroma,Rumah Tangga,Bali,Website,4,140000,15,476000
+2026-03-23,Diffuser Aroma,Rumah Tangga,Surabaya,Website,5,140000,5,665000
+2026-03-23,Jaket Hoodie,Fashion,Medan,Marketplace,3,220000,10,594000
+2026-03-24,Diffuser Aroma,Rumah Tangga,Medan,Marketplace,2,140000,15,238000
+2026-03-24,Kaos Polos Katun,Fashion,Surabaya,Marketplace,5,75000,0,375000
+2026-03-25,Sepatu Sneakers,Fashion,Surabaya,Marketplace,2,350000,15,595000
+2026-03-25,Jaket Hoodie,Fashion,Surabaya,Offline Store,1,220000,0,220000
+2026-03-26,Power Bank 10000mAh,Elektronik,Yogyakarta,Marketplace,6,165000,10,891000
+2026-03-26,Jaket Hoodie,Fashion,Surabaya,Instagram,6,220000,5,1254000
+2026-03-26,Madu Hutan 500ml,Makanan & Minuman,Bandung,Instagram,2,120000,15,204000
+2026-03-27,Diffuser Aroma,Rumah Tangga,Jakarta,Instagram,1,140000,0,140000
+2026-03-28,Set Panci 3pcs,Rumah Tangga,Bali,Instagram,1,310000,10,279000
+2026-03-30,Diffuser Aroma,Rumah Tangga,Bali,Instagram,2,140000,0,280000
+2026-03-31,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Website,3,45000,5,128250
+2026-03-31,Kaos Polos Katun,Fashion,Surabaya,Instagram,1,75000,10,67500
+2026-03-31,Madu Hutan 500ml,Makanan & Minuman,Bandung,Instagram,2,120000,15,204000
+2026-03-31,Earphone Bluetooth,Elektronik,Jakarta,Offline Store,6,180000,0,1080000
+2026-03-31,Botol Minum Stainless,Rumah Tangga,Medan,Instagram,5,68000,5,323000
+2026-04-02,Teh Hijau Premium,Makanan & Minuman,Bandung,Website,6,45000,10,243000
+2026-04-02,Sepatu Sneakers,Fashion,Yogyakarta,Website,1,350000,0,350000
+2026-04-03,Diffuser Aroma,Rumah Tangga,Bandung,Offline Store,4,140000,20,448000
+2026-04-05,Kopi Arabika 250g,Makanan & Minuman,Medan,Marketplace,1,85000,20,68000
+2026-04-06,Earphone Bluetooth,Elektronik,Yogyakarta,Offline Store,2,180000,10,324000
+2026-04-08,Botol Minum Stainless,Rumah Tangga,Jakarta,Instagram,2,68000,0,136000
+2026-04-08,Madu Hutan 500ml,Makanan & Minuman,Medan,Offline Store,2,120000,10,216000
+2026-04-08,Kopi Arabika 250g,Makanan & Minuman,Bandung,Offline Store,2,85000,5,161500
+2026-04-09,Kaos Polos Katun,Fashion,Medan,Website,2,75000,0,150000
+2026-04-09,Kaos Polos Katun,Fashion,Bali,Instagram,4,75000,0,300000
+2026-04-09,Botol Minum Stainless,Rumah Tangga,Surabaya,Instagram,2,68000,20,108800
+2026-04-14,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Instagram,4,85000,0,340000
+2026-04-14,Lampu LED Meja,Elektronik,Bali,Instagram,1,95000,10,85500
+2026-04-15,Set Panci 3pcs,Rumah Tangga,Surabaya,Offline Store,4,310000,0,1240000
+2026-04-15,Earphone Bluetooth,Elektronik,Medan,Marketplace,2,180000,10,324000
+2026-04-15,Sepatu Sneakers,Fashion,Surabaya,Marketplace,3,350000,5,997500
+2026-04-16,Lampu LED Meja,Elektronik,Jakarta,Offline Store,2,95000,5,180500
+2026-04-17,Set Panci 3pcs,Rumah Tangga,Jakarta,Website,1,310000,15,263500
+2026-04-18,Set Panci 3pcs,Rumah Tangga,Surabaya,Offline Store,1,310000,0,310000
+2026-04-18,Earphone Bluetooth,Elektronik,Bali,Instagram,4,180000,10,648000
+2026-04-19,Set Panci 3pcs,Rumah Tangga,Medan,Website,2,310000,15,527000
+2026-04-19,Power Bank 10000mAh,Elektronik,Medan,Instagram,2,165000,20,264000
+2026-04-19,Kaos Polos Katun,Fashion,Bali,Offline Store,8,75000,0,600000
+2026-04-20,Lampu LED Meja,Elektronik,Yogyakarta,Offline Store,1,95000,10,85500
+2026-04-20,Sepatu Sneakers,Fashion,Bandung,Website,8,350000,5,2660000
+2026-04-21,Madu Hutan 500ml,Makanan & Minuman,Yogyakarta,Offline Store,2,120000,15,204000
+2026-04-23,Power Bank 10000mAh,Elektronik,Jakarta,Website,3,165000,20,396000
+2026-04-23,Set Panci 3pcs,Rumah Tangga,Bali,Website,1,310000,0,310000
+2026-04-23,Madu Hutan 500ml,Makanan & Minuman,Bali,Instagram,2,120000,5,228000
+2026-04-24,Sepatu Sneakers,Fashion,Yogyakarta,Marketplace,4,350000,0,1400000
+2026-04-25,Kopi Arabika 250g,Makanan & Minuman,Medan,Offline Store,4,85000,0,340000
+2026-04-26,Teh Hijau Premium,Makanan & Minuman,Bali,Website,2,45000,0,90000
+2026-04-26,Jaket Hoodie,Fashion,Jakarta,Marketplace,3,220000,20,528000
+2026-04-27,Kaos Polos Katun,Fashion,Medan,Instagram,1,75000,0,75000
+2026-04-27,Sepatu Sneakers,Fashion,Medan,Website,3,350000,5,997500
+2026-04-28,Set Panci 3pcs,Rumah Tangga,Yogyakarta,Marketplace,5,310000,10,1395000
+2026-04-29,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Offline Store,2,45000,20,72000
+2026-04-30,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,2,45000,5,85500
+2026-04-30,Jaket Hoodie,Fashion,Yogyakarta,Website,4,220000,15,748000
+2026-04-30,Earphone Bluetooth,Elektronik,Medan,Offline Store,1,180000,15,153000
+2026-05-01,Earphone Bluetooth,Elektronik,Bandung,Marketplace,1,180000,10,162000
+2026-05-02,Madu Hutan 500ml,Makanan & Minuman,Bandung,Offline Store,2,120000,5,228000
+2026-05-03,Madu Hutan 500ml,Makanan & Minuman,Yogyakarta,Website,2,120000,0,240000
+2026-05-03,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Offline Store,3,120000,0,360000
+2026-05-04,Diffuser Aroma,Rumah Tangga,Bandung,Offline Store,2,140000,10,252000
+2026-05-04,Kaos Polos Katun,Fashion,Jakarta,Instagram,3,75000,0,225000
+2026-05-05,Power Bank 10000mAh,Elektronik,Jakarta,Marketplace,5,165000,0,825000
+2026-05-05,Diffuser Aroma,Rumah Tangga,Medan,Website,3,140000,0,420000
+2026-05-06,Teh Hijau Premium,Makanan & Minuman,Bandung,Offline Store,1,45000,5,42750
+2026-05-06,Diffuser Aroma,Rumah Tangga,Bandung,Website,1,140000,5,133000
+2026-05-07,Set Panci 3pcs,Rumah Tangga,Jakarta,Offline Store,4,310000,20,992000
+2026-05-07,Diffuser Aroma,Rumah Tangga,Yogyakarta,Website,3,140000,10,378000
+2026-05-08,Madu Hutan 500ml,Makanan & Minuman,Bali,Instagram,5,120000,10,540000
+2026-05-09,Power Bank 10000mAh,Elektronik,Medan,Offline Store,5,165000,0,825000
+2026-05-10,Set Panci 3pcs,Rumah Tangga,Medan,Marketplace,1,310000,5,294500
+2026-05-11,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Website,4,85000,0,340000
+2026-05-11,Sepatu Sneakers,Fashion,Medan,Marketplace,8,350000,15,2380000
+2026-05-14,Set Panci 3pcs,Rumah Tangga,Jakarta,Marketplace,2,310000,0,620000
+2026-05-14,Lampu LED Meja,Elektronik,Bali,Offline Store,8,95000,10,684000
+2026-05-16,Madu Hutan 500ml,Makanan & Minuman,Yogyakarta,Instagram,1,120000,10,108000
+2026-05-16,Diffuser Aroma,Rumah Tangga,Surabaya,Marketplace,2,140000,5,266000
+2026-05-16,Set Panci 3pcs,Rumah Tangga,Yogyakarta,Website,4,310000,20,992000
+2026-05-17,Madu Hutan 500ml,Makanan & Minuman,Medan,Marketplace,4,120000,0,480000
+2026-05-17,Sepatu Sneakers,Fashion,Yogyakarta,Marketplace,2,350000,15,595000
+2026-05-18,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,1,45000,10,40500
+2026-05-18,Botol Minum Stainless,Rumah Tangga,Bandung,Offline Store,1,68000,20,54400
+2026-05-18,Power Bank 10000mAh,Elektronik,Medan,Instagram,1,165000,0,165000
+2026-05-19,Set Panci 3pcs,Rumah Tangga,Bali,Instagram,3,310000,0,930000
+2026-05-20,Jaket Hoodie,Fashion,Surabaya,Website,3,220000,15,561000
+2026-05-20,Earphone Bluetooth,Elektronik,Surabaya,Offline Store,2,180000,5,342000
+2026-05-20,Lampu LED Meja,Elektronik,Jakarta,Marketplace,2,95000,5,180500
+2026-05-20,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,4,45000,5,171000
+2026-05-20,Kaos Polos Katun,Fashion,Bandung,Offline Store,5,75000,0,375000
+2026-05-21,Botol Minum Stainless,Rumah Tangga,Bali,Instagram,3,68000,10,183600
+2026-05-21,Botol Minum Stainless,Rumah Tangga,Jakarta,Instagram,1,68000,10,61200
+2026-05-21,Set Panci 3pcs,Rumah Tangga,Jakarta,Offline Store,10,310000,0,3100000
+2026-05-23,Power Bank 10000mAh,Elektronik,Medan,Marketplace,1,165000,0,165000
+2026-05-23,Teh Hijau Premium,Makanan & Minuman,Surabaya,Offline Store,8,45000,0,360000
+2026-05-25,Diffuser Aroma,Rumah Tangga,Yogyakarta,Offline Store,1,140000,10,126000
+2026-05-26,Teh Hijau Premium,Makanan & Minuman,Medan,Website,4,45000,0,180000
+2026-05-27,Earphone Bluetooth,Elektronik,Yogyakarta,Offline Store,3,180000,15,459000
+2026-05-27,Lampu LED Meja,Elektronik,Medan,Website,1,95000,0,95000
+2026-05-28,Diffuser Aroma,Rumah Tangga,Medan,Marketplace,1,140000,20,112000
+2026-05-28,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Website,2,68000,0,136000
+2026-05-28,Diffuser Aroma,Rumah Tangga,Medan,Instagram,1,140000,15,119000
+2026-05-28,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,3,45000,10,121500
+2026-05-29,Sepatu Sneakers,Fashion,Bali,Offline Store,1,350000,5,332500
+2026-06-01,Kopi Arabika 250g,Makanan & Minuman,Medan,Instagram,10,85000,15,722500
+2026-06-01,Madu Hutan 500ml,Makanan & Minuman,Medan,Website,1,120000,0,120000
+2026-06-02,Power Bank 10000mAh,Elektronik,Bandung,Offline Store,1,165000,0,165000
+2026-06-03,Diffuser Aroma,Rumah Tangga,Jakarta,Offline Store,1,140000,5,133000
+2026-06-03,Sepatu Sneakers,Fashion,Bandung,Offline Store,3,350000,15,892500
+2026-06-06,Botol Minum Stainless,Rumah Tangga,Bali,Marketplace,3,68000,10,183600
+2026-06-07,Sepatu Sneakers,Fashion,Jakarta,Instagram,6,350000,20,1680000
+2026-06-07,Power Bank 10000mAh,Elektronik,Yogyakarta,Offline Store,1,165000,5,156750
+2026-06-07,Diffuser Aroma,Rumah Tangga,Jakarta,Website,1,140000,0,140000
+2026-06-07,Jaket Hoodie,Fashion,Medan,Marketplace,2,220000,5,418000
+2026-06-08,Power Bank 10000mAh,Elektronik,Surabaya,Offline Store,6,165000,0,990000
+2026-06-09,Earphone Bluetooth,Elektronik,Surabaya,Offline Store,10,180000,15,1530000
+2026-06-10,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Website,1,85000,5,80750
+2026-06-10,Diffuser Aroma,Rumah Tangga,Surabaya,Offline Store,2,140000,20,224000
+2026-06-10,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,8,120000,0,960000
+2026-06-14,Botol Minum Stainless,Rumah Tangga,Jakarta,Offline Store,2,68000,0,136000
+2026-06-14,Teh Hijau Premium,Makanan & Minuman,Surabaya,Instagram,1,45000,15,38250
+2026-06-15,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Marketplace,10,45000,5,427500
+2026-06-15,Kaos Polos Katun,Fashion,Bandung,Offline Store,1,75000,5,71250
+2026-06-16,Botol Minum Stainless,Rumah Tangga,Bandung,Website,3,68000,0,204000
+2026-06-17,Earphone Bluetooth,Elektronik,Bandung,Website,3,180000,10,486000
+2026-06-17,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Instagram,2,68000,5,129200
+2026-06-17,Kopi Arabika 250g,Makanan & Minuman,Medan,Offline Store,3,85000,20,204000
+2026-06-19,Teh Hijau Premium,Makanan & Minuman,Bali,Offline Store,2,45000,0,90000
+2026-06-20,Teh Hijau Premium,Makanan & Minuman,Surabaya,Instagram,3,45000,0,135000
+2026-06-22,Botol Minum Stainless,Rumah Tangga,Bandung,Website,1,68000,5,64600
+2026-06-23,Botol Minum Stainless,Rumah Tangga,Jakarta,Instagram,3,68000,15,173400
+2026-06-23,Sepatu Sneakers,Fashion,Bandung,Offline Store,1,350000,20,280000
+2026-06-23,Lampu LED Meja,Elektronik,Bandung,Website,8,95000,20,608000
+2026-06-26,Madu Hutan 500ml,Makanan & Minuman,Bali,Marketplace,1,120000,0,120000
+2026-06-26,Kopi Arabika 250g,Makanan & Minuman,Medan,Marketplace,2,85000,0,170000
+2026-06-27,Diffuser Aroma,Rumah Tangga,Surabaya,Instagram,1,140000,10,126000
+2026-06-27,Power Bank 10000mAh,Elektronik,Medan,Website,3,165000,15,420750
+2026-06-28,Teh Hijau Premium,Makanan & Minuman,Medan,Website,1,45000,10,40500
+2026-06-29,Kaos Polos Katun,Fashion,Bali,Marketplace,3,75000,20,180000
+2026-06-29,Power Bank 10000mAh,Elektronik,Surabaya,Offline Store,1,165000,20,132000
+2026-06-30,Diffuser Aroma,Rumah Tangga,Surabaya,Website,2,140000,0,280000
+2026-06-30,Madu Hutan 500ml,Makanan & Minuman,Medan,Website,1,120000,10,108000
+2026-07-05,Teh Hijau Premium,Makanan & Minuman,Bandung,Offline Store,2,45000,0,90000
+2026-07-05,Lampu LED Meja,Elektronik,Bandung,Website,1,95000,0,95000
+2026-07-06,Earphone Bluetooth,Elektronik,Surabaya,Instagram,1,180000,15,153000
+2026-07-06,Sepatu Sneakers,Fashion,Medan,Instagram,6,350000,5,1995000
+2026-07-06,Lampu LED Meja,Elektronik,Bandung,Marketplace,5,95000,15,403750
+2026-07-08,Set Panci 3pcs,Rumah Tangga,Yogyakarta,Offline Store,4,310000,0,1240000
+2026-07-08,Lampu LED Meja,Elektronik,Bali,Offline Store,1,95000,0,95000
+2026-07-09,Jaket Hoodie,Fashion,Yogyakarta,Instagram,1,220000,20,176000
+2026-07-09,Botol Minum Stainless,Rumah Tangga,Bandung,Marketplace,3,68000,5,193800
+2026-07-12,Earphone Bluetooth,Elektronik,Surabaya,Instagram,2,180000,0,360000
+2026-07-12,Madu Hutan 500ml,Makanan & Minuman,Bandung,Website,4,120000,5,456000
+2026-07-13,Earphone Bluetooth,Elektronik,Yogyakarta,Website,1,180000,15,153000
+2026-07-15,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Offline Store,2,68000,5,129200
+2026-07-17,Set Panci 3pcs,Rumah Tangga,Bandung,Offline Store,4,310000,15,1054000
+2026-07-17,Teh Hijau Premium,Makanan & Minuman,Surabaya,Marketplace,2,45000,0,90000
+2026-07-17,Sepatu Sneakers,Fashion,Bali,Offline Store,10,350000,5,3325000
+2026-07-17,Kopi Arabika 250g,Makanan & Minuman,Jakarta,Website,1,85000,5,80750
+2026-07-19,Power Bank 10000mAh,Elektronik,Surabaya,Instagram,1,165000,5,156750
+2026-07-19,Sepatu Sneakers,Fashion,Jakarta,Instagram,2,350000,0,700000
+2026-07-20,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,3,120000,0,360000
+2026-07-21,Botol Minum Stainless,Rumah Tangga,Jakarta,Offline Store,3,68000,0,204000
+2026-07-23,Diffuser Aroma,Rumah Tangga,Bali,Website,1,140000,10,126000
+2026-07-23,Teh Hijau Premium,Makanan & Minuman,Medan,Website,2,45000,5,85500
+2026-07-23,Teh Hijau Premium,Makanan & Minuman,Bandung,Offline Store,1,45000,10,40500
+2026-07-24,Earphone Bluetooth,Elektronik,Medan,Instagram,4,180000,0,720000
+2026-07-25,Lampu LED Meja,Elektronik,Surabaya,Instagram,1,95000,0,95000
+2026-07-25,Earphone Bluetooth,Elektronik,Bali,Offline Store,3,180000,5,513000
+2026-07-25,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Instagram,3,85000,0,255000
+2026-07-27,Diffuser Aroma,Rumah Tangga,Yogyakarta,Instagram,1,140000,15,119000
+2026-07-29,Set Panci 3pcs,Rumah Tangga,Medan,Instagram,8,310000,0,2480000
+2026-07-29,Set Panci 3pcs,Rumah Tangga,Surabaya,Website,2,310000,15,527000
+2026-08-01,Sepatu Sneakers,Fashion,Surabaya,Marketplace,8,350000,10,2520000
+2026-08-01,Power Bank 10000mAh,Elektronik,Yogyakarta,Website,2,165000,0,330000
+2026-08-01,Diffuser Aroma,Rumah Tangga,Yogyakarta,Website,2,140000,5,266000
+2026-08-02,Lampu LED Meja,Elektronik,Bandung,Instagram,2,95000,5,180500
+2026-08-03,Set Panci 3pcs,Rumah Tangga,Jakarta,Marketplace,4,310000,5,1178000
+2026-08-03,Botol Minum Stainless,Rumah Tangga,Bandung,Website,4,68000,0,272000
+2026-08-04,Set Panci 3pcs,Rumah Tangga,Bali,Website,8,310000,15,2108000
+2026-08-04,Jaket Hoodie,Fashion,Jakarta,Marketplace,5,220000,5,1045000
+2026-08-04,Jaket Hoodie,Fashion,Surabaya,Instagram,2,220000,0,440000
+2026-08-05,Sepatu Sneakers,Fashion,Surabaya,Marketplace,1,350000,0,350000
+2026-08-05,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Offline Store,1,68000,5,64600
+2026-08-06,Teh Hijau Premium,Makanan & Minuman,Bandung,Instagram,2,45000,15,76500
+2026-08-09,Sepatu Sneakers,Fashion,Bali,Marketplace,2,350000,5,665000
+2026-08-09,Power Bank 10000mAh,Elektronik,Surabaya,Offline Store,6,165000,5,940500
+2026-08-09,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Offline Store,1,45000,15,38250
+2026-08-10,Diffuser Aroma,Rumah Tangga,Jakarta,Marketplace,2,140000,0,280000
+2026-08-11,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,4,120000,15,408000
+2026-08-11,Teh Hijau Premium,Makanan & Minuman,Jakarta,Offline Store,4,45000,15,153000
+2026-08-12,Botol Minum Stainless,Rumah Tangga,Medan,Website,10,68000,0,680000
+2026-08-12,Teh Hijau Premium,Makanan & Minuman,Medan,Instagram,8,45000,0,360000
+2026-08-13,Teh Hijau Premium,Makanan & Minuman,Bali,Offline Store,2,45000,0,90000
+2026-08-13,Diffuser Aroma,Rumah Tangga,Bali,Website,2,140000,0,280000
+2026-08-14,Teh Hijau Premium,Makanan & Minuman,Jakarta,Website,2,45000,5,85500
+2026-08-15,Botol Minum Stainless,Rumah Tangga,Medan,Offline Store,5,68000,10,306000
+2026-08-16,Kaos Polos Katun,Fashion,Bali,Instagram,5,75000,0,375000
+2026-08-16,Sepatu Sneakers,Fashion,Bandung,Marketplace,4,350000,0,1400000
+2026-08-17,Botol Minum Stainless,Rumah Tangga,Bali,Offline Store,4,68000,0,272000
+2026-08-17,Sepatu Sneakers,Fashion,Bali,Website,2,350000,20,560000
+2026-08-18,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Offline Store,2,68000,5,129200
+2026-08-19,Diffuser Aroma,Rumah Tangga,Jakarta,Website,3,140000,0,420000
+2026-08-20,Sepatu Sneakers,Fashion,Bali,Marketplace,1,350000,0,350000
+2026-08-21,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Website,8,85000,15,578000
+2026-08-21,Sepatu Sneakers,Fashion,Bali,Offline Store,3,350000,15,892500
+2026-08-21,Set Panci 3pcs,Rumah Tangga,Bandung,Offline Store,2,310000,5,589000
+2026-08-22,Earphone Bluetooth,Elektronik,Bandung,Offline Store,6,180000,10,972000
+2026-08-22,Sepatu Sneakers,Fashion,Bandung,Offline Store,5,350000,15,1487500
+2026-08-23,Teh Hijau Premium,Makanan & Minuman,Medan,Instagram,1,45000,0,45000
+2026-08-24,Jaket Hoodie,Fashion,Medan,Instagram,3,220000,20,528000
+2026-08-24,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,5,45000,10,202500
+2026-08-25,Power Bank 10000mAh,Elektronik,Surabaya,Marketplace,1,165000,0,165000
+2026-08-25,Jaket Hoodie,Fashion,Yogyakarta,Offline Store,4,220000,10,792000
+2026-08-25,Diffuser Aroma,Rumah Tangga,Surabaya,Marketplace,1,140000,20,112000
+2026-08-26,Botol Minum Stainless,Rumah Tangga,Bali,Instagram,4,68000,5,258400
+2026-08-27,Power Bank 10000mAh,Elektronik,Yogyakarta,Offline Store,2,165000,0,330000
+2026-08-27,Diffuser Aroma,Rumah Tangga,Bandung,Marketplace,1,140000,0,140000
+2026-08-27,Earphone Bluetooth,Elektronik,Surabaya,Instagram,5,180000,10,810000
+2026-08-27,Teh Hijau Premium,Makanan & Minuman,Bandung,Marketplace,1,45000,0,45000
+2026-08-27,Jaket Hoodie,Fashion,Yogyakarta,Instagram,1,220000,15,187000
+2026-08-29,Kaos Polos Katun,Fashion,Surabaya,Instagram,1,75000,5,71250
+2026-08-29,Power Bank 10000mAh,Elektronik,Jakarta,Instagram,3,165000,0,495000
+2026-08-29,Sepatu Sneakers,Fashion,Surabaya,Offline Store,6,350000,0,2100000
+2026-08-31,Lampu LED Meja,Elektronik,Bali,Instagram,2,95000,5,180500
+2026-08-31,Lampu LED Meja,Elektronik,Yogyakarta,Website,2,95000,10,171000
+2026-09-01,Kopi Arabika 250g,Makanan & Minuman,Jakarta,Offline Store,2,85000,15,144500
+2026-09-02,Set Panci 3pcs,Rumah Tangga,Surabaya,Instagram,1,310000,0,310000
+2026-09-03,Sepatu Sneakers,Fashion,Bali,Instagram,3,350000,20,840000
+2026-09-03,Kaos Polos Katun,Fashion,Surabaya,Marketplace,5,75000,0,375000
+2026-09-05,Power Bank 10000mAh,Elektronik,Bandung,Offline Store,1,165000,10,148500
+2026-09-07,Kaos Polos Katun,Fashion,Surabaya,Instagram,2,75000,0,150000
+2026-09-08,Diffuser Aroma,Rumah Tangga,Medan,Website,3,140000,5,399000
+2026-09-09,Kaos Polos Katun,Fashion,Jakarta,Offline Store,1,75000,20,60000
+2026-09-10,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Offline Store,2,85000,10,153000
+2026-09-11,Earphone Bluetooth,Elektronik,Bali,Marketplace,1,180000,15,153000
+2026-09-11,Botol Minum Stainless,Rumah Tangga,Bali,Offline Store,6,68000,15,346800
+2026-09-11,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Marketplace,8,120000,20,768000
+2026-09-12,Botol Minum Stainless,Rumah Tangga,Bali,Instagram,1,68000,5,64600
+2026-09-13,Diffuser Aroma,Rumah Tangga,Surabaya,Offline Store,1,140000,15,119000
+2026-09-13,Botol Minum Stainless,Rumah Tangga,Yogyakarta,Website,2,68000,15,115600
+2026-09-13,Lampu LED Meja,Elektronik,Surabaya,Instagram,3,95000,15,242250
+2026-09-14,Diffuser Aroma,Rumah Tangga,Jakarta,Offline Store,10,140000,0,1400000
+2026-09-15,Kopi Arabika 250g,Makanan & Minuman,Bandung,Instagram,5,85000,10,382500
+2026-09-16,Botol Minum Stainless,Rumah Tangga,Bali,Offline Store,1,68000,0,68000
+2026-09-17,Teh Hijau Premium,Makanan & Minuman,Bali,Website,5,45000,0,225000
+2026-09-17,Set Panci 3pcs,Rumah Tangga,Medan,Offline Store,2,310000,20,496000
+2026-09-20,Botol Minum Stainless,Rumah Tangga,Bandung,Marketplace,1,68000,10,61200
+2026-09-20,Earphone Bluetooth,Elektronik,Yogyakarta,Offline Store,2,180000,0,360000
+2026-09-21,Earphone Bluetooth,Elektronik,Medan,Instagram,10,180000,10,1620000
+2026-09-22,Power Bank 10000mAh,Elektronik,Jakarta,Instagram,1,165000,0,165000
+2026-09-23,Set Panci 3pcs,Rumah Tangga,Bandung,Offline Store,2,310000,0,620000
+2026-09-23,Jaket Hoodie,Fashion,Bandung,Instagram,5,220000,0,1100000
+2026-09-24,Jaket Hoodie,Fashion,Jakarta,Offline Store,2,220000,0,440000
+2026-09-24,Power Bank 10000mAh,Elektronik,Bali,Offline Store,1,165000,0,165000
+2026-09-24,Kaos Polos Katun,Fashion,Jakarta,Website,2,75000,0,150000
+2026-09-25,Earphone Bluetooth,Elektronik,Surabaya,Offline Store,2,180000,5,342000
+2026-09-26,Sepatu Sneakers,Fashion,Bandung,Instagram,3,350000,5,997500
+2026-09-27,Teh Hijau Premium,Makanan & Minuman,Medan,Instagram,4,45000,5,171000
+2026-09-27,Set Panci 3pcs,Rumah Tangga,Medan,Marketplace,2,310000,0,620000
+2026-09-27,Lampu LED Meja,Elektronik,Yogyakarta,Marketplace,2,95000,10,171000
+2026-09-27,Earphone Bluetooth,Elektronik,Yogyakarta,Marketplace,4,180000,20,576000
+2026-09-27,Earphone Bluetooth,Elektronik,Medan,Instagram,2,180000,0,360000
+2026-09-28,Jaket Hoodie,Fashion,Jakarta,Marketplace,10,220000,20,1760000
+2026-09-28,Diffuser Aroma,Rumah Tangga,Jakarta,Marketplace,2,140000,10,252000
+2026-09-29,Earphone Bluetooth,Elektronik,Bandung,Website,3,180000,20,432000
+2026-09-29,Lampu LED Meja,Elektronik,Surabaya,Instagram,1,95000,20,76000
+2026-09-30,Earphone Bluetooth,Elektronik,Medan,Instagram,5,180000,0,900000
+2026-10-01,Sepatu Sneakers,Fashion,Medan,Marketplace,3,350000,20,840000
+2026-10-02,Set Panci 3pcs,Rumah Tangga,Medan,Website,2,310000,0,620000
+2026-10-02,Kopi Arabika 250g,Makanan & Minuman,Bandung,Instagram,1,85000,0,85000
+2026-10-02,Kaos Polos Katun,Fashion,Bali,Marketplace,1,75000,5,71250
+2026-10-02,Kopi Arabika 250g,Makanan & Minuman,Bali,Offline Store,2,85000,15,144500
+2026-10-03,Jaket Hoodie,Fashion,Jakarta,Website,1,220000,0,220000
+2026-10-03,Lampu LED Meja,Elektronik,Medan,Website,4,95000,0,380000
+2026-10-04,Madu Hutan 500ml,Makanan & Minuman,Bandung,Website,1,120000,15,102000
+2026-10-04,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Website,1,120000,20,96000
+2026-10-04,Diffuser Aroma,Rumah Tangga,Bali,Marketplace,1,140000,15,119000
+2026-10-05,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Offline Store,1,85000,0,85000
+2026-10-05,Kopi Arabika 250g,Makanan & Minuman,Jakarta,Marketplace,2,85000,20,136000
+2026-10-06,Set Panci 3pcs,Rumah Tangga,Surabaya,Website,2,310000,5,589000
+2026-10-06,Sepatu Sneakers,Fashion,Yogyakarta,Marketplace,4,350000,20,1120000
+2026-10-07,Earphone Bluetooth,Elektronik,Bandung,Website,1,180000,0,180000
+2026-10-07,Power Bank 10000mAh,Elektronik,Surabaya,Offline Store,8,165000,10,1188000
+2026-10-07,Diffuser Aroma,Rumah Tangga,Bali,Instagram,3,140000,20,336000
+2026-10-08,Kaos Polos Katun,Fashion,Bandung,Instagram,3,75000,0,225000
+2026-10-09,Lampu LED Meja,Elektronik,Bandung,Website,5,95000,5,451250
+2026-10-10,Set Panci 3pcs,Rumah Tangga,Surabaya,Website,3,310000,20,744000
+2026-10-10,Teh Hijau Premium,Makanan & Minuman,Bali,Offline Store,1,45000,5,42750
+2026-10-10,Jaket Hoodie,Fashion,Bali,Instagram,2,220000,10,396000
+2026-10-11,Madu Hutan 500ml,Makanan & Minuman,Medan,Marketplace,3,120000,20,288000
+2026-10-12,Jaket Hoodie,Fashion,Medan,Marketplace,3,220000,20,528000
+2026-10-13,Earphone Bluetooth,Elektronik,Jakarta,Offline Store,1,180000,10,162000
+2026-10-13,Jaket Hoodie,Fashion,Bali,Website,1,220000,20,176000
+2026-10-15,Jaket Hoodie,Fashion,Yogyakarta,Instagram,4,220000,0,880000
+2026-10-16,Kopi Arabika 250g,Makanan & Minuman,Yogyakarta,Instagram,1,85000,15,72250
+2026-10-16,Set Panci 3pcs,Rumah Tangga,Surabaya,Offline Store,3,310000,20,744000
+2026-10-17,Sepatu Sneakers,Fashion,Surabaya,Marketplace,2,350000,15,595000
+2026-10-17,Teh Hijau Premium,Makanan & Minuman,Bandung,Website,6,45000,0,270000
+2026-10-18,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,3,120000,0,360000
+2026-10-18,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Marketplace,6,85000,15,433500
+2026-10-19,Earphone Bluetooth,Elektronik,Surabaya,Website,2,180000,5,342000
+2026-10-20,Set Panci 3pcs,Rumah Tangga,Surabaya,Marketplace,3,310000,10,837000
+2026-10-20,Set Panci 3pcs,Rumah Tangga,Surabaya,Instagram,2,310000,0,620000
+2026-10-22,Kopi Arabika 250g,Makanan & Minuman,Medan,Offline Store,8,85000,0,680000
+2026-10-22,Sepatu Sneakers,Fashion,Medan,Instagram,2,350000,20,560000
+2026-10-23,Set Panci 3pcs,Rumah Tangga,Surabaya,Website,5,310000,0,1550000
+2026-10-24,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,1,120000,0,120000
+2026-10-24,Earphone Bluetooth,Elektronik,Yogyakarta,Marketplace,2,180000,0,360000
+2026-10-25,Diffuser Aroma,Rumah Tangga,Yogyakarta,Website,6,140000,5,798000
+2026-10-25,Sepatu Sneakers,Fashion,Yogyakarta,Instagram,1,350000,0,350000
+2026-10-26,Diffuser Aroma,Rumah Tangga,Jakarta,Offline Store,5,140000,15,595000
+2026-10-27,Botol Minum Stainless,Rumah Tangga,Bandung,Offline Store,2,68000,0,136000
+2026-10-27,Teh Hijau Premium,Makanan & Minuman,Bandung,Marketplace,4,45000,0,180000
+2026-10-28,Madu Hutan 500ml,Makanan & Minuman,Jakarta,Offline Store,6,120000,15,612000
+2026-10-29,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,2,45000,0,90000
+2026-10-31,Madu Hutan 500ml,Makanan & Minuman,Bali,Instagram,1,120000,10,108000
+2026-10-31,Lampu LED Meja,Elektronik,Yogyakarta,Instagram,2,95000,15,161500
+2026-11-02,Jaket Hoodie,Fashion,Bandung,Marketplace,3,220000,10,594000
+2026-11-03,Kopi Arabika 250g,Makanan & Minuman,Surabaya,Website,1,85000,0,85000
+2026-11-03,Set Panci 3pcs,Rumah Tangga,Surabaya,Marketplace,3,310000,0,930000
+2026-11-05,Set Panci 3pcs,Rumah Tangga,Bali,Offline Store,1,310000,20,248000
+2026-11-05,Lampu LED Meja,Elektronik,Bandung,Instagram,1,95000,0,95000
+2026-11-07,Jaket Hoodie,Fashion,Yogyakarta,Instagram,4,220000,0,880000
+2026-11-07,Jaket Hoodie,Fashion,Jakarta,Instagram,1,220000,10,198000
+2026-11-08,Lampu LED Meja,Elektronik,Medan,Offline Store,4,95000,0,380000
+2026-11-08,Diffuser Aroma,Rumah Tangga,Surabaya,Instagram,1,140000,0,140000
+2026-11-09,Teh Hijau Premium,Makanan & Minuman,Bali,Instagram,3,45000,5,128250
+2026-11-09,Diffuser Aroma,Rumah Tangga,Yogyakarta,Website,4,140000,0,560000
+2026-11-09,Kaos Polos Katun,Fashion,Bandung,Instagram,1,75000,0,75000
+2026-11-10,Set Panci 3pcs,Rumah Tangga,Yogyakarta,Instagram,2,310000,15,527000
+2026-11-12,Earphone Bluetooth,Elektronik,Surabaya,Instagram,2,180000,0,360000
+2026-11-12,Jaket Hoodie,Fashion,Bandung,Offline Store,1,220000,0,220000
+2026-11-13,Set Panci 3pcs,Rumah Tangga,Bandung,Marketplace,3,310000,0,930000
+2026-11-13,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,1,45000,15,38250
+2026-11-13,Botol Minum Stainless,Rumah Tangga,Medan,Marketplace,6,68000,15,346800
+2026-11-14,Set Panci 3pcs,Rumah Tangga,Surabaya,Instagram,3,310000,10,837000
+2026-11-14,Kaos Polos Katun,Fashion,Bandung,Offline Store,5,75000,20,300000
+2026-11-14,Sepatu Sneakers,Fashion,Bali,Website,2,350000,5,665000
+2026-11-16,Teh Hijau Premium,Makanan & Minuman,Medan,Instagram,1,45000,0,45000
+2026-11-17,Kopi Arabika 250g,Makanan & Minuman,Bandung,Instagram,1,85000,10,76500
+2026-11-17,Lampu LED Meja,Elektronik,Bali,Offline Store,2,95000,0,190000
+2026-11-18,Set Panci 3pcs,Rumah Tangga,Medan,Marketplace,3,310000,0,930000
+2026-11-18,Power Bank 10000mAh,Elektronik,Bali,Instagram,1,165000,5,156750
+2026-11-18,Set Panci 3pcs,Rumah Tangga,Bandung,Offline Store,8,310000,5,2356000
+2026-11-21,Lampu LED Meja,Elektronik,Jakarta,Marketplace,2,95000,20,152000
+2026-11-21,Jaket Hoodie,Fashion,Bandung,Instagram,1,220000,0,220000
+2026-11-22,Teh Hijau Premium,Makanan & Minuman,Surabaya,Instagram,2,45000,5,85500
+2026-11-23,Lampu LED Meja,Elektronik,Surabaya,Offline Store,2,95000,0,190000
+2026-11-23,Teh Hijau Premium,Makanan & Minuman,Jakarta,Instagram,3,45000,5,128250
+2026-11-23,Madu Hutan 500ml,Makanan & Minuman,Medan,Instagram,1,120000,20,96000
+2026-11-24,Diffuser Aroma,Rumah Tangga,Bandung,Marketplace,1,140000,0,140000
+2026-11-24,Teh Hijau Premium,Makanan & Minuman,Bandung,Offline Store,2,45000,0,90000
+2026-11-25,Sepatu Sneakers,Fashion,Bali,Marketplace,3,350000,0,1050000
+2026-11-25,Set Panci 3pcs,Rumah Tangga,Medan,Offline Store,8,310000,0,2480000
+2026-11-26,Madu Hutan 500ml,Makanan & Minuman,Bali,Marketplace,3,120000,20,288000
+2026-11-26,Set Panci 3pcs,Rumah Tangga,Medan,Website,2,310000,15,527000
+2026-11-27,Earphone Bluetooth,Elektronik,Jakarta,Website,4,180000,20,576000
+2026-11-27,Power Bank 10000mAh,Elektronik,Surabaya,Website,4,165000,0,660000
+2026-11-27,Kaos Polos Katun,Fashion,Bandung,Website,1,75000,0,75000
+2026-11-27,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,3,45000,10,121500
+2026-11-27,Lampu LED Meja,Elektronik,Surabaya,Website,2,95000,0,190000
+2026-11-27,Teh Hijau Premium,Makanan & Minuman,Yogyakarta,Marketplace,3,45000,0,135000
+2026-11-28,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Website,1,120000,0,120000
+2026-11-29,Madu Hutan 500ml,Makanan & Minuman,Surabaya,Offline Store,1,120000,0,120000
+2026-11-29,Madu Hutan 500ml,Makanan & Minuman,Medan,Website,1,120000,0,120000
+2026-11-29,Teh Hijau Premium,Makanan & Minuman,Medan,Offline Store,1,45000,0,45000
+2026-11-30,Botol Minum Stainless,Rumah Tangga,Jakarta,Offline Store,2,68000,15,115600
