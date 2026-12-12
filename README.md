@@ -12,7 +12,13 @@ Alat chart minimalis yang jalan 100% di browser. Upload CSV, pilih kolom, dapat 
 - Editor interaktif: judul/subjudul (bold, italic, underline pada teks yang diblok), legend, sumbu (wrap teks), warna, margin, label bebas yang bisa digeser
 - Mode KPI: banyak kartu, perbandingan periode, sparkline, target
 - Tabel data dengan paginasi, sidebar yang bisa digeser
-- Export: PNG, JPG, SVG, CSV, JSON; KPI ke PNG
+- Filter data (kategori multi-pilih, rentang angka dan tanggal), pecah per kolom (color by), sort dan Top N + "Lainnya"
+- Ubah tipe kolom manual dan kolom hitung (rumus seperti `[Harga] * [Jumlah]`)
+- Label data, garis referensi (rata-rata, maks, min, target), preset tema
+- Tempel data dari Excel/Sheets (Ctrl+V), muat dari link Google Sheets
+- Undo/redo (Ctrl+Z / Ctrl+Y), insight otomatis, banyak pop-up editor sekaligus
+- Simpan dan buka pengaturan (JSON)
+- Export: PNG, JPG, SVG dengan ukuran custom (Instagram, 16:9, dll), CSV; KPI ke PNG
 
 ## Menjalankan
 ```bash
@@ -27,4 +33,4 @@ Data contoh ada di `sample-data/data-penjualan.csv`.
 React, Vite, Apache ECharts, PapaParse.
 
 ## Rencana
-Filter data, pecah berdasarkan kolom, sort & Top N, simpan/buka pengaturan, data label, undo/redo, paste dari clipboard.
+Upload Excel (.xlsx), warna per batang, dashboard multi-chart, pivot table.
