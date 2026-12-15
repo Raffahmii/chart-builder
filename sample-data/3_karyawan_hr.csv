@@ -1,0 +1,421 @@
+employee_id,divisi,level,gender,usia,kota,tanggal_masuk,tanggal_keluar,status,gaji_bulanan,skor_kinerja,kehadiran_persen,jam_training,jam_lembur_per_bulan
+EMP-0001,Operasional,Staff,P,32,Bandung,2024-07-02,,Aktif,5400000,78.2,99,2,27
+EMP-0002,Operasional,Staff,P,25,Depok,2021-11-06,,Aktif,5800000,78.0,100,36,20
+EMP-0003,Operasional,Senior Staff,P,36,Bandung,2025-01-27,,Aktif,7800000,80.4,96,34,3
+EMP-0004,Operasional,Staff,P,40,Jakarta,2021-01-17,,Aktif,6700000,89.5,92,29,3
+EMP-0005,Sales,Staff,P,35,Jakarta,2025-08-21,,Aktif,6400000,81.1,92,8,17
+EMP-0006,Finance,Staff,P,40,Surabaya,2022-06-15,,Aktif,8000000,76.2,95,20,20
+EMP-0007,Sales,Supervisor,L,41,Surabaya,2025-05-14,2026-01-05,Resign,14400000,75.9,93,25,19
+EMP-0008,HR,Staff,L,36,Depok,2022-11-02,,Aktif,8700000,45.8,100,55,25
+EMP-0009,Operasional,Staff,L,48,Surabaya,2024-02-24,,Aktif,6500000,75.9,94,59,16
+EMP-0010,Operasional,Senior Staff,P,30,Jakarta,2021-12-01,2022-04-17,Resign,7700000,61.5,97,4,28
+EMP-0011,Operasional,Manager,L,27,Jakarta,2024-02-05,2026-10-02,Resign,19000000,77.2,96,55,27
+EMP-0012,Operasional,Staff,P,43,Surabaya,2023-08-07,,Aktif,6400000,75.7,95,47,4
+EMP-0013,IT,Staff,L,44,Jakarta,2019-07-01,2021-10-22,Resign,11000000,76.9,92,17,16
+EMP-0014,Operasional,Staff,P,29,Depok,2023-09-15,,Aktif,7100000,75.6,89,1,23
+EMP-0015,Operasional,Staff,P,49,Surabaya,2019-03-25,2024-07-05,Resign,5800000,74.5,84,10,6
+EMP-0016,IT,Staff,P,29,Bandung,2021-11-05,2025-04-19,Resign,10600000,82.8,98,26,19
+EMP-0017,Operasional,Staff,P,24,Surabaya,2021-07-03,,Aktif,7200000,79.1,94,27,7
+EMP-0018,Sales,Senior Staff,L,38,Bandung,2026-01-07,2026-11-30,Resign,10500000,74.6,91,44,5
+EMP-0019,Finance,Supervisor,L,42,Surabaya,2026-02-06,,Aktif,13800000,73.3,100,38,10
+EMP-0020,Marketing,Supervisor,L,36,Jakarta,2021-10-25,,Aktif,16200000,63.4,93,24,1
+EMP-0021,Operasional,Manager,P,25,Depok,2026-07-12,2026-11-30,Resign,16600000,74.8,97,42,25
+EMP-0022,Finance,Staff,P,37,Jakarta,2025-06-05,,Aktif,9800000,98.5,96,6,21
+EMP-0023,Operasional,Senior Staff,L,30,Surabaya,2020-09-01,,Aktif,9100000,72.7,91,50,20
+EMP-0024,IT,Senior Staff,L,49,Jakarta,2019-11-02,2020-04-19,Resign,14400000,87.7,94,19,10
+EMP-0025,Operasional,Staff,L,48,Jakarta,2022-08-17,2025-07-22,Resign,5600000,70.7,93,49,19
+EMP-0026,IT,Staff,P,37,Bandung,2020-06-30,,Aktif,9800000,86.7,94,35,25
+EMP-0027,Operasional,Manager,P,45,Depok,2022-08-02,,Aktif,20100000,84.1,99,13,13
+EMP-0028,Sales,Senior Staff,P,27,Bandung,2026-01-10,2026-11-30,Resign,9200000,76.1,96,10,20
+EMP-0029,Operasional,Senior Staff,L,44,Jakarta,2026-06-12,2026-11-23,Resign,8700000,67.0,99,19,29
+EMP-0030,Operasional,Supervisor,P,39,Bandung,2020-05-17,2021-09-06,Resign,9800000,66.4,97,31,16
+EMP-0031,Sales,Senior Staff,P,42,Depok,2025-09-24,,Aktif,8100000,81.3,97,2,14
+EMP-0032,Operasional,Staff,L,28,Bandung,2026-04-19,,Aktif,6200000,70.6,99,16,16
+EMP-0033,Operasional,Staff,P,48,Bandung,2025-01-12,,Aktif,5900000,72.0,90,25,28
+EMP-0034,Finance,Staff,L,30,Bandung,2020-02-07,,Aktif,8000000,77.4,94,55,17
+EMP-0035,IT,Staff,L,27,Jakarta,2019-04-03,,Aktif,12400000,81.2,95,43,5
+EMP-0036,Marketing,Staff,P,43,Jakarta,2026-02-23,,Aktif,8900000,68.3,94,49,25
+EMP-0037,Operasional,Senior Staff,L,33,Surabaya,2023-04-08,,Aktif,9800000,69.1,100,25,16
+EMP-0038,Operasional,Senior Staff,P,40,Depok,2023-05-07,,Aktif,7500000,79.1,99,38,29
+EMP-0039,Sales,Senior Staff,P,38,Bandung,2023-08-12,,Aktif,9400000,69.7,95,47,17
+EMP-0040,Sales,Supervisor,L,26,Depok,2022-09-09,,Aktif,13800000,77.0,91,5,7
+EMP-0041,Marketing,Staff,L,47,Depok,2022-12-30,,Aktif,8900000,78.5,100,5,2
+EMP-0042,IT,Supervisor,L,23,Surabaya,2025-11-16,,Aktif,20700000,87.0,99,13,8
+EMP-0043,IT,Staff,L,29,Jakarta,2021-07-07,2023-12-29,Resign,10000000,62.7,100,36,29
+EMP-0044,Sales,Staff,P,40,Jakarta,2022-05-18,,Aktif,7500000,93.9,88,46,18
+EMP-0045,Sales,Staff,L,25,Jakarta,2024-02-07,,Aktif,5900000,68.2,95,18,17
+EMP-0046,Sales,Staff,P,48,Surabaya,2022-05-16,,Aktif,6800000,71.9,91,2,20
+EMP-0047,HR,Staff,L,30,Jakarta,2020-06-06,,Aktif,6700000,78.9,96,45,12
+EMP-0048,IT,Supervisor,P,49,Jakarta,2024-04-14,,Aktif,19000000,91.3,98,53,12
+EMP-0049,Finance,Staff,P,45,Jakarta,2019-07-23,2020-07-15,Resign,7500000,65.2,89,53,10
+EMP-0050,Operasional,Senior Staff,L,40,Jakarta,2021-05-09,,Aktif,8900000,81.4,95,15,17
+EMP-0051,Sales,Senior Staff,P,34,Depok,2019-03-28,,Aktif,10200000,70.6,94,1,7
+EMP-0052,Sales,Senior Staff,L,39,Jakarta,2022-02-20,,Aktif,8400000,91.9,99,24,12
+EMP-0053,Finance,Staff,P,43,Jakarta,2019-09-24,,Aktif,8900000,73.8,99,5,19
+EMP-0054,Sales,Senior Staff,L,44,Jakarta,2019-09-17,2023-01-20,Resign,10200000,89.9,89,6,13
+EMP-0055,Marketing,Senior Staff,L,34,Jakarta,2019-08-08,,Aktif,10400000,69.3,94,52,26
+EMP-0056,HR,Staff,L,31,Bandung,2019-06-04,,Aktif,8900000,81.3,90,29,21
+EMP-0057,IT,Supervisor,L,42,Surabaya,2025-04-07,,Aktif,22200000,67.5,93,33,13
+EMP-0058,HR,Senior Staff,P,45,Jakarta,2024-07-16,,Aktif,10700000,71.9,100,39,27
+EMP-0059,Sales,Staff,L,47,Surabaya,2022-12-28,,Aktif,6300000,68.3,100,18,3
+EMP-0060,Operasional,Staff,L,39,Jakarta,2021-04-25,2026-07-12,Resign,5400000,69.4,97,25,14
+EMP-0061,Operasional,Staff,L,46,Jakarta,2025-03-31,,Aktif,5800000,76.8,100,6,27
+EMP-0062,Operasional,Senior Staff,P,40,Bandung,2025-08-27,,Aktif,8900000,78.5,95,27,25
+EMP-0063,Sales,Staff,P,46,Jakarta,2022-08-19,,Aktif,6400000,77.3,93,47,12
+EMP-0064,Finance,Staff,P,33,Jakarta,2019-06-24,,Aktif,9200000,80.4,99,5,13
+EMP-0065,Finance,Staff,P,46,Bandung,2025-07-03,,Aktif,9700000,96.8,95,54,3
+EMP-0066,Marketing,Manager,P,26,Bandung,2024-04-04,,Aktif,27200000,77.8,95,38,28
+EMP-0067,Sales,Supervisor,P,34,Depok,2022-06-23,2026-05-20,Resign,13600000,80.5,95,37,21
+EMP-0068,Marketing,Staff,P,30,Bandung,2019-09-10,,Aktif,7200000,80.1,93,7,5
+EMP-0069,IT,Staff,P,37,Surabaya,2020-01-16,,Aktif,12100000,81.7,100,34,19
+EMP-0070,Sales,Senior Staff,P,21,Jakarta,2025-05-10,,Aktif,9800000,56.4,90,58,7
+EMP-0071,IT,Supervisor,L,38,Jakarta,2025-05-19,,Aktif,21600000,60.0,92,54,21
+EMP-0072,IT,Staff,L,25,Bandung,2026-01-30,,Aktif,11200000,89.6,93,29,25
+EMP-0073,Sales,Staff,L,35,Depok,2019-08-07,,Aktif,6800000,70.2,92,47,20
+EMP-0074,Sales,Senior Staff,P,48,Jakarta,2019-06-07,,Aktif,9200000,89.0,92,11,3
+EMP-0075,HR,Manager,L,28,Bandung,2021-07-26,,Aktif,20800000,87.7,100,58,23
+EMP-0076,Marketing,Staff,P,24,Jakarta,2025-02-13,,Aktif,8900000,76.6,85,21,15
+EMP-0077,Sales,Staff,L,32,Bandung,2019-06-05,2024-06-17,Resign,6400000,80.1,90,52,1
+EMP-0078,Finance,Staff,L,29,Bandung,2022-11-04,,Aktif,9600000,62.8,96,27,10
+EMP-0079,IT,Staff,P,26,Jakarta,2026-07-01,,Aktif,10600000,64.8,92,57,9
+EMP-0080,Operasional,Senior Staff,L,38,Jakarta,2025-08-26,2026-11-30,Resign,8200000,70.6,100,59,20
+EMP-0081,Operasional,Supervisor,L,27,Depok,2022-11-24,,Aktif,12400000,78.2,95,14,12
+EMP-0082,IT,Senior Staff,P,34,Bandung,2022-06-19,2025-06-10,Resign,15800000,80.0,95,38,9
+EMP-0083,Marketing,Senior Staff,L,39,Surabaya,2021-06-01,,Aktif,10500000,76.4,94,54,1
+EMP-0084,HR,Senior Staff,P,39,Bandung,2020-11-30,,Aktif,9300000,84.7,91,36,14
+EMP-0085,HR,Supervisor,P,24,Bandung,2025-11-02,,Aktif,12900000,85.3,98,11,2
+EMP-0086,Operasional,Staff,L,48,Depok,2021-02-14,2022-06-07,Resign,5600000,62.6,93,28,0
+EMP-0087,Marketing,Staff,L,42,Jakarta,2026-08-28,2026-10-29,Resign,8700000,61.8,99,52,26
+EMP-0088,Sales,Senior Staff,P,44,Surabaya,2024-02-18,,Aktif,10300000,70.7,98,7,21
+EMP-0089,HR,Staff,P,41,Jakarta,2020-04-07,,Aktif,8300000,80.8,94,3,27
+EMP-0090,Sales,Staff,L,24,Jakarta,2025-02-28,2025-09-01,Resign,7400000,68.8,100,14,6
+EMP-0091,Operasional,Staff,P,29,Surabaya,2019-06-23,,Aktif,5900000,75.7,88,35,9
+EMP-0092,IT,Senior Staff,L,47,Depok,2022-03-10,2026-01-29,Resign,14900000,59.9,92,43,29
+EMP-0093,Marketing,Staff,P,33,Bandung,2026-02-05,2026-07-07,Resign,6800000,70.5,92,50,0
+EMP-0094,Sales,Senior Staff,P,22,Surabaya,2020-10-11,2021-04-22,Resign,9500000,58.9,93,12,29
+EMP-0095,HR,Staff,P,29,Jakarta,2022-12-19,,Aktif,7900000,64.4,96,9,22
+EMP-0096,Sales,Staff,L,43,Bandung,2026-08-25,,Aktif,6600000,74.7,92,17,1
+EMP-0097,Operasional,Supervisor,P,29,Jakarta,2025-10-10,,Aktif,13200000,85.8,90,49,28
+EMP-0098,Marketing,Senior Staff,L,27,Surabaya,2021-03-08,,Aktif,10600000,82.4,96,21,7
+EMP-0099,Finance,Staff,L,27,Depok,2025-11-21,,Aktif,7600000,67.7,100,15,7
+EMP-0100,Finance,Senior Staff,L,29,Surabaya,2021-09-05,,Aktif,11200000,64.4,97,15,5
+EMP-0101,Sales,Senior Staff,P,27,Jakarta,2021-12-16,,Aktif,8900000,80.0,92,3,28
+EMP-0102,Operasional,Senior Staff,P,45,Bandung,2021-10-17,,Aktif,8100000,79.3,95,25,29
+EMP-0103,Sales,Staff,P,23,Bandung,2024-01-23,2025-07-25,Resign,5600000,70.7,95,52,7
+EMP-0104,Operasional,Supervisor,L,32,Jakarta,2025-01-24,,Aktif,11700000,67.6,91,57,18
+EMP-0105,Marketing,Manager,P,47,Depok,2019-12-17,,Aktif,24400000,73.7,99,20,11
+EMP-0106,Marketing,Senior Staff,P,27,Surabaya,2021-01-13,,Aktif,12600000,68.9,91,36,10
+EMP-0107,IT,Senior Staff,P,26,Jakarta,2020-06-14,,Aktif,17800000,84.1,98,49,4
+EMP-0108,Sales,Staff,P,46,Depok,2019-12-24,,Aktif,6700000,72.5,96,56,24
+EMP-0109,Sales,Staff,P,24,Jakarta,2021-07-11,2022-03-18,Resign,7400000,56.0,99,5,18
+EMP-0110,Marketing,Supervisor,P,33,Jakarta,2021-11-15,2025-08-09,Resign,16500000,73.7,89,8,9
+EMP-0111,Marketing,Staff,P,21,Jakarta,2025-09-21,,Aktif,9000000,71.3,93,59,16
+EMP-0112,Sales,Staff,P,46,Jakarta,2024-04-10,2026-06-15,Resign,6100000,86.7,91,22,3
+EMP-0113,Sales,Senior Staff,P,23,Depok,2023-05-13,2025-07-10,Resign,9900000,67.1,97,7,1
+EMP-0114,IT,Staff,L,23,Surabaya,2025-02-12,,Aktif,12300000,84.1,93,35,15
+EMP-0115,Sales,Senior Staff,P,38,Depok,2025-07-22,,Aktif,10300000,78.2,88,13,12
+EMP-0116,Marketing,Senior Staff,P,31,Depok,2023-03-30,,Aktif,12100000,85.5,92,24,17
+EMP-0117,Finance,Staff,L,31,Depok,2020-07-19,,Aktif,10000000,92.1,100,54,21
+EMP-0118,Operasional,Staff,P,28,Surabaya,2025-04-17,,Aktif,5700000,77.6,95,30,15
+EMP-0119,Marketing,Manager,L,48,Jakarta,2020-09-05,,Aktif,26200000,91.7,92,4,2
+EMP-0120,Operasional,Staff,P,44,Depok,2025-02-20,,Aktif,5100000,78.7,92,18,14
+EMP-0121,Operasional,Staff,L,37,Jakarta,2025-01-13,,Aktif,5600000,61.6,91,39,29
+EMP-0122,IT,Staff,P,27,Depok,2019-03-17,,Aktif,9900000,79.7,93,9,15
+EMP-0123,Sales,Senior Staff,P,25,Jakarta,2020-12-30,,Aktif,10600000,89.5,97,12,8
+EMP-0124,Operasional,Staff,P,39,Bandung,2021-04-25,,Aktif,5800000,92.4,95,34,15
+EMP-0125,Sales,Supervisor,P,23,Jakarta,2024-06-29,,Aktif,12200000,85.4,93,14,14
+EMP-0126,Marketing,Staff,P,35,Bandung,2022-02-23,,Aktif,8500000,76.4,93,45,18
+EMP-0127,Operasional,Supervisor,P,27,Bandung,2025-04-15,2025-12-20,Resign,12400000,83.6,93,14,29
+EMP-0128,Operasional,Supervisor,L,41,Surabaya,2020-11-16,2024-12-01,Resign,10700000,68.6,99,12,24
+EMP-0129,Sales,Senior Staff,P,44,Jakarta,2021-02-19,2024-05-24,Resign,10100000,77.1,99,22,19
+EMP-0130,Marketing,Staff,P,49,Jakarta,2019-02-10,,Aktif,7500000,81.9,92,56,20
+EMP-0131,Sales,Staff,P,42,Surabaya,2019-08-29,,Aktif,5600000,79.3,89,6,3
+EMP-0132,HR,Manager,L,49,Depok,2025-02-26,,Aktif,26800000,77.5,90,6,7
+EMP-0133,HR,Staff,P,38,Jakarta,2019-01-04,,Aktif,6600000,64.1,93,2,14
+EMP-0134,Operasional,Supervisor,L,30,Jakarta,2022-05-09,,Aktif,11000000,78.3,96,56,4
+EMP-0135,HR,Staff,P,41,Bandung,2026-02-05,,Aktif,8500000,75.1,100,54,28
+EMP-0136,Sales,Staff,P,46,Jakarta,2023-11-13,,Aktif,5900000,76.7,92,36,2
+EMP-0137,IT,Staff,P,43,Jakarta,2024-04-28,2024-12-29,Resign,9600000,79.5,97,15,23
+EMP-0138,Marketing,Manager,P,32,Jakarta,2021-01-31,,Aktif,20400000,76.4,99,59,14
+EMP-0139,Operasional,Manager,L,34,Bandung,2022-11-15,,Aktif,15800000,88.0,100,27,3
+EMP-0140,Marketing,Staff,P,27,Depok,2023-06-15,,Aktif,6800000,58.1,89,44,14
+EMP-0141,Operasional,Senior Staff,P,47,Bandung,2021-12-01,,Aktif,7300000,72.3,91,23,2
+EMP-0142,HR,Senior Staff,P,49,Bandung,2019-01-14,,Aktif,11900000,74.8,92,4,0
+EMP-0143,Sales,Staff,P,46,Jakarta,2026-05-05,,Aktif,7300000,64.9,100,58,9
+EMP-0144,Sales,Senior Staff,L,35,Depok,2022-03-18,,Aktif,8900000,83.2,90,30,13
+EMP-0145,Finance,Senior Staff,L,44,Depok,2025-03-18,,Aktif,10200000,92.8,100,56,5
+EMP-0146,Finance,Manager,P,38,Jakarta,2020-01-02,,Aktif,22400000,82.3,92,3,9
+EMP-0147,Marketing,Staff,P,48,Bandung,2019-03-11,,Aktif,8000000,71.2,100,15,8
+EMP-0148,Operasional,Staff,L,31,Surabaya,2025-11-28,,Aktif,6000000,65.7,91,54,19
+EMP-0149,Sales,Staff,L,31,Surabaya,2022-12-10,,Aktif,5800000,85.4,92,13,26
+EMP-0150,Operasional,Supervisor,P,43,Jakarta,2026-05-27,,Aktif,11400000,75.2,93,21,24
+EMP-0151,Operasional,Senior Staff,P,23,Jakarta,2022-09-25,2026-10-17,Resign,9000000,80.7,91,36,20
+EMP-0152,Operasional,Supervisor,L,35,Jakarta,2019-12-20,2021-05-18,Resign,11000000,58.1,89,1,28
+EMP-0153,Finance,Staff,P,33,Surabaya,2025-10-14,,Aktif,9100000,78.0,95,25,16
+EMP-0154,HR,Staff,P,25,Surabaya,2023-12-05,,Aktif,6400000,59.1,91,45,2
+EMP-0155,Operasional,Senior Staff,P,33,Jakarta,2021-08-04,,Aktif,9000000,82.6,99,22,14
+EMP-0156,HR,Staff,P,46,Jakarta,2019-08-07,2020-07-04,Resign,7400000,78.4,96,43,0
+EMP-0157,Operasional,Staff,L,35,Bandung,2020-12-03,2025-04-04,Resign,6300000,74.3,90,14,20
+EMP-0158,Sales,Staff,L,39,Jakarta,2023-05-10,,Aktif,5800000,86.2,94,20,17
+EMP-0159,Operasional,Manager,L,44,Jakarta,2023-11-02,,Aktif,19200000,74.7,93,14,6
+EMP-0160,Operasional,Staff,L,34,Surabaya,2024-05-01,,Aktif,5300000,77.7,90,31,1
+EMP-0161,Sales,Senior Staff,L,47,Depok,2021-07-18,,Aktif,7900000,74.6,99,43,28
+EMP-0162,HR,Staff,P,37,Surabaya,2020-08-06,,Aktif,7300000,73.3,93,54,10
+EMP-0163,Sales,Staff,L,34,Depok,2024-10-01,,Aktif,7100000,71.1,89,14,12
+EMP-0164,Operasional,Staff,P,21,Bandung,2022-05-16,,Aktif,6600000,80.3,100,44,5
+EMP-0165,Operasional,Manager,P,29,Surabaya,2020-11-26,,Aktif,19200000,64.2,92,48,11
+EMP-0166,Sales,Staff,P,27,Jakarta,2025-05-15,,Aktif,6700000,99.0,90,4,28
+EMP-0167,IT,Staff,L,47,Jakarta,2019-03-30,,Aktif,12800000,79.4,94,27,8
+EMP-0168,IT,Manager,P,48,Surabaya,2024-07-03,,Aktif,36600000,80.7,96,52,12
+EMP-0169,IT,Staff,P,21,Jakarta,2024-08-03,,Aktif,12500000,67.9,92,56,14
+EMP-0170,Sales,Staff,L,40,Depok,2019-03-22,,Aktif,5700000,97.4,100,17,3
+EMP-0171,Sales,Staff,P,29,Depok,2019-07-13,,Aktif,6200000,97.9,95,45,4
+EMP-0172,Marketing,Staff,P,21,Surabaya,2023-12-17,,Aktif,7700000,74.6,95,31,12
+EMP-0173,HR,Senior Staff,L,34,Jakarta,2023-07-13,,Aktif,9500000,96.3,98,36,17
+EMP-0174,Finance,Supervisor,L,47,Jakarta,2025-08-31,,Aktif,16100000,83.2,90,4,29
+EMP-0175,HR,Supervisor,L,45,Depok,2023-04-28,,Aktif,16100000,79.9,94,11,3
+EMP-0176,Marketing,Staff,P,40,Jakarta,2021-04-21,2024-11-18,Resign,8800000,69.1,99,11,21
+EMP-0177,Sales,Manager,P,26,Surabaya,2020-08-26,,Aktif,21500000,86.3,90,59,2
+EMP-0178,Sales,Staff,L,49,Depok,2023-11-09,,Aktif,6600000,90.5,91,22,19
+EMP-0179,Finance,Supervisor,L,28,Depok,2020-12-12,,Aktif,14500000,81.9,91,28,2
+EMP-0180,Operasional,Supervisor,L,43,Jakarta,2023-01-08,,Aktif,10000000,81.9,99,4,27
+EMP-0181,Operasional,Senior Staff,P,47,Bandung,2024-09-10,,Aktif,8500000,70.1,92,56,0
+EMP-0182,Sales,Senior Staff,P,25,Jakarta,2023-12-03,,Aktif,10900000,83.2,96,16,17
+EMP-0183,Operasional,Senior Staff,P,29,Jakarta,2022-09-07,,Aktif,8800000,60.3,96,34,21
+EMP-0184,IT,Staff,P,33,Bandung,2023-02-12,,Aktif,11300000,79.0,90,0,13
+EMP-0185,Operasional,Senior Staff,P,39,Depok,2019-01-05,,Aktif,7800000,72.7,94,38,15
+EMP-0186,Finance,Staff,L,35,Surabaya,2025-09-24,,Aktif,7600000,78.9,90,14,19
+EMP-0187,IT,Manager,P,25,Surabaya,2020-05-28,2022-10-17,Resign,34400000,59.2,95,6,16
+EMP-0188,Sales,Staff,P,23,Jakarta,2025-08-30,,Aktif,7400000,80.7,97,45,21
+EMP-0189,IT,Staff,L,30,Bandung,2019-04-08,,Aktif,12500000,94.6,99,5,19
+EMP-0190,HR,Staff,L,40,Jakarta,2025-10-22,,Aktif,8500000,75.9,100,38,29
+EMP-0191,HR,Staff,P,26,Surabaya,2022-06-07,,Aktif,8200000,78.0,99,8,11
+EMP-0192,Operasional,Staff,P,40,Depok,2026-07-18,,Aktif,6200000,97.7,91,21,15
+EMP-0193,Marketing,Staff,L,42,Jakarta,2023-12-19,,Aktif,9500000,71.0,100,25,28
+EMP-0194,Sales,Senior Staff,P,46,Bandung,2022-02-11,,Aktif,9400000,84.9,86,55,28
+EMP-0195,HR,Senior Staff,P,33,Surabaya,2021-12-04,,Aktif,11500000,64.2,100,4,1
+EMP-0196,Marketing,Supervisor,P,38,Jakarta,2022-03-02,,Aktif,15600000,63.7,92,26,19
+EMP-0197,Sales,Staff,L,43,Bandung,2019-07-22,,Aktif,6300000,73.7,100,46,9
+EMP-0198,IT,Staff,L,30,Jakarta,2025-11-02,,Aktif,11700000,88.9,93,13,12
+EMP-0199,Finance,Manager,P,29,Surabaya,2020-05-06,2022-12-10,Resign,28000000,78.1,96,25,22
+EMP-0200,Marketing,Staff,P,31,Depok,2026-06-02,,Aktif,7700000,67.4,96,53,29
+EMP-0201,IT,Staff,L,39,Surabaya,2022-03-19,,Aktif,11900000,86.8,95,7,24
+EMP-0202,Sales,Staff,L,28,Surabaya,2021-09-05,,Aktif,5700000,63.7,99,19,17
+EMP-0203,Sales,Staff,P,45,Surabaya,2021-09-11,,Aktif,6600000,92.5,89,1,2
+EMP-0204,Sales,Staff,P,38,Jakarta,2021-06-11,,Aktif,7400000,65.0,92,53,4
+EMP-0205,Marketing,Staff,L,34,Jakarta,2022-10-05,,Aktif,8900000,78.3,93,22,28
+EMP-0206,IT,Senior Staff,L,41,Surabaya,2022-10-10,,Aktif,17000000,70.6,100,8,19
+EMP-0207,Operasional,Staff,L,21,Bandung,2022-09-09,,Aktif,5600000,98.2,98,42,27
+EMP-0208,Sales,Senior Staff,L,37,Jakarta,2019-03-15,,Aktif,10600000,85.3,91,22,11
+EMP-0209,Sales,Senior Staff,L,24,Jakarta,2025-05-06,,Aktif,10200000,94.1,86,32,6
+EMP-0210,IT,Staff,P,27,Jakarta,2025-07-06,,Aktif,10300000,80.6,97,53,25
+EMP-0211,Sales,Staff,P,49,Jakarta,2020-02-13,,Aktif,6200000,89.4,95,56,23
+EMP-0212,Sales,Manager,P,44,Bandung,2025-02-22,,Aktif,19100000,92.1,93,28,2
+EMP-0213,IT,Staff,L,38,Surabaya,2025-04-25,,Aktif,11300000,88.1,94,26,13
+EMP-0214,Sales,Staff,L,41,Bandung,2024-10-09,2026-05-13,Resign,7800000,72.3,95,21,25
+EMP-0215,Sales,Staff,P,48,Jakarta,2021-02-10,,Aktif,6800000,86.2,86,16,26
+EMP-0216,Sales,Staff,L,38,Depok,2021-02-19,,Aktif,6700000,62.4,85,5,19
+EMP-0217,Finance,Staff,L,35,Jakarta,2020-10-20,2025-12-10,Resign,7500000,58.4,89,3,1
+EMP-0218,Operasional,Staff,P,22,Jakarta,2026-01-24,,Aktif,7000000,85.5,93,9,10
+EMP-0219,HR,Staff,L,47,Depok,2019-10-31,,Aktif,7200000,81.8,91,52,6
+EMP-0220,IT,Staff,P,27,Jakarta,2021-05-26,,Aktif,10200000,62.1,96,50,23
+EMP-0221,Sales,Senior Staff,P,35,Surabaya,2020-12-22,,Aktif,9900000,83.1,93,2,15
+EMP-0222,Finance,Staff,P,35,Surabaya,2023-10-20,,Aktif,8200000,81.2,92,9,28
+EMP-0223,IT,Staff,L,21,Bandung,2019-08-22,,Aktif,13100000,92.5,93,18,21
+EMP-0224,HR,Senior Staff,P,32,Jakarta,2025-06-11,,Aktif,10800000,62.1,85,17,17
+EMP-0225,Sales,Supervisor,P,27,Jakarta,2021-07-11,,Aktif,11000000,68.1,95,2,3
+EMP-0226,HR,Staff,L,21,Jakarta,2021-02-14,,Aktif,8100000,94.2,91,20,8
+EMP-0227,Operasional,Supervisor,L,41,Depok,2025-04-23,,Aktif,12400000,73.4,93,20,0
+EMP-0228,Operasional,Staff,P,21,Jakarta,2024-06-29,2025-12-20,Resign,5100000,67.7,95,48,16
+EMP-0229,Marketing,Manager,P,43,Jakarta,2023-07-18,,Aktif,24600000,81.8,92,25,3
+EMP-0230,Marketing,Senior Staff,P,48,Jakarta,2023-11-30,,Aktif,12600000,100.0,99,42,14
+EMP-0231,Sales,Senior Staff,L,33,Jakarta,2019-04-24,2022-07-28,Resign,10900000,71.8,100,41,15
+EMP-0232,Operasional,Staff,P,41,Surabaya,2022-07-23,,Aktif,7000000,98.2,99,31,7
+EMP-0233,IT,Supervisor,L,46,Jakarta,2021-10-29,,Aktif,19700000,78.8,90,31,10
+EMP-0234,Operasional,Staff,P,34,Bandung,2025-08-14,,Aktif,5400000,80.3,97,30,22
+EMP-0235,Sales,Supervisor,P,26,Bandung,2023-06-21,,Aktif,14500000,73.2,94,27,2
+EMP-0236,Sales,Senior Staff,L,48,Depok,2026-01-16,,Aktif,9500000,67.5,93,27,29
+EMP-0237,IT,Staff,P,36,Jakarta,2022-10-07,,Aktif,11800000,82.1,100,18,6
+EMP-0238,Operasional,Staff,L,39,Jakarta,2021-02-25,,Aktif,6900000,73.9,98,54,29
+EMP-0239,IT,Senior Staff,P,48,Bandung,2019-10-18,,Aktif,18300000,80.1,89,52,24
+EMP-0240,Operasional,Senior Staff,P,47,Jakarta,2021-12-27,,Aktif,9900000,70.8,96,34,12
+EMP-0241,Sales,Staff,L,38,Depok,2023-04-05,,Aktif,6100000,69.6,93,56,13
+EMP-0242,Finance,Supervisor,P,43,Surabaya,2022-02-25,,Aktif,14400000,85.0,95,55,28
+EMP-0243,Sales,Manager,P,25,Depok,2022-04-05,,Aktif,22700000,85.8,93,55,13
+EMP-0244,IT,Staff,P,21,Depok,2021-10-03,,Aktif,11500000,77.3,88,9,0
+EMP-0245,Operasional,Staff,L,33,Depok,2019-03-20,,Aktif,6600000,84.9,90,34,16
+EMP-0246,IT,Staff,L,47,Bandung,2020-02-24,,Aktif,9900000,86.0,97,12,8
+EMP-0247,Sales,Senior Staff,L,48,Bandung,2023-10-16,,Aktif,9500000,68.8,99,44,19
+EMP-0248,Finance,Staff,P,42,Bandung,2025-09-13,,Aktif,9900000,71.3,95,59,10
+EMP-0249,Operasional,Staff,L,28,Bandung,2023-03-27,,Aktif,5400000,69.7,99,35,25
+EMP-0250,IT,Staff,L,33,Jakarta,2020-01-14,,Aktif,10500000,89.4,93,18,27
+EMP-0251,Sales,Staff,L,22,Depok,2025-03-29,2026-09-13,Resign,5600000,67.4,94,46,22
+EMP-0252,Marketing,Staff,P,44,Bandung,2025-02-04,,Aktif,9300000,74.2,90,38,3
+EMP-0253,Finance,Staff,L,38,Surabaya,2021-03-26,,Aktif,9200000,70.5,100,38,13
+EMP-0254,Operasional,Staff,P,29,Depok,2026-05-14,,Aktif,5600000,82.7,98,45,18
+EMP-0255,Marketing,Staff,L,49,Bandung,2025-10-28,,Aktif,7200000,78.7,98,5,8
+EMP-0256,Sales,Staff,P,49,Surabaya,2021-09-27,,Aktif,6500000,80.4,95,30,0
+EMP-0257,IT,Supervisor,L,49,Depok,2026-06-21,,Aktif,23100000,88.9,91,53,16
+EMP-0258,IT,Senior Staff,L,28,Jakarta,2021-11-10,,Aktif,13100000,69.9,90,6,4
+EMP-0259,Operasional,Supervisor,P,38,Jakarta,2022-01-02,,Aktif,10300000,97.4,96,57,23
+EMP-0260,Sales,Staff,P,38,Bandung,2025-11-12,,Aktif,6800000,86.0,100,38,2
+EMP-0261,Finance,Senior Staff,L,34,Surabaya,2023-02-22,,Aktif,11700000,68.3,91,50,4
+EMP-0262,Finance,Supervisor,L,39,Jakarta,2020-05-27,,Aktif,14700000,81.6,100,16,23
+EMP-0263,Sales,Supervisor,P,42,Bandung,2024-09-28,,Aktif,12200000,79.1,96,35,17
+EMP-0264,IT,Senior Staff,L,23,Surabaya,2019-02-05,,Aktif,13900000,80.2,97,20,22
+EMP-0265,Finance,Manager,P,40,Depok,2025-06-02,,Aktif,26000000,82.2,91,3,29
+EMP-0266,IT,Senior Staff,P,40,Bandung,2022-07-25,,Aktif,14500000,68.4,95,10,28
+EMP-0267,Operasional,Staff,P,25,Surabaya,2022-10-01,,Aktif,6200000,77.8,91,11,28
+EMP-0268,IT,Senior Staff,P,25,Surabaya,2025-02-11,,Aktif,16500000,71.0,98,30,0
+EMP-0269,Operasional,Staff,P,42,Jakarta,2026-02-25,,Aktif,6800000,58.8,100,2,0
+EMP-0270,Sales,Senior Staff,P,37,Depok,2025-12-29,,Aktif,8900000,83.1,94,9,28
+EMP-0271,Sales,Staff,P,39,Jakarta,2024-12-17,,Aktif,7100000,72.9,92,8,28
+EMP-0272,Finance,Staff,P,43,Jakarta,2019-09-23,2020-04-23,Resign,8700000,76.2,100,41,16
+EMP-0273,HR,Staff,P,25,Bandung,2025-05-07,,Aktif,7900000,95.3,94,26,8
+EMP-0274,Marketing,Staff,L,43,Jakarta,2024-03-02,,Aktif,7600000,65.4,93,14,20
+EMP-0275,Sales,Senior Staff,L,44,Jakarta,2023-03-14,,Aktif,9100000,74.4,91,19,26
+EMP-0276,Marketing,Staff,L,26,Surabaya,2019-12-24,,Aktif,8800000,83.0,97,5,3
+EMP-0277,Operasional,Staff,P,49,Jakarta,2025-08-30,,Aktif,6500000,63.9,89,46,29
+EMP-0278,Sales,Staff,L,37,Depok,2024-08-21,2026-10-16,Resign,7200000,67.7,90,31,23
+EMP-0279,Marketing,Supervisor,P,43,Jakarta,2023-06-23,2025-01-30,Resign,14400000,74.7,100,38,29
+EMP-0280,Marketing,Manager,L,37,Surabaya,2024-12-28,,Aktif,21800000,79.0,89,5,24
+EMP-0281,Sales,Supervisor,P,38,Jakarta,2019-10-17,,Aktif,14300000,89.6,99,6,15
+EMP-0282,Sales,Senior Staff,P,29,Jakarta,2025-06-21,,Aktif,10500000,95.4,100,14,17
+EMP-0283,Marketing,Manager,L,47,Surabaya,2023-10-27,,Aktif,25300000,90.3,93,0,19
+EMP-0284,IT,Staff,P,43,Bandung,2024-11-15,,Aktif,9900000,90.3,89,13,14
+EMP-0285,Marketing,Staff,P,38,Bandung,2024-07-03,,Aktif,9200000,68.7,96,45,21
+EMP-0286,Marketing,Supervisor,L,44,Surabaya,2025-06-10,,Aktif,13500000,73.4,95,19,10
+EMP-0287,IT,Staff,L,46,Depok,2023-12-09,,Aktif,10300000,73.0,95,0,27
+EMP-0288,Finance,Staff,P,39,Surabaya,2020-09-09,,Aktif,7500000,69.1,96,51,21
+EMP-0289,IT,Manager,P,30,Bandung,2025-01-26,,Aktif,29000000,78.6,100,45,23
+EMP-0290,Marketing,Staff,L,32,Depok,2022-05-07,,Aktif,9400000,77.0,93,24,11
+EMP-0291,Finance,Supervisor,P,23,Bandung,2020-06-02,,Aktif,16700000,75.9,97,3,0
+EMP-0292,Sales,Senior Staff,L,42,Jakarta,2022-03-25,,Aktif,8200000,89.7,96,19,1
+EMP-0293,Operasional,Supervisor,L,41,Depok,2025-03-27,,Aktif,11700000,61.9,100,54,10
+EMP-0294,Operasional,Senior Staff,L,42,Depok,2022-11-12,2024-04-26,Resign,7200000,57.0,96,4,23
+EMP-0295,Operasional,Staff,L,42,Depok,2020-01-19,,Aktif,7100000,79.6,100,7,28
+EMP-0296,Sales,Staff,P,21,Surabaya,2021-08-02,,Aktif,5900000,87.7,90,38,20
+EMP-0297,Marketing,Staff,P,41,Surabaya,2026-07-27,,Aktif,8000000,81.9,96,0,7
+EMP-0298,Sales,Staff,P,34,Surabaya,2021-02-10,,Aktif,7600000,76.3,89,25,28
+EMP-0299,Finance,Supervisor,P,47,Depok,2019-01-30,,Aktif,18800000,87.8,98,54,3
+EMP-0300,Marketing,Manager,P,41,Jakarta,2020-08-18,2022-04-04,Resign,25000000,54.8,97,6,29
+EMP-0301,Sales,Staff,P,27,Bandung,2022-11-19,,Aktif,5600000,72.2,94,10,27
+EMP-0302,Operasional,Senior Staff,L,46,Depok,2025-02-10,,Aktif,7100000,78.0,94,13,3
+EMP-0303,IT,Staff,L,32,Jakarta,2024-01-11,2025-08-02,Resign,11700000,75.5,100,32,27
+EMP-0304,IT,Senior Staff,L,22,Jakarta,2023-06-26,,Aktif,13700000,87.6,96,6,1
+EMP-0305,Finance,Staff,P,27,Bandung,2026-02-04,,Aktif,8700000,93.4,91,26,18
+EMP-0306,HR,Senior Staff,P,47,Depok,2024-08-06,,Aktif,12300000,69.7,92,50,4
+EMP-0307,Sales,Senior Staff,P,30,Jakarta,2021-12-26,,Aktif,9500000,90.9,93,32,6
+EMP-0308,Finance,Staff,L,24,Bandung,2023-06-10,,Aktif,9500000,68.7,100,57,7
+EMP-0309,Marketing,Senior Staff,L,48,Bandung,2020-06-20,,Aktif,13300000,63.6,95,43,18
+EMP-0310,Operasional,Staff,P,42,Depok,2020-11-15,2022-04-25,Resign,6400000,64.3,99,32,22
+EMP-0311,Finance,Supervisor,L,37,Jakarta,2019-03-08,,Aktif,14800000,75.1,97,51,5
+EMP-0312,Marketing,Staff,P,34,Surabaya,2026-04-10,,Aktif,7000000,90.8,100,8,19
+EMP-0313,Operasional,Supervisor,L,29,Depok,2023-10-07,,Aktif,11100000,54.1,97,6,0
+EMP-0314,HR,Staff,L,35,Bandung,2023-04-27,,Aktif,6600000,95.6,96,34,10
+EMP-0315,HR,Staff,P,25,Jakarta,2020-12-01,,Aktif,8400000,72.6,97,57,28
+EMP-0316,Marketing,Senior Staff,P,44,Depok,2023-09-07,,Aktif,11700000,81.6,100,44,16
+EMP-0317,Sales,Staff,L,21,Depok,2022-01-30,,Aktif,6100000,66.9,92,40,22
+EMP-0318,Operasional,Senior Staff,L,28,Surabaya,2021-04-11,2025-10-31,Resign,9400000,74.0,100,3,7
+EMP-0319,IT,Manager,L,44,Depok,2019-05-15,,Aktif,30800000,87.0,98,38,22
+EMP-0320,Finance,Staff,L,38,Jakarta,2019-09-13,,Aktif,8900000,71.6,95,18,11
+EMP-0321,Finance,Staff,L,41,Jakarta,2021-07-04,,Aktif,10000000,86.9,94,52,7
+EMP-0322,Marketing,Senior Staff,P,27,Jakarta,2022-03-25,,Aktif,12500000,68.7,100,40,5
+EMP-0323,IT,Senior Staff,P,39,Depok,2025-07-28,,Aktif,13800000,70.4,92,20,5
+EMP-0324,IT,Staff,P,31,Jakarta,2024-12-25,,Aktif,9800000,78.5,97,44,26
+EMP-0325,Finance,Staff,L,46,Depok,2020-07-22,2024-10-18,Resign,9000000,67.1,100,46,7
+EMP-0326,IT,Staff,P,35,Bandung,2026-07-20,,Aktif,11600000,64.8,94,35,24
+EMP-0327,Sales,Senior Staff,L,49,Jakarta,2025-07-01,,Aktif,8800000,89.7,92,39,29
+EMP-0328,Finance,Staff,P,27,Jakarta,2023-03-25,,Aktif,8900000,90.0,93,29,5
+EMP-0329,Sales,Manager,L,39,Jakarta,2021-08-13,2025-05-28,Resign,17300000,67.7,89,14,15
+EMP-0330,Finance,Staff,L,22,Depok,2022-11-23,,Aktif,8000000,68.5,88,17,10
+EMP-0331,Operasional,Supervisor,L,25,Jakarta,2023-04-02,,Aktif,12900000,86.0,97,4,2
+EMP-0332,Operasional,Staff,L,43,Depok,2026-06-11,,Aktif,6800000,68.4,91,26,27
+EMP-0333,HR,Senior Staff,L,22,Bandung,2023-11-30,,Aktif,12400000,88.1,94,52,1
+EMP-0334,Sales,Staff,L,33,Bandung,2025-10-21,,Aktif,5600000,70.7,93,33,2
+EMP-0335,Finance,Staff,P,22,Jakarta,2022-06-20,,Aktif,8300000,75.9,99,16,17
+EMP-0336,Operasional,Staff,P,34,Depok,2020-01-16,,Aktif,6500000,91.4,92,26,14
+EMP-0337,Marketing,Staff,P,26,Depok,2025-03-05,,Aktif,8200000,83.5,98,35,10
+EMP-0338,IT,Supervisor,L,28,Jakarta,2022-03-26,,Aktif,23600000,84.3,96,12,0
+EMP-0339,Sales,Manager,P,23,Bandung,2025-07-23,,Aktif,21500000,84.4,93,21,0
+EMP-0340,HR,Staff,P,35,Jakarta,2024-12-08,2025-03-21,Resign,8600000,70.0,91,32,5
+EMP-0341,IT,Manager,L,40,Depok,2026-04-23,,Aktif,34600000,89.1,89,57,10
+EMP-0342,Operasional,Staff,P,36,Jakarta,2026-04-10,,Aktif,7100000,79.4,100,41,0
+EMP-0343,Marketing,Staff,L,48,Surabaya,2022-07-06,,Aktif,7100000,82.4,89,58,13
+EMP-0344,IT,Staff,P,44,Depok,2019-09-05,,Aktif,12900000,78.9,97,27,15
+EMP-0345,Marketing,Staff,L,28,Jakarta,2023-02-23,,Aktif,9000000,70.0,100,28,26
+EMP-0346,Sales,Staff,P,38,Jakarta,2022-06-01,,Aktif,6300000,83.6,93,25,19
+EMP-0347,Sales,Senior Staff,P,39,Jakarta,2023-06-21,,Aktif,10300000,86.2,95,14,17
+EMP-0348,Marketing,Staff,L,44,Surabaya,2022-07-10,,Aktif,8200000,78.8,100,15,12
+EMP-0349,Sales,Supervisor,P,36,Jakarta,2021-12-31,2026-03-14,Resign,13500000,62.3,93,17,6
+EMP-0350,Marketing,Staff,P,44,Jakarta,2026-03-15,,Aktif,8900000,84.2,91,29,29
+EMP-0351,Sales,Supervisor,L,35,Depok,2019-11-24,,Aktif,12400000,64.1,87,52,28
+EMP-0352,Operasional,Staff,P,40,Jakarta,2023-06-11,,Aktif,6000000,64.4,99,8,16
+EMP-0353,Finance,Staff,L,38,Jakarta,2019-09-12,,Aktif,8800000,74.4,94,41,2
+EMP-0354,Finance,Staff,P,41,Jakarta,2023-10-28,,Aktif,8400000,68.1,93,26,15
+EMP-0355,Operasional,Staff,P,36,Depok,2020-03-02,2026-07-17,Resign,6400000,58.6,100,42,6
+EMP-0356,Operasional,Staff,P,46,Surabaya,2020-04-02,,Aktif,6800000,59.0,95,42,1
+EMP-0357,HR,Senior Staff,L,40,Bandung,2023-02-20,,Aktif,12300000,90.1,93,38,10
+EMP-0358,Operasional,Staff,L,25,Depok,2023-12-26,2024-06-04,Resign,6000000,69.7,93,54,16
+EMP-0359,Sales,Staff,L,39,Jakarta,2020-11-28,,Aktif,5800000,84.1,93,50,24
+EMP-0360,Sales,Staff,L,25,Bandung,2026-05-20,,Aktif,6500000,87.0,99,56,14
+EMP-0361,HR,Staff,P,39,Bandung,2023-11-12,2026-05-21,Resign,8800000,72.7,94,8,21
+EMP-0362,Sales,Manager,L,27,Depok,2019-08-03,,Aktif,19000000,78.3,100,23,2
+EMP-0363,HR,Staff,L,32,Surabaya,2026-02-11,,Aktif,8000000,84.8,95,11,12
+EMP-0364,Marketing,Staff,P,31,Depok,2019-03-09,,Aktif,7900000,67.6,94,6,27
+EMP-0365,Sales,Staff,P,24,Depok,2023-01-19,2024-02-02,Resign,6100000,88.4,95,20,16
+EMP-0366,Operasional,Staff,L,27,Bandung,2026-05-26,,Aktif,7100000,87.8,96,24,18
+EMP-0367,IT,Supervisor,L,49,Surabaya,2021-10-26,,Aktif,21800000,84.6,96,45,13
+EMP-0368,Operasional,Senior Staff,P,47,Surabaya,2019-05-23,,Aktif,8900000,77.8,99,22,26
+EMP-0369,Sales,Manager,P,39,Jakarta,2022-06-23,,Aktif,16800000,78.8,96,38,20
+EMP-0370,Finance,Staff,L,29,Jakarta,2024-04-04,,Aktif,7500000,72.2,94,50,17
+EMP-0371,Finance,Staff,L,43,Surabaya,2022-11-16,,Aktif,9500000,97.5,97,21,7
+EMP-0372,Sales,Staff,L,34,Jakarta,2022-04-03,,Aktif,5700000,100.0,99,28,27
+EMP-0373,Marketing,Senior Staff,P,33,Bandung,2025-06-30,,Aktif,12800000,64.8,96,11,17
+EMP-0374,Sales,Senior Staff,P,49,Jakarta,2023-07-10,,Aktif,10600000,80.4,98,50,0
+EMP-0375,IT,Senior Staff,P,41,Depok,2021-11-03,,Aktif,14600000,88.0,94,55,13
+EMP-0376,Sales,Staff,P,47,Jakarta,2019-12-05,,Aktif,7800000,74.8,93,31,3
+EMP-0377,Sales,Staff,L,26,Jakarta,2025-05-28,,Aktif,7500000,87.7,93,44,5
+EMP-0378,Operasional,Staff,L,28,Bandung,2024-08-10,,Aktif,7100000,68.1,88,2,11
+EMP-0379,IT,Supervisor,L,45,Surabaya,2022-10-01,,Aktif,22200000,86.2,97,59,18
+EMP-0380,HR,Staff,L,33,Jakarta,2024-04-07,,Aktif,8400000,80.8,94,28,10
+EMP-0381,Marketing,Staff,L,25,Jakarta,2022-12-18,,Aktif,7900000,75.3,93,46,16
+EMP-0382,Marketing,Staff,P,33,Depok,2020-03-16,,Aktif,9100000,92.2,100,21,28
+EMP-0383,Operasional,Staff,L,24,Jakarta,2019-10-12,2021-08-06,Resign,6600000,78.6,91,48,9
+EMP-0384,IT,Staff,P,27,Surabaya,2024-10-09,,Aktif,11400000,83.5,91,15,6
+EMP-0385,Sales,Staff,L,29,Surabaya,2019-01-22,,Aktif,6600000,81.4,92,25,19
+EMP-0386,IT,Manager,L,29,Bandung,2021-05-31,,Aktif,37900000,82.4,90,48,29
+EMP-0387,Sales,Staff,P,29,Bandung,2024-07-03,,Aktif,7200000,98.0,98,21,12
+EMP-0388,Operasional,Senior Staff,P,43,Surabaya,2022-10-08,,Aktif,9200000,72.2,91,0,0
+EMP-0389,Operasional,Senior Staff,L,31,Jakarta,2025-01-30,,Aktif,7300000,82.6,88,45,25
+EMP-0390,Finance,Staff,L,22,Jakarta,2026-05-20,,Aktif,8300000,82.9,97,38,1
+EMP-0391,Finance,Manager,L,33,Jakarta,2023-02-16,2025-03-22,Resign,22000000,73.1,91,17,28
+EMP-0392,Sales,Supervisor,P,23,Jakarta,2025-06-05,,Aktif,12000000,74.2,90,58,27
+EMP-0393,Sales,Staff,L,38,Surabaya,2019-05-05,,Aktif,7500000,74.7,98,13,7
+EMP-0394,Marketing,Staff,P,25,Surabaya,2020-04-04,,Aktif,8100000,71.4,97,55,1
+EMP-0395,Marketing,Staff,L,43,Bandung,2020-06-20,2025-04-07,Resign,8600000,58.6,86,27,19
+EMP-0396,Operasional,Staff,L,27,Depok,2025-09-26,,Aktif,5500000,71.3,94,28,1
+EMP-0397,IT,Supervisor,P,26,Depok,2024-05-25,,Aktif,19300000,80.0,92,4,9
+EMP-0398,IT,Staff,L,39,Depok,2026-05-19,,Aktif,11100000,83.3,91,45,18
+EMP-0399,Marketing,Staff,L,23,Surabaya,2024-06-29,,Aktif,7200000,73.6,95,55,7
+EMP-0400,Marketing,Staff,P,46,Jakarta,2020-12-20,,Aktif,9400000,79.4,95,6,24
+EMP-0401,IT,Staff,P,46,Depok,2024-12-16,,Aktif,10700000,80.4,93,6,10
+EMP-0402,HR,Manager,L,23,Bandung,2021-05-18,,Aktif,20100000,84.3,91,11,19
+EMP-0403,Operasional,Senior Staff,P,33,Jakarta,2022-11-02,,Aktif,8000000,74.4,97,10,17
+EMP-0404,Sales,Staff,P,31,Jakarta,2022-05-18,2025-09-07,Resign,7500000,61.9,92,20,24
+EMP-0405,IT,Staff,P,37,Jakarta,2023-05-30,,Aktif,9700000,81.4,93,16,1
+EMP-0406,HR,Staff,L,41,Bandung,2021-09-03,,Aktif,7700000,90.1,100,1,22
+EMP-0407,Sales,Senior Staff,P,30,Jakarta,2022-03-15,,Aktif,8800000,82.3,96,44,13
+EMP-0408,IT,Staff,L,21,Jakarta,2024-12-12,,Aktif,9800000,78.6,88,22,18
+EMP-0409,Operasional,Staff,P,49,Depok,2022-04-03,2025-03-09,Resign,5200000,71.6,100,9,20
+EMP-0410,Sales,Manager,L,40,Depok,2023-11-17,2025-05-02,Resign,22900000,67.6,96,38,4
+EMP-0411,Sales,Staff,P,38,Jakarta,2019-07-13,,Aktif,7400000,75.7,88,57,2
+EMP-0412,Sales,Staff,P,45,Depok,2019-10-03,,Aktif,6600000,86.7,94,39,13
+EMP-0413,Operasional,Staff,P,41,Jakarta,2019-05-13,2020-04-18,Resign,6100000,91.8,100,16,18
+EMP-0414,Operasional,Senior Staff,L,35,Jakarta,2023-10-05,2026-11-30,Resign,9200000,74.9,93,9,3
+EMP-0415,HR,Staff,P,27,Surabaya,2021-06-01,,Aktif,8800000,74.3,95,5,10
+EMP-0416,Operasional,Senior Staff,P,45,Depok,2022-11-27,,Aktif,7700000,86.5,92,2,6
+EMP-0417,Sales,Manager,P,44,Jakarta,2019-09-27,2021-06-07,Resign,19900000,64.5,98,25,12
+EMP-0418,Marketing,Staff,P,44,Surabaya,2022-12-30,,Aktif,8900000,60.9,92,54,17
+EMP-0419,IT,Staff,L,34,Bandung,2025-05-10,,Aktif,11200000,84.0,94,18,2
+EMP-0420,Finance,Staff,L,28,Depok,2024-09-28,,Aktif,7900000,88.5,96,30,0

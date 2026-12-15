@@ -15,7 +15,7 @@ function kind(h, rows) {
   const v = rows.map(r => r[h]).filter(x => x !== '' && x != null)
   if (!v.length) return 'kategori'
   if (v.filter(x => !isNaN(num(x))).length / v.length >= .9) return 'angka'
-  if (v.filter(x => /[-\/]/.test(x) && !isNaN(Date.parse(x))).length / v.length >= .9) return 'tanggal'
+  if (v.filter(x => /^\s*(\d{4}[-\/]\d{1,2}([-\/]\d{1,2})?|\d{1,2}[-\/]\d{1,2}[-\/]\d{2,4})/.test(x) && !isNaN(Date.parse(x))).length / v.length >= .9) return 'tanggal'
   return 'kategori'
 }
 const mk = (h, rows) => { const t = {}; h.forEach(c => (t[c] = kind(c, rows))); return { h, rows, t } }
@@ -75,24 +75,62 @@ function fmtNum(v, f, dec) {
   const [dv, u] = SH[f === 'rpshort' ? 'short' : f].find(([q]) => Math.abs(v) >= q) || [1, '']
   return (f === 'rpshort' ? 'Rp ' : '') + nf(v / dv) + u
 }
-const mkKpi = nd => ({ title: 'Total ' + (nd.h.find(h => nd.t[h] === 'angka') || nd.h[0]), col: nd.h.find(h => nd.t[h] === 'angka') || nd.h[0], agg: 'sum', basis: 'all', per: 'ym', nf: 'id', dec: 0, size: 40, color: '#111111', bg: '#ffffff', target: 0, cmp: true, spark: true })
-function kpiCalc(k, d) {
-  if (!d || !k) return null
-  const A = rows => k.agg === 'count' ? rows.filter(r => r[k.col] !== '' && r[k.col] != null).length : aggf(rows.map(r => num(r[k.col])).filter(v => !isNaN(v)), k.agg)
-  const dc = d.h.find(h => d.t[h] === 'tanggal')
+const KD = {
+  title: 'KPI', col: '', agg: 'sum', dcol: '', per: 'ym', basis: 'all', pick: '', cmp: 'prev', dmode: 'pct', nf: 'id', dec: 0, pre: '', suf: '', flt: [],
+  tshow: true, tsize: 13, tcolor: '#777777', tweight: 500, titalic: false, talign: 'left',
+  size: 40, fit: true, color: '#111111', weight: 600, italic: false, vfont: '', valign: 'left',
+  sshow: true, sub: '', ssize: 12, scolor: '#777777', salign: 'left',
+  dshow: true, dsize: 12, ucolor: '#16a34a', dcolor: '#dc2626', dalign: 'left', dtext: '',
+  spark: true, sstyle: 'line', sn: 12, spcolor: '', sdot: true, sph: 36, target: 0, tbar: '', layout: 'stack'
+}
+const nk = k => { const al = k.align || 'left', cm = k.cmp === true ? 'prev' : k.cmp === false ? 'none' : k.cmp; return { ...KD, talign: al, valign: al, salign: al, dalign: al, ...k, cmp: cm || 'prev' } }
+const mkKpi = nd => { const c = nd.h.find(h => nd.t[h] === 'angka') || nd.h[0]; return { ...KD, title: 'Total ' + c, col: c } }
+const newKpiSheet = (nd, id, n) => ({ id, name: 'KPI ' + (n + 1), kind: 'kpi', k: mkKpi(nd), x: 24 + (n % 3) * 316, y: 24 + Math.floor(n / 3) * 246, w: 296, h: 230, s: { ...TS_BASE } })
+function kpiCalc(k0, d) {
+  const k = nk(k0)
+  if (!d || !k.col) return null
+  const rows = mkFd(d, k.flt || []).rows, f = v => fmtNum(v, k.nf, k.dec)
+  const A = rs => k.agg === 'count' ? rs.filter(r => r[k.col] !== '' && r[k.col] != null).length : aggf(rs.map(r => num(r[k.col])).filter(v => !isNaN(v)), k.agg)
+  const dc = k.dcol && d.h.includes(k.dcol) ? k.dcol : d.h.find(h => d.t[h] === 'tanggal')
   let series = []
   if (dc) {
     const g = new Map()
-    d.rows.forEach(r => { const [l, o] = grp(r[dc], k.per); if (!g.has(l)) g.set(l, { o, rows: [] }); g.get(l).rows.push(r) })
+    rows.forEach(r => { const [l, o] = grp(r[dc], k.per); if (!g.has(l)) g.set(l, { o, rows: [] }); g.get(l).rows.push(r) })
     series = [...g.entries()].sort((a, b) => a[1].o - b[1].o).map(([l, e]) => ({ l, v: A(e.rows) }))
   }
-  const last = series.length ? series[series.length - 1].v : null, prev = series.length > 1 ? series[series.length - 2].v : null
-  return { value: k.basis === 'last' && last != null ? last : A(d.rows), series, delta: last != null && prev ? (last - prev) / Math.abs(prev) * 100 : null }
+  let ci = series.length - 1
+  if (k.basis === 'pick' && k.pick) { const i = series.findIndex(q => q.l === k.pick); if (i >= 0) ci = i }
+  const cur = ci >= 0 ? series[ci] : null
+  let cmp = null
+  if (cur && k.cmp === 'prev') cmp = series[ci - 1] || null
+  if (cur && k.cmp === 'yoy') { const lb = cur.l.replace(/^\d{4}/, y => String(+y - 1)); cmp = series.find(q => q.l === lb) || null }
+  const delta = cur && cmp && cmp.v !== 0 ? (cur.v - cmp.v) / Math.abs(cmp.v) * 100 : null
+  const value = k.basis === 'all' || !cur ? A(rows) : cur.v
+  const N = k.sn > 0 ? k.sn : series.length, sp = series.slice(Math.max(0, ci + 1 - N), ci + 1)
+  const ag = (AGG[k.agg] || '').toLowerCase()
+  let exp = k.basis === 'all' || !cur ? `Nilai utama: ${ag} ${k.col} dari semua ${rows.length} baris = ${k.pre}${f(value)}${k.suf}.` : `Nilai utama: ${ag} ${k.col} periode ${cur.l} = ${k.pre}${f(value)}${k.suf}.`
+  if (k.cmp !== 'none' && dc) exp += delta != null ? ` Perbandingan: ${cur.l} (${f(cur.v)}) vs ${cmp.l} (${f(cmp.v)}).` : ' Perbandingan belum tersedia: periode pembanding tidak ditemukan atau bernilai 0.'
+  if (k.cmp !== 'none' && !dc) exp += ' Perbandingan butuh kolom tanggal.'
+  return { value, series, sp, cur, cmp, delta, dabs: cur && cmp ? cur.v - cmp.v : 0, exp }
 }
-const Spark = ({ s, color }) => {
-  const mn = Math.min(...s), r = Math.max(...s) - mn || 1
-  const pts = s.map((v, i) => `${i / (s.length - 1) * 100},${27 - (v - mn) / r * 25}`).join(' ')
-  return <svg viewBox="0 0 100 28" preserveAspectRatio="none" className="spark"><polyline points={pts} fill="none" stroke={color} strokeWidth="2" vectorEffect="non-scaling-stroke" /></svg>
+function deltaText(k, c) {
+  if (!c || c.delta == null) return ''
+  const up = c.delta >= 0, p = fmtNum(Math.abs(c.delta), 'id', 1) + '%', a = fmtNum(Math.abs(c.dabs), k.nf, k.dec)
+  const v = k.dmode === 'abs' ? a : k.dmode === 'both' ? `${a} (${p})` : p
+  return `${up ? '▲' : '▼'} ${v} · ${(k.dtext || '{a} vs {b}').replace('{a}', c.cur.l).replace('{b}', c.cmp.l)}`
+}
+function Spark({ s, color, style, dot, h }) {
+  const el = useRef(), [w, setW] = useState(200)
+  useEffect(() => { const rs = () => setW(el.current.clientWidth || 200); rs(); const ro = new ResizeObserver(rs); ro.observe(el.current); return () => ro.disconnect() }, [])
+  const mn = Math.min(...s), mx = Math.max(...s), r = mx - mn || 1, pd = 4, n = s.length
+  const X = i => (n < 2 ? w / 2 : pd + i / (n - 1) * (w - 2 * pd)), Y = v => h - pd - (mx === mn ? 0.5 : (v - mn) / r) * (h - 2 * pd)
+  const pts = s.map((v, i) => `${X(i)},${Y(v)}`).join(' '), bw = Math.max(2, (w - 2 * pd) / n * 0.65)
+  return <div ref={el} style={{ width: '100%', height: h }}><svg width={w} height={h}>
+    {style === 'bar' && s.map((v, i) => { const bh = Math.max(2, h - pd - Y(v)); return <rect key={i} x={X(i) - bw / 2} y={h - pd - bh} width={bw} height={bh} rx="1.5" fill={color} opacity={i === n - 1 ? 1 : 0.45} /> })}
+    {style === 'area' && <polygon points={`${X(0)},${h - pd} ${pts} ${X(n - 1)},${h - pd}`} fill={color} opacity="0.18" />}
+    {style !== 'bar' && <polyline points={pts} fill="none" stroke={color} strokeWidth="2" strokeLinejoin="round" />}
+    {dot && style !== 'bar' && <circle cx={X(n - 1)} cy={Y(s[n - 1])} r="3.2" fill={color} />}
+  </svg></div>
 }
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des']
 const P2 = n => String(n).padStart(2, '0')
@@ -184,71 +222,171 @@ function drawRich(g, text, x0, y0, W, o) {
   })
 }
 function KpiStyle({ k, up }) {
-  const K = { ...KDEF, ...k }
+  const K = nk(k), AL = { left: 'Kiri', center: 'Tengah', right: 'Kanan' }
+  const al = key => <select value={K[key]} onChange={e => up({ [key]: e.target.value })}>{Object.entries(AL).map(([a, n]) => <option key={a} value={a}>{n}</option>)}</select>
+  const wt = key => <select value={K[key]} onChange={e => up({ [key]: +e.target.value })}>{[300, 400, 500, 600, 700, 800].map(w => <option key={w} value={w}>{w}</option>)}</select>
+  const ck = (key, l) => <label className="f"><input type="checkbox" checked={K[key]} onChange={e => up({ [key]: e.target.checked })} /> {l}</label>
+  const tx = key => <input type="text" value={K[key]} onChange={e => up({ [key]: e.target.value })} />
   return <>
-    <F l="Keterangan di bawah angka"><input type="text" value={K.sub} onChange={e => up({ sub: e.target.value })} /></F>
-    <div className="row"><F l="Awalan (mis. Rp)"><input type="text" value={K.pre} onChange={e => up({ pre: e.target.value })} /></F><F l="Akhiran (mis. unit)"><input type="text" value={K.suf} onChange={e => up({ suf: e.target.value })} /></F></div>
-    <div className="row"><F l="Rata"><select value={K.align} onChange={e => up({ align: e.target.value })}><option value="left">Kiri</option><option value="center">Tengah</option><option value="right">Kanan</option></select></F><F l="Tebal angka"><select value={K.weight} onChange={e => up({ weight: +e.target.value })}>{[400, 500, 600, 700, 800].map(w => <option key={w} value={w}>{w}</option>)}</select></F></div>
-    <div className="row"><F l="Ukuran judul (px)"><Num v={K.tsize} min={9} max={30} on={v => up({ tsize: v })} /></F><F l="Warna judul"><Color v={K.tcolor} on={v => up({ tcolor: v })} /></F></div>
-    <div className="row"><F l="Sudut (px)"><Num v={K.radius} max={40} on={v => up({ radius: v })} /></F><F l="Warna tepi"><Color v={K.border} on={v => up({ border: v })} /></F></div>
+    <div className="sec"><b>Judul</b>{ck('tshow', 'Tampilkan')}
+      <div className="row"><F l="Ukuran (px)"><Num v={K.tsize} min={8} max={40} on={v => up({ tsize: v })} /></F><F l="Warna"><Color v={K.tcolor} on={v => up({ tcolor: v })} /></F></div>
+      <div className="row"><F l="Tebal">{wt('tweight')}</F><F l="Rata">{al('talign')}</F></div>{ck('titalic', 'Miring')}</div>
+    <div className="sec"><b>Angka</b>
+      <div className="row"><F l="Ukuran (px)"><Num v={K.size} min={12} max={140} on={v => up({ size: v })} /></F><F l="Warna"><Color v={K.color} on={v => up({ color: v })} /></F></div>
+      {ck('fit', 'Otomatis menyesuaikan lebar kartu')}
+      <div className="row"><F l="Tebal">{wt('weight')}</F><F l="Rata">{al('valign')}</F></div>
+      <F l="Font"><select value={K.vfont} onChange={e => up({ vfont: e.target.value })}><option value="">Ikut chart</option>{FONTS.map(f => <option key={f}>{f}</option>)}</select></F>
+      <div className="row"><F l="Awalan">{tx('pre')}</F><F l="Akhiran">{tx('suf')}</F></div>{ck('italic', 'Miring')}</div>
+    <div className="sec"><b>Keterangan</b>{ck('sshow', 'Tampilkan')}<F l="Teks">{tx('sub')}</F>
+      <div className="row"><F l="Ukuran (px)"><Num v={K.ssize} min={8} max={30} on={v => up({ ssize: v })} /></F><F l="Warna"><Color v={K.scolor} on={v => up({ scolor: v })} /></F></div><F l="Rata">{al('salign')}</F></div>
+    <div className="sec"><b>Perbandingan</b>{ck('dshow', 'Tampilkan')}
+      <div className="row"><F l="Ukuran (px)"><Num v={K.dsize} min={8} max={30} on={v => up({ dsize: v })} /></F><F l="Rata">{al('dalign')}</F></div>
+      <div className="row"><F l="Warna naik"><Color v={K.ucolor} on={v => up({ ucolor: v })} /></F><F l="Warna turun"><Color v={K.dcolor} on={v => up({ dcolor: v })} /></F></div>
+      <F l="Teks (pakai {a} periode utama, {b} pembanding)"><input type="text" placeholder="{a} vs {b}" value={K.dtext} onChange={e => up({ dtext: e.target.value })} /></F></div>
+    <div className="sec"><b>Sparkline</b>{ck('spark', 'Tampilkan')}
+      <div className="row"><F l="Gaya"><select value={K.sstyle} onChange={e => up({ sstyle: e.target.value })}><option value="line">Garis</option><option value="area">Area</option><option value="bar">Batang</option></select></F><F l="Periode terakhir (0 = semua)"><Num v={K.sn} max={500} on={v => up({ sn: v })} /></F></div>
+      <div className="row"><F l="Warna"><Color v={K.spcolor || K.color} on={v => up({ spcolor: v })} /></F><F l="Tinggi (px)"><Num v={K.sph} min={16} max={200} on={v => up({ sph: v })} /></F></div>
+      <div className="row">{ck('sdot', 'Titik akhir')}<button onClick={() => up({ spcolor: '' })}>Ikut warna angka</button></div></div>
+    <div className="sec"><b>Target & tata letak</b>
+      <div className="row"><F l="Target (0 = mati)"><Num v={K.target} max={1e12} on={v => up({ target: v })} /></F><F l="Warna bar"><Color v={K.tbar || K.color} on={v => up({ tbar: v })} /></F></div>
+      <F l="Tata letak"><select value={K.layout} onChange={e => up({ layout: e.target.value })}><option value="stack">Vertikal</option><option value="split">Kiri-kanan (sparkline di kanan)</option></select></F></div>
   </>
 }
-function tileBuild(d0, c, w, h) {
-  const d = mkD(d0, c.calc || [], c.tov || {}), fd = mkFd(d, c.flt || [])
+const TS_BASE = { bg: '#ffffff', bw: 1, bc: '#e5e5e5', bs: 'solid', rad: 14, sh: false, sx: 0, sy: 4, sb: 16, sc: '#000000', sa: 15, pad: 0, op: 100 }
+const DCV = { w: 0, h: 0, gap: 16, pad: 24 }
+const TS = { bg: '#ffffff', bw: 1, bc: '#e5e5e5', bs: 'solid', rad: 14, sh: false, sx: 0, sy: 4, sb: 16, sc: '#000000', sa: 15, pad: 0, op: 100 }
+const TSP = {
+  polos: { n: 'Polos', s: { bw: 0, sh: false } },
+  kartu: { n: 'Kartu', s: { bw: 1, bc: '#e5e5e5', sh: true, sx: 0, sy: 4, sb: 16, sc: '#000000', sa: 12 } },
+  outline: { n: 'Outline', s: { bw: 2, bc: '#111111', bs: 'solid', sh: false } },
+  tegas: { n: 'Bayangan tegas', s: { bw: 0, sh: true, sx: 0, sy: 10, sb: 30, sc: '#000000', sa: 28 } }
+}
+const hexA = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a / 100})` }
+function drawBox(g, s, x, y, w, h) {
+  g.save(); g.globalAlpha = s.op / 100
+  if (s.sh) { g.shadowColor = hexA(s.sc, s.sa); g.shadowBlur = s.sb; g.shadowOffsetX = s.sx; g.shadowOffsetY = s.sy }
+  g.fillStyle = s.bg; g.beginPath(); g.roundRect(x, y, w, h, s.rad); g.fill(); g.restore()
+  if (s.bw > 0 && s.bs !== 'none') {
+    g.save(); g.globalAlpha = s.op / 100; g.strokeStyle = s.bc; g.lineWidth = s.bw
+    g.setLineDash(s.bs === 'dashed' ? [s.bw * 3, s.bw * 2] : s.bs === 'dotted' ? [s.bw, s.bw * 2] : [])
+    g.beginPath(); g.roundRect(x + s.bw / 2, y + s.bw / 2, w - s.bw, h - s.bw, Math.max(0, s.rad - s.bw / 2)); g.stroke(); g.restore()
+  }
+}
+// relasi tabel: baris tabel "banyak" dicocokkan ke satu baris tabel "satu"; kolom tabel kedua ikut muncul sebagai Nama.kolom
+function joinAll(tabs, main, rels) {
+  const mt = tabs.find(t => t.id === main) || tabs[0]
+  if (!mt) return null
+  const h = [...mt.h], t = { ...mt.t }; let rows = mt.rows
+  const joined = new Set([mt.id]), nm = id => tabs.find(q => q.id === id).name
+  const col = (id, c) => (id === mt.id ? c : `${nm(id)}.${c}`)
+  let go = true
+  while (go) {
+    go = false
+    for (const r of rels) {
+      if (!joined.has(r.from) || joined.has(r.to)) continue
+      const tt = tabs.find(q => q.id === r.to), ft = col(r.from, r.fromCol)
+      if (!tt || !h.includes(ft)) continue
+      const idx = new Map(); tt.rows.forEach(x => { const k = String(x[r.toCol]); if (!idx.has(k)) idx.set(k, x) })
+      const add = tt.h.filter(c => c !== r.toCol)
+      add.forEach(c => { const n = `${tt.name}.${c}`; if (!h.includes(n)) h.push(n); t[n] = tt.t[c] })
+      rows = rows.map(x => { const m = idx.get(String(x[ft])), o = { ...x }; add.forEach(c => { o[`${tt.name}.${c}`] = m ? m[c] : '' }); return o })
+      joined.add(r.to); go = true
+    }
+  }
+  return { h, t, rows }
+}
+function relStats(tabs, r) {
+  const f = tabs.find(t => t.id === r.from), t = tabs.find(q => q.id === r.to)
+  if (!f || !t || !f.rows.length) return 0
+  const s = new Set(t.rows.map(x => String(x[r.toCol])))
+  return Math.round(f.rows.filter(x => s.has(String(x[r.fromCol]))).length / f.rows.length * 100)
+}
+function suggestRels(tabs, rels) {
+  const out = []
+  tabs.forEach(A => tabs.forEach(B => {
+    if (A.id === B.id) return
+    B.h.forEach(bc => {
+      const bv = B.rows.map(r => String(r[bc])), bs = new Set(bv)
+      if (bs.size !== bv.length || bs.size < 2) return
+      A.h.forEach(ac => {
+        if (rels.some(r => r.from === A.id && r.fromCol === ac && r.to === B.id && r.toCol === bc)) return
+        const av = [...new Set(A.rows.map(r => String(r[ac])))].filter(v => v !== '')
+        if (av.length < 2) return
+        const hit = av.filter(v => bs.has(v)).length / av.length
+        if (hit >= 0.8) out.push({ from: A.id, fromCol: ac, to: B.id, toCol: bc, pct: Math.round(hit * 100), same: ac === bc })
+      })
+    })
+  }))
+  return out.sort((a, b) => b.same - a.same || b.pct - a.pct).slice(0, 4)
+}
+function tileBuild(d, c, w, h) {
+  const fd = mkFd(d, c.flt || [])
   if (!d.h.includes(c.x)) return null
   const ys = c.ys.filter(y => d.t[y] === 'angka' && y !== c.x)
   if (!ys.length) return null
   const view = mkView(fd, c.x, c.gmode), pv = mkPv(view, c.cby, c.x, ys, c.st.agg)
   const ref = c.ref || { w: 900, h: 520 }, st2 = scaleSt(c.st, Math.max(0.7, Math.min(1.3, Math.min(w / ref.w, h / ref.h))))
-  return buildOption(pv ? pv.d : view, pv ? pv.ys : ys, c.x, c.type, pv ? { ...st2, agg: 'sum' } : st2, { w, h }, { mv() {}, open() {} })
+  const r = buildOption(pv ? pv.d : view, pv ? pv.ys : ys, c.x, c.type, pv ? { ...st2, agg: 'sum' } : st2, { w, h }, { mv() {}, open() {} })
+  if (r) r.o.backgroundColor = 'transparent'
+  return r
 }
 const DR = {}
-function ChartTile({ t, d0 }) {
-  const el = useRef(), ch = useRef(), [sz, setSz] = useState({ w: 400, h: t.h })
+function ChartTile({ tid, cfg, d }) {
+  const el = useRef(), ch = useRef(), [sz, setSz] = useState({ w: 400, h: 300 })
   useEffect(() => {
-    const c = echarts.init(el.current); ch.current = c; DR[t.id] = c
+    const c = echarts.init(el.current); ch.current = c; DR[tid] = c
     const rs = () => { c.resize(); setSz({ w: c.getWidth(), h: c.getHeight() }) }; rs()
     const ro = new ResizeObserver(rs); ro.observe(el.current)
-    return () => { ro.disconnect(); c.dispose(); delete DR[t.id] }
+    return () => { ro.disconnect(); c.dispose(); delete DR[tid] }
   }, [])
-  useEffect(() => { const o = d0 && tileBuild(d0, t.cfg, sz.w, sz.h); o ? ch.current.setOption(o.o, true) : ch.current.clear() }, [d0, t.cfg, sz])
+  useEffect(() => { const o = d && cfg && tileBuild(d, cfg, sz.w, sz.h); o ? ch.current.setOption(o.o, true) : ch.current.clear() }, [d, cfg, sz])
   return <div ref={el} style={{ width: '100%', height: '100%' }} />
 }
-function KpiCard({ k: k0, c, font, sel, onClick }) {
-  const k = { ...KDEF, ...k0 }, up = c && c.delta != null && c.delta >= 0
-  return (
-    <div className={'kcard' + (sel ? ' sel' : '')} style={{ background: k.bg, fontFamily: font + ', sans-serif', textAlign: k.align, borderColor: k.border, borderRadius: k.radius }} onClick={onClick}>
-      <div className="kt" style={{ fontSize: k.tsize, color: k.tcolor }}>{k.title}</div>
-      <div className="kv" style={{ fontSize: `min(${k.size}px, 14cqw)`, color: k.color, fontWeight: k.weight }}>{c ? k.pre + fmtNum(c.value, k.nf, k.dec) + k.suf : '-'}</div>
-      <div className="ks" style={{ color: k.tcolor, minHeight: 16 }}>{k.sub}</div>
-      <div className="kd" style={{ color: up ? '#16a34a' : '#dc2626' }}>{k.cmp && c && c.delta != null ? `${up ? '▲' : '▼'} ${fmtNum(Math.abs(c.delta), 'id', 1)}% vs periode sebelumnya` : ''}</div>
-      <div className="kb">
-        {k.spark && c && c.series.length > 1 && <Spark s={c.series.map(q => q.v)} color={k.color} />}
-        {k.target > 0 && c && <div className="kp"><div className="lb"><div style={{ width: Math.min(100, c.value / k.target * 100) + '%', background: k.color }} /></div><span>{fmtNum(c.value / k.target * 100, 'id', 0)}% dari target</span></div>}
-      </div>
-    </div>
-  )
+function KpiCard({ k: k0, c, font, onClick }) {
+  const k = nk(k0), ff = (k.vfont || font) + ', sans-serif', up = c && c.delta != null && c.delta >= 0
+  const T = k.tshow && <div className="kt" style={{ fontSize: k.tsize, color: k.tcolor, fontWeight: k.tweight, fontStyle: k.titalic ? 'italic' : 'normal', textAlign: k.talign }}>{k.title}</div>
+  const V = <div className="kv" style={{ fontSize: k.fit ? `min(${k.size}px, 14cqw)` : k.size + 'px', color: k.color, fontWeight: k.weight, fontStyle: k.italic ? 'italic' : 'normal', textAlign: k.valign, fontFamily: ff }}>{c ? k.pre + fmtNum(c.value, k.nf, k.dec) + k.suf : '-'}</div>
+  const S = k.sshow && <div className="ks" style={{ fontSize: k.ssize, color: k.scolor, textAlign: k.salign }}>{k.sub}</div>
+  const D = k.dshow && k.cmp !== 'none' && <div className="kd" style={{ fontSize: k.dsize, color: up ? k.ucolor : k.dcolor, textAlign: k.dalign }}>{deltaText(k, c)}</div>
+  const B = <div className="kb">
+    {k.spark && c && c.sp.length > 1 && <Spark s={c.sp.map(q => q.v)} color={k.spcolor || k.color} style={k.sstyle} dot={k.sdot} h={k.sph} />}
+    {k.target > 0 && c && <div className="kp"><div className="lb"><div style={{ width: Math.min(100, c.value / k.target * 100) + '%', background: k.tbar || k.color }} /></div><span>{fmtNum(c.value / k.target * 100, 'id', 0)}% dari target</span></div>}
+  </div>
+  return <div className={'kcard' + (k.layout === 'split' ? ' split' : '')} style={{ fontFamily: font + ', sans-serif' }} onClick={onClick}>
+    {k.layout === 'split' ? <><div className="kl">{T}{V}{S}{D}</div><div className="kr">{B}</div></> : <>{T}{V}{S}{D}{B}</>}
+  </div>
 }
-function KpiTile({ t, d0, font }) {
-  const c = useMemo(() => (d0 ? kpiCalc(t.k, mkFd(mkD(d0, t.calc || [], t.tov || {}), t.flt || [])) : null), [d0, t])
-  return <KpiCard k={t.k} c={c} font={font} sel={false} onClick={() => {}} />
+function KpiTile({ k, d, font }) {
+  const c = useMemo(() => kpiCalc(k, d), [k, d])
+  return <KpiCard k={k} c={c} font={font} onClick={() => {}} />
 }
-function drawKpi(g, k0, c, x0, y0, W, H, f) {
-  const k = { ...KDEF, ...k0 }, ax = k.align === 'center' ? x0 + W / 2 : k.align === 'right' ? x0 + W - 16 : x0 + 16
-  g.textBaseline = 'top'; g.textAlign = k.align
-  g.fillStyle = k.bg; g.strokeStyle = k.border; g.beginPath(); g.roundRect(x0, y0, W, H, k.radius); g.fill(); g.stroke()
-  g.fillStyle = k.tcolor; g.font = `500 ${k.tsize}px ${f}`; g.fillText(k.title, ax, y0 + 14)
-  const vs = Math.min(k.size, W * 0.14), vy = y0 + 14 + k.tsize + 6
-  g.fillStyle = k.color; g.font = `${k.weight} ${vs}px ${f}`; g.fillText(c ? k.pre + fmtNum(c.value, k.nf, k.dec) + k.suf : '-', ax, vy)
-  if (k.sub) { g.fillStyle = k.tcolor; g.font = `400 12px ${f}`; g.fillText(k.sub, ax, vy + vs * 1.15) }
-  if (k.cmp && c && c.delta != null) { g.fillStyle = c.delta >= 0 ? '#16a34a' : '#dc2626'; g.font = `400 12px ${f}`; g.fillText(`${c.delta >= 0 ? '▲' : '▼'} ${fmtNum(Math.abs(c.delta), 'id', 1)}% vs periode sebelumnya`, ax, y0 + H - 78) }
-  if (k.spark && c && c.series.length > 1) {
-    const v = c.series.map(q => q.v), mn = Math.min(...v), r = Math.max(...v) - mn || 1
-    g.strokeStyle = k.color; g.lineWidth = 2; g.beginPath()
-    v.forEach((y, j) => { const px = x0 + 16 + j / (v.length - 1) * (W - 32), py = y0 + H - 28 - (y - mn) / r * 26; j ? g.lineTo(px, py) : g.moveTo(px, py) }); g.stroke()
+function drawKpi(g, k0, c, x0, y0, W, H, f, bare) {
+  const k = nk(k0), pad = 16, split = k.layout === 'split', lw = split ? W / 2 - pad : W - 2 * pad, lx = x0 + pad
+  const ff = k.vfont ? k.vfont + ', sans-serif' : f, ax = al => (al === 'center' ? lx + lw / 2 : al === 'right' ? lx + lw : lx)
+  const txt = (s, al, font, color, y) => { g.textAlign = al; g.font = font; g.fillStyle = color; g.fillText(s, ax(al), y) }
+  g.save(); g.textBaseline = 'top'
+  if (!bare) drawBox(g, TS_BASE, x0, y0, W, H)
+  let y = y0 + pad
+  if (k.tshow) { txt(k.title, k.talign, `${k.titalic ? 'italic ' : ''}${k.tweight} ${k.tsize}px ${f}`, k.tcolor, y); y += k.tsize * 1.5 + 2 }
+  const vs = k.fit ? Math.min(k.size, W * 0.14) : k.size
+  txt(c ? k.pre + fmtNum(c.value, k.nf, k.dec) + k.suf : '-', k.valign, `${k.italic ? 'italic ' : ''}${k.weight} ${vs}px ${ff}`, k.color, y); y += vs * 1.1 + 2
+  if (k.sshow) { txt(k.sub, k.salign, `400 ${k.ssize}px ${f}`, k.scolor, y); y += Math.max(16, k.ssize * 1.5) + 2 }
+  if (k.dshow && k.cmp !== 'none') txt(deltaText(k, c), k.dalign, `400 ${k.dsize}px ${f}`, c && c.delta >= 0 ? k.ucolor : k.dcolor, y)
+  const bx = split ? x0 + W / 2 + 8 : x0 + pad, bw = split ? W / 2 - pad - 8 : W - 2 * pad; let bot = y0 + H - pad
+  if (k.target > 0 && c) { g.fillStyle = '#eee'; g.fillRect(bx, bot - 14, bw, 6); g.fillStyle = k.tbar || k.color; g.fillRect(bx, bot - 14, bw * Math.min(1, c.value / k.target), 6); g.textAlign = 'left'; g.font = `400 12px ${f}`; g.fillStyle = '#777'; g.fillText(`${fmtNum(c.value / k.target * 100, 'id', 0)}% dari target`, bx, bot - 2 - 0); bot -= 36 }
+  if (k.spark && c && c.sp.length > 1) {
+    const v = c.sp.map(q => q.v), n = v.length, mn = Math.min(...v), mx = Math.max(...v), r = mx - mn || 1, h = k.sph, col = k.spcolor || k.color
+    const X = i => bx + 4 + i / (n - 1) * (bw - 8), Y = q => bot - 4 - (mx === mn ? 0.5 : (q - mn) / r) * (h - 8)
+    g.fillStyle = col; g.strokeStyle = col; g.lineWidth = 2
+    if (k.sstyle === 'bar') v.forEach((q, i) => { const b = Math.max(2, bot - 4 - Y(q)), w = Math.max(2, (bw - 8) / n * 0.65); g.globalAlpha = i === n - 1 ? 1 : 0.45; g.fillRect(X(i) - w / 2, bot - 4 - b, w, b) })
+    else {
+      g.beginPath(); v.forEach((q, i) => (i ? g.lineTo(X(i), Y(q)) : g.moveTo(X(i), Y(q))))
+      if (k.sstyle === 'area') { g.save(); g.lineTo(X(n - 1), bot - 4); g.lineTo(X(0), bot - 4); g.closePath(); g.globalAlpha = 0.18; g.fill(); g.restore(); g.beginPath(); v.forEach((q, i) => (i ? g.lineTo(X(i), Y(q)) : g.moveTo(X(i), Y(q)))) }
+      g.stroke(); if (k.sdot) { g.beginPath(); g.arc(X(n - 1), Y(v[n - 1]), 3.2, 0, 7); g.fill() }
+    }
+    g.globalAlpha = 1
   }
-  if (k.target > 0 && c) { g.fillStyle = '#eee'; g.fillRect(x0 + 16, y0 + H - 14, W - 32, 6); g.fillStyle = k.color; g.fillRect(x0 + 16, y0 + H - 14, (W - 32) * Math.min(1, c.value / k.target), 6) }
-  g.textAlign = 'left'
+  g.restore()
 }
 function buildOption(d, ys, x, type, st, sz, cb) {
   if (!ys.length) return null
@@ -366,7 +504,7 @@ function RichInput({ v, on, rows = 2 }) {
   )
 }
 
-const NAMES = { title: 'Judul & subjudul', legend: 'Legend', axis: 'Sumbu', color: 'Warna', label: 'Label', filter: 'Filter data', cols: 'Kolom & tipe', ref: 'Label data & garis', source: 'Tempel / link data', export: 'Export & simpan', kstyle: 'Gaya kartu KPI', dtitle: 'Judul dashboard' }
+const NAMES = { title: 'Judul & subjudul', legend: 'Legend', axis: 'Sumbu', color: 'Warna', label: 'Label', filter: 'Filter data', cols: 'Kolom & tipe', ref: 'Label data & garis', source: 'Tempel / link data', export: 'Export & simpan', kstyle: 'Gaya kartu KPI', dtitle: 'Judul dashboard', rel: 'Tabel & relasi', tstyle: 'Gaya tile' }
 const FPS = {}
 function Floating({ name, z, title, onClose, onFocus, children }) {
   const idx = Object.keys(NAMES).indexOf(name) % 5
@@ -377,24 +515,29 @@ function Floating({ name, z, title, onClose, onFocus, children }) {
     const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up) }
     window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up)
   }
-  return <div className="float" style={{ left: p.x, top: p.y, zIndex: z }} onMouseDown={onFocus}><div className="fh" onMouseDown={down}><b>{title}</b><button onClick={onClose}>×</button></div><div className="fb">{children}</div></div>
+  return <div className={'float' + (name === 'rel' || name === 'kstyle' ? ' w2' : '')} style={{ left: p.x, top: p.y, zIndex: z }} onMouseDown={onFocus}><div className="fh" onMouseDown={down}><b>{title}</b><button onClick={onClose}>×</button></div><div className="fb">{children}</div></div>
 }
 
 export default function App() {
-  const [d0, setD] = useState(null), [x, setX] = useState(null), [ysel, setYsel] = useState(new Set())
+  const nameRef = useRef(''), [tabs, setTabs] = useState([]), [main, setMain] = useState(null), [rels, setRels] = useState([]), [x, setX] = useState(null), [ysel, setYsel] = useState(new Set())
   const [type, setType] = useState('bar'), [st, setSt] = useState(DEF), [pops, setPops] = useState([])
-  const [ld, setLd] = useState(null), [fmt, setFmt] = useState('png'), [scale, setScale] = useState(2), [sz, setSz] = useState({ w: 800, h: 520 }), [adding, setAdding] = useState(false), [selL, setSelL] = useState(0), [showTable, setShowTable] = useState(true), [sw, setSw] = useState(340), [page, setPage] = useState(0), [gmode, setGmode] = useState('asli'), [mode, setMode] = useState('chart'), [kpis, setKpis] = useState([]), [ksel, setKsel] = useState(0)
+  const [ld, setLd] = useState(null), [fmt, setFmt] = useState('png'), [scale, setScale] = useState(2), [sz, setSz] = useState({ w: 800, h: 520 }), [adding, setAdding] = useState(false), [selL, setSelL] = useState(0), [showTable, setShowTable] = useState(true), [sw, setSw] = useState(340), [page, setPage] = useState(0), [gmode, setGmode] = useState('asli'), [mode, setMode] = useState('chart'), [sheets, setSheets] = useState([]), [asheet, setAsheet] = useState(null), [ksel, setKsel] = useState(null)
   const el = useRef(), chart = useRef(), addRef = useRef(false)
   const [flt, setFlt] = useState([]), [cby, setCby] = useState(''), [calc, setCalc] = useState([]), [tov, setTov] = useState({}), [zm, setZm] = useState({}), [hv, setHv] = useState(0)
   const [cn, setCn] = useState(''), [ce, setCe] = useState(''), [cerr, setCerr] = useState(''), [paste, setPaste] = useState(''), [url, setUrl] = useState(''), [esz, setEsz] = useState('auto'), [cw, setCw] = useState(1200), [ch, setCh] = useState(800)
   const H = useRef({ s: [], i: -1 }), lock = useRef(0)
-  const [tiles, setTiles] = useState([]), [dsel, setDsel] = useState(null), [dtitle, setDt] = useState('Dashboard'), [dsub, setDs] = useState(''), [dbg, setDbg] = useState('#f5f6fa'), [editId, setEditId] = useState(null), [dst, setDst] = useState(DST)
+  const [tiles, setTiles] = useState([]), [dsel, setDsel] = useState(null), [dtitle, setDt] = useState('Dashboard'), [dsub, setDs] = useState(''), [dbg, setDbg] = useState('#f5f6fa'), [dst, setDst] = useState(DST), [dcv, setDcv] = useState(DCV), [rb, setRb] = useState({ a: '', ac: '', b: '', bc: '' })
   const focusPop = n => setZm(m => ({ ...m, [n]: Math.max(20, ...Object.values(m)) + 1 }))
   const setPop = n => { setPops(a => (a.includes(n) ? a : [...a, n])); focusPop(n) }
   const togPop = n => (pops.includes(n) ? setPops(a => a.filter(q => q !== n)) : setPop(n))
   const closePop = n => setPops(a => a.filter(q => q !== n))
+  const d0 = useMemo(() => joinAll(tabs, main, rels), [tabs, main, rels])
+  const setD = nd => { setTabs(nd ? [{ id: 't1', name: nameRef.current || 'Data', ...nd }] : []); setMain(nd ? 't1' : null); setRels([]) }
   const d = useMemo(() => mkD(d0, calc, tov), [d0, calc, tov])
   const fd = useMemo(() => mkFd(d, flt), [d, flt])
+  useEffect(() => {
+    if (d && x && !d.h.includes(x)) { const nx = d.h.find(c => d.t[c] !== 'angka') || d.h[0]; setX(nx); setYsel(new Set(d.h.filter(c => c !== nx && d.t[c] === 'angka'))); setFlt([]); setCby('') }
+  }, [d])
   const set = (k, v) => setSt(s => ({ ...s, [k]: v })), setM = (k, v) => setSt(s => ({ ...s, m: { ...s.m, [k]: v } }))
   const ys = d ? d.h.filter(h => ysel.has(h) && h !== x && d.t[h] === 'angka') : []
   const rec = d ? recommend(d, x, ys.length) : { list: [], why: '' }
@@ -406,13 +549,13 @@ export default function App() {
 
   const load = (h, rows) => {
     const nd = mk(h, rows), nx = h.find(c => nd.t[c] !== 'angka') || h[0], yy = numCols(nd, nx)
-    setD(nd); setX(nx); setYsel(new Set(yy)); setPage(0); setGmode('asli'); setTiles([]); setDsel(null); setEditId(null); setFlt([]); setCby(''); setCalc([]); setTov({}); setKpis([mkKpi(nd)]); setKsel(0); setType(recommend(nd, nx, yy.length).list[0] || 'bar')
+    setD(nd); setX(nx); setYsel(new Set(yy)); setPage(0); setGmode('asli'); setTiles([]); setDsel(null); setFlt([]); setCby(''); setCalc([]); setTov({}); setSheets([{ id: 's1', name: 'Sheet 1', kind: 'chart', cfg: null }, newKpiSheet(nd, 'k1', 0)]); setAsheet('s1'); setKsel('k1'); setType(recommend(nd, nx, yy.length).list[0] || 'bar')
   }
   const parseJson = t => {
     let j; try { j = JSON.parse(t) } catch { return alert('File JSON tidak valid.') }
-    if (j && j.rows && j.h) {
-      load(j.h, j.rows); if (j.cfg) restore(j.cfg); if (j.kpis) setKpis(j.kpis); setTiles((j.tiles || []).map(t => (j.v >= 3 ? t : { ...t, span: Math.min(12, (t.span || 3) * 2) })))
-      if (j.dash) { setDt(j.dash.dtitle || 'Dashboard'); setDs(j.dash.dsub || ''); setDbg(j.dash.dbg || '#f5f6fa'); if (j.dash.dst) setDst({ ...DST, ...j.dash.dst }) }
+    if (j && ((j.rows && j.h) || j.tabs)) {
+      if (j.tabs) { const f0 = j.tabs.find(t => t.id === j.main) || j.tabs[0]; load(f0.h, f0.rows); setTabs(j.tabs.map(t => ({ ...t, ...mk(t.h, t.rows) }))); setMain(f0.id); setRels(j.rels || []) } else load(j.h, j.rows); applyProject(j)
+      if (j.dash) { setDt(j.dash.dtitle || 'Dashboard'); setDs(j.dash.dsub || ''); setDbg(j.dash.dbg || '#f5f6fa'); if (j.dash.dst) setDst({ ...DST, ...j.dash.dst }); if (j.dash.dcv) setDcv({ ...DCV, ...j.dash.dcv }) }
       return
     }
     const sc = j && (j.cfg || (j.st && j.x ? j : null) || (j.x && j.style ? { ...j, st: j.style } : null))
@@ -444,16 +587,50 @@ export default function App() {
     load([x, ...keys], ys.map((h, i) => { const o = { [x]: h }; keys.forEach(k => (o[k] = m.get(k)[i])); return o }))
   }
   const setY = (h, on) => setYsel(s => { const n = new Set(s); on ? n.add(h) : n.delete(h); return n })
-  const addK = () => { setKpis(a => [...a, { ...mkKpi(d), title: 'KPI baru' }]); setKsel(kpis.length) }
-  const delK = () => { setKpis(a => a.filter((_, i) => i !== ksel)); setKsel(0) }
+  const ksh = sheets.find(q => q.id === ksel && q.kind === 'kpi'), ksheets = sheets.filter(q => q.kind === 'kpi')
+  const upSheet = (id, q) => setSheets(a => a.map(o => (o.id === id ? { ...o, ...q } : o)))
+  const upKpi = (id, q) => setSheets(a => a.map(o => (o.id === id ? { ...o, k: { ...o.k, ...q } } : o)))
+  const cf = mode === 'kpi' && ksh ? (ksh.k.flt || []) : flt
+  const setCf = v => { const nv = typeof v === 'function' ? v(cf) : v; if (mode === 'kpi' && ksh) upKpi(ksh.id, { flt: nv }); else setFlt(nv) }
+  const defaultCfg = () => { const nx = d.h.find(c => d.t[c] !== 'angka') || d.h[0], yy = d.h.filter(c => c !== nx && d.t[c] === 'angka'); return { x: nx, ys: yy, type: recommend(d, nx, yy.length).list[0] || 'bar', st: { ...DEF, font: st.font }, gmode: 'asli', flt: [], cby: '' } }
+  const selectSheet = id => { const q = sheets.find(o => o.id === id); if (!q) return; if (q.kind === 'chart') { restore(q.cfg || defaultCfg()); setAsheet(id) } else setKsel(id) }
+  const newSheet = () => { const id = nid(), cfg = defaultCfg(); setSheets(a => [...a, { id, name: 'Sheet ' + (a.filter(o => o.kind === 'chart').length + 1), kind: 'chart', cfg }]); restore(cfg); setAsheet(id) }
+  const addKpi = () => { const id = nid(), n = ksheets.length; setSheets(a => [...a, newKpiSheet(d, id, n)]); setKsel(id) }
+  const dupSheet = id => {
+    const q = sheets.find(o => o.id === id), id2 = nid(), c = JSON.parse(JSON.stringify(q)); c.id = id2; c.name = q.name + ' (salinan)'
+    if (q.kind === 'kpi') { c.x = (q.x || 0) + 24; c.y = (q.y || 0) + 24 }
+    setSheets(a => [...a, c]); if (q.kind === 'chart') { restore(c.cfg || defaultCfg()); setAsheet(id2) } else setKsel(id2)
+  }
+  const delSheet = id => {
+    const q = sheets.find(o => o.id === id), left = sheets.filter(o => o.id !== id)
+    setSheets(left); setTiles(a => a.filter(t => t.sheet !== id)); setDsel(null)
+    if (q.kind === 'chart' && id === asheet) { const nx = left.find(o => o.kind === 'chart'); if (nx) { restore(nx.cfg || defaultCfg()); setAsheet(nx.id) } }
+    if (q.kind === 'kpi' && id === ksel) setKsel((left.find(o => o.kind === 'kpi') || {}).id || null)
+  }
+  const renameSheet = id => { const q = sheets.find(o => o.id === id), n = window.prompt('Nama sheet', q.name); if (n && n.trim()) upSheet(id, { name: n.trim() }) }
+  const tidyKpi = () => setSheets(a => { let x = 24, y = 24, rh = 0, c = 0; return a.map(o => { if (o.kind !== 'kpi') return o; if (c === 3) { c = 0; x = 24; y += rh + 16; rh = 0 } const r = { ...o, x, y }; x += o.w + 16; rh = Math.max(rh, o.h); c++; return r }) })
+  const kMove = (e, q) => {
+    e.preventDefault(); e.stopPropagation(); setKsel(q.id)
+    const sx = e.clientX, sy = e.clientY, x0 = q.x, y0 = q.y
+    const mv = ev => upSheet(q.id, { x: Math.max(0, Math.round(x0 + ev.clientX - sx)), y: Math.max(0, Math.round(y0 + ev.clientY - sy)) })
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up) }
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up)
+  }
+  const kResize = (e, q, mode2) => {
+    e.preventDefault(); e.stopPropagation(); setKsel(q.id)
+    const sx = e.clientX, sy = e.clientY, w0 = q.w, h0 = q.h
+    const mv = ev => { const u = {}; if (mode2.includes('w')) u.w = Math.max(120, Math.round(w0 + ev.clientX - sx)); if (mode2.includes('h')) u.h = Math.max(80, Math.round(h0 + ev.clientY - sy)); upSheet(q.id, u) }
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up) }
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up)
+  }
   const exportKpi = () => {
-    const W = 280, H = 180, G = 16, C = Math.min(3, kpis.length), R = Math.ceil(kpis.length / C), S = 2
-    const cv = document.createElement('canvas'); cv.width = (C * (W + G) + G) * S; cv.height = (R * (H + G) + G) * S
-    const g = cv.getContext('2d'); g.scale(S, S); g.fillStyle = '#fff'; g.fillRect(0, 0, cv.width, cv.height)
-    kpis.forEach((k, i) => drawKpi(g, k, kpiCalc(k, fd), G + (i % C) * (W + G), G + Math.floor(i / C) * (H + G), W, H, st.font + ', sans-serif'))
+    const ks = ksheets, S = 2, mx = Math.max(...ks.map(o => o.x + o.w)) + 24, my = Math.max(...ks.map(o => o.y + o.h)) + 24
+    const cv = document.createElement('canvas'); cv.width = mx * S; cv.height = my * S
+    const g = cv.getContext('2d'); g.scale(S, S); g.fillStyle = '#fff'; g.fillRect(0, 0, mx, my)
+    ks.forEach(o => { const q = { ...TS, ...o.s }, pd = q.pad + (q.bs !== 'none' ? q.bw : 0); drawBox(g, q, o.x, o.y, o.w, o.h); drawKpi(g, o.k, kpiCalc(o.k, d), o.x + pd, o.y + pd, o.w - 2 * pd, o.h - 2 * pd, st.font + ', sans-serif', true) })
     save(cv.toDataURL('image/png'), 'kpi.png')
   }
-  const clear = () => { setKpis([]); setD(null); setX(null); setYsel(new Set()); setFlt([]); setCby(''); setCalc([]); setTov({}); document.getElementById('f').value = '' }
+  const clear = () => { setSheets([]); setAsheet(null); setKsel(null); setD(null); setX(null); setYsel(new Set()); setFlt([]); setCby(''); setCalc([]); setTov({}); document.getElementById('f').value = '' }
   const startRz = e => {
     e.preventDefault()
     const mv = ev => setSw(Math.min(640, Math.max(220, ev.clientX)))
@@ -492,13 +669,13 @@ export default function App() {
     const c = echarts.init(div, null, { width: w, height: h }); c.setOption({ ...o, animation: false })
     save(c.getDataURL({ type: ty, pixelRatio: 1, backgroundColor: st.bg }), 'chart.' + fmt); c.dispose(); div.remove()
   }
-  const cfg = { x, ys: [...ysel], type, st, gmode, flt, cby, calc, tov }, cj = JSON.stringify(cfg)
-  const saveProject = () => saveText(JSON.stringify({ v: 3, h: d0 && d0.h, rows: d0 && d0.rows, cfg, kpis, tiles, dash: { dtitle, dsub, dbg, dst } }), 'application/json', 'proyek-chart.json')
-  const restore = c => { setX(c.x); setYsel(new Set(c.ys)); setType(c.type); setSt({ ...DEF, ...c.st }); setGmode(c.gmode || 'asli'); setFlt(c.flt || []); setCby(c.cby || ''); setCalc(c.calc || []); setTov(c.tov || {}) }
+  const cfg = { x, ys: [...ysel], type, st, gmode, flt, cby }, cj = JSON.stringify(cfg)
+  const saveProject = () => saveText(JSON.stringify({ v: 5, tabs: tabs.map(({ id, name, h, rows }) => ({ id, name, h, rows })), main, rels, calc, tov, sheets, asheet, ksel, tiles, dash: { dtitle, dsub, dbg, dst, dcv } }), 'application/json', 'proyek-chart.json')
+  const restore = c => { setX(c.x); setYsel(new Set(c.ys)); setType(c.type); setSt({ ...DEF, ...c.st }); setGmode(c.gmode || 'asli'); setFlt(c.flt || []); setCby(c.cby || ''); if (c.calc) setCalc(c.calc); if (c.tov) setTov(c.tov) }
   const saveText = (txt, mime, name) => { const u = URL.createObjectURL(new Blob([txt], { type: mime })); save(u, name); setTimeout(() => URL.revokeObjectURL(u), 1500) }
   const undo = () => { const h = H.current; if (h.i > 0) { h.i--; lock.current = Date.now() + 700; restore(JSON.parse(h.s[h.i])); setHv(v => v + 1) } }
   const redo = () => { const h = H.current; if (h.i < h.s.length - 1) { h.i++; lock.current = Date.now() + 700; restore(JSON.parse(h.s[h.i])); setHv(v => v + 1) } }
-  useEffect(() => { H.current = { s: [], i: -1 } }, [d0])
+  useEffect(() => { H.current = { s: [], i: -1 } }, [d0, asheet])
   useEffect(() => {
     if (!d0) return
     const t = setTimeout(() => { const h = H.current; if (Date.now() < lock.current || h.s[h.i] === cj) return; h.s = [...h.s.slice(0, h.i + 1), cj].slice(-60); h.i = h.s.length - 1; setHv(v => v + 1) }, 350)
@@ -513,35 +690,56 @@ export default function App() {
     document.addEventListener('paste', f); return () => document.removeEventListener('paste', f)
   })
   const sd = (k, v) => setDst(o => ({ ...o, [k]: v }))
-  const autoLayout = () => setTiles(ts => {
-    const out = []; let i = 0
+  const autoLayout = () => setTiles(all => {
+    const ts = all.filter(t => !t.fl), out = []; let i = 0
     while (i < ts.length) {
       if (ts[i].kind === 'kpi') { let j = i; while (j < ts.length && ts[j].kind === 'kpi' && j - i < 4) j++; for (let q = i; q < j; q++) out.push({ ...ts[q], span: 12 / (j - i), h: 190 }); i = j }
       else if (ts[i + 1] && ts[i + 1].kind === 'chart') { out.push({ ...ts[i], span: 6, h: 360 }, { ...ts[i + 1], span: 6, h: 360 }); i += 2 }
       else { out.push({ ...ts[i], span: 12, h: 380 }); i++ }
     }
-    return out
+    return [...out, ...all.filter(t => t.fl)]
   })
   const startResize = (e, t, mode) => {
     e.preventDefault(); e.stopPropagation(); setDsel(t.id)
-    const gap = 16, cw = (document.querySelector('.dgrid').clientWidth - gap * 11) / 12
+    const gap = dcv.gap, cw = (document.querySelector('.dgrid').clientWidth - gap * 11) / 12
     const sx = e.clientX, sy = e.clientY, sh = t.h, w0 = document.getElementById('tile-' + t.id).getBoundingClientRect().width
     const mv = ev => {
       const q = {}
-      if (mode.includes('w')) q.span = Math.max(2, Math.min(12, Math.round((w0 + ev.clientX - sx + gap) / (cw + gap))))
-      if (mode.includes('h')) q.h = Math.max(120, Math.min(1000, Math.round((sh + ev.clientY - sy) / 10) * 10))
+      if (mode.includes('w')) { if (t.fl) q.w = Math.max(80, Math.round(w0 + ev.clientX - sx)); else q.span = Math.max(2, Math.min(12, Math.round((w0 + ev.clientX - sx + gap) / (cw + gap)))) }
+      if (mode.includes('h')) q.h = t.fl ? Math.max(60, Math.round(sh + ev.clientY - sy)) : Math.max(120, Math.min(1000, Math.round((sh + ev.clientY - sy) / 10) * 10))
       setTiles(a => a.map(o => (o.id === t.id ? { ...o, ...q } : o)))
     }
     const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up) }
     window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up)
   }
   const nid = () => Math.random().toString(36).slice(2, 8)
-  const addTile = (kind, k) => { const id = nid(); setTiles(a => [...a, kind === 'kpi' ? { id, kind, k, flt, calc, tov, span: 3, h: 190 } : { id, kind, cfg: { ...JSON.parse(cj), ref: { w: sz.w, h: sz.h } }, span: 6, h: 360 }]); setDsel(id) }
-  const addAllKpi = () => kpis.forEach(k => addTile('kpi', k))
-  const editTile = t => { restore(t.cfg); setEditId(t.id); setMode('chart') }
-  const updateTile = () => { setTiles(a => a.map(o => (o.id === editId ? { ...o, cfg: { ...JSON.parse(cj), ref: { w: sz.w, h: sz.h } } } : o))); setEditId(null); setMode('dash') }
+  const addTile = sid => {
+    const q = sheets.find(o => o.id === sid); if (!q) return
+    const id = nid(), kpi = q.kind === 'kpi'
+    setTiles(a => [...a, { id, sheet: sid, kind: q.kind, span: kpi ? 3 : 6, h: kpi ? Math.max(q.h || 230, 120) : 360, s: kpi ? { ...TS, ...(q.s || {}) } : { ...TS, bg: (q.cfg && q.cfg.st.bg) || TS.bg } }]); setDsel(id)
+  }
+  const editTile = t => { selectSheet(t.sheet); setMode(t.kind === 'kpi' ? 'kpi' : 'chart') }
+  useEffect(() => {
+    if (!d0 || !asheet) return
+    setSheets(a => a.map(o => (o.id === asheet && o.kind === 'chart' ? { ...o, cfg: { ...JSON.parse(cj), ref: sz.w > 200 && sz.h > 200 ? { w: sz.w, h: sz.h } : (o.cfg && o.cfg.ref) || { w: 900, h: 520 } } } : o)))
+  }, [cj, asheet, sz.w, sz.h])
+  const applyProject = j => {
+    if (j.calc) setCalc(j.calc); if (j.tov) setTov(j.tov)
+    let sh = j.sheets, tl = j.tiles || [], ac = j.asheet
+    if (!sh) {
+      sh = []; let n = 0
+      if (j.cfg) { sh.push({ id: 's1', name: 'Sheet 1', kind: 'chart', cfg: j.cfg }); ac = 's1' }
+      ;(j.kpis || []).forEach((k, i) => sh.push({ id: 'k' + i, name: 'KPI ' + (i + 1), kind: 'kpi', k, x: 24 + (i % 3) * 316, y: 24 + Math.floor(i / 3) * 246, w: 296, h: 230, s: { ...TS_BASE } }))
+      tl = tl.map(t => { if (t.sheet) return t; const id = 'm' + n++; sh.push(t.kind === 'kpi' ? { id, name: t.k.title, kind: 'kpi', k: { ...t.k, flt: t.flt || [] }, x: 24, y: 24, w: 296, h: 230, s: { ...TS_BASE } } : { id, name: 'Chart ' + n, kind: 'chart', cfg: t.cfg }); return { ...t, sheet: id } })
+    }
+    if (!sh.some(o => o.kind === 'chart')) sh = [...sh, { id: 's0', name: 'Sheet 1', kind: 'chart', cfg: null }]
+    setSheets(sh); ac = ac && sh.some(o => o.id === ac) ? ac : sh.find(o => o.kind === 'chart').id; setAsheet(ac)
+    const cs = sh.find(o => o.id === ac); if (cs && cs.cfg) restore(cs.cfg)
+    setKsel(j.ksel && sh.some(o => o.id === j.ksel) ? j.ksel : (sh.find(o => o.kind === 'kpi') || {}).id || null)
+    setTiles(tl.map(t => (j.v >= 3 ? t : { ...t, span: Math.min(12, (t.span || 3) * 2) })))
+  }
   const delTile = id => { setTiles(a => a.filter(q => q.id !== id)); setDsel(null) }
-  const dupTile = t => setTiles(a => { const i = a.findIndex(q => q.id === t.id), n = [...a]; n.splice(i + 1, 0, { ...t, id: nid() }); return n })
+  const dupTile = t => setTiles(a => { const i = a.findIndex(q => q.id === t.id), n = [...a]; n.splice(i + 1, 0, { ...t, id: nid(), x: (t.x || 0) + 24, y: (t.y || 0) + 24 }); return n })
   const moveTile = (a, b) => setTiles(ts => { const i = ts.findIndex(q => q.id === a), j = ts.findIndex(q => q.id === b); if (i < 0 || j < 0 || i === j) return ts; const n = [...ts], [it] = n.splice(i, 1); n.splice(j, 0, it); return n })
   const moveBy = (id, dl) => setTiles(ts => { const i = ts.findIndex(q => q.id === id), j = i + dl; if (j < 0 || j >= ts.length) return ts; const n = [...ts]; [n[i], n[j]] = [n[j], n[i]]; return n })
   const exportDash = async () => {
@@ -551,21 +749,77 @@ export default function App() {
     const hy = root.querySelector('.dh').getBoundingClientRect().top - R.top, ff2 = (dst.font || st.font) + ', sans-serif'
     drawRich(g, dtitle, 24, hy, R.width - 48, { size: dst.tsize, color: dst.tcolor, weight: 600, font: ff2, align: dst.align })
     if (dsub) drawRich(g, dsub, 24, hy + dtitle.split('\n').length * dst.tsize * 1.2 + 4, R.width - 48, { size: dst.ssize, color: dst.scolor, weight: 400, font: ff2, align: dst.align })
-    for (const t of tiles) {
-      const r = document.getElementById('tile-' + t.id).getBoundingClientRect(), x0 = r.left - R.left, y0 = r.top - R.top
-      if (t.kind === 'kpi') drawKpi(g, t.k, kpiCalc(t.k, mkFd(mkD(d0, t.calc || [], t.tov || {}), t.flt || [])), x0, y0, r.width, r.height, f)
+    const order = [...tiles.filter(t => !t.fl), ...tiles.filter(t => t.fl).sort((a, b) => (a.z || 0) - (b.z || 0))]
+    for (const t of order) {
+      const r = document.getElementById('tile-' + t.id).getBoundingClientRect(), x0 = r.left - R.left, y0 = r.top - R.top, sy = { ...TS, ...t.s }, pd = sy.pad + (sy.bs !== 'none' ? sy.bw : 0)
+      drawBox(g, sy, x0, y0, r.width, r.height)
+      g.save(); g.globalAlpha = sy.op / 100
+      const shx = sheets.find(q => q.id === t.sheet)
+      if (t.kind === 'kpi') { if (shx) drawKpi(g, shx.k, kpiCalc(shx.k, d), x0 + pd, y0 + pd, r.width - 2 * pd, r.height - 2 * pd, f, true) }
       else if (DR[t.id]) {
-        const im = new Image(); im.src = DR[t.id].getDataURL({ pixelRatio: S, backgroundColor: '#fff' }); await im.decode()
-        g.save(); g.beginPath(); g.roundRect(x0, y0, r.width, r.height, 14); g.clip(); g.drawImage(im, x0, y0, r.width, r.height); g.restore()
-        g.strokeStyle = '#e5e5e5'; g.beginPath(); g.roundRect(x0, y0, r.width, r.height, 14); g.stroke()
+        const im = new Image(); im.src = DR[t.id].getDataURL({ pixelRatio: S, backgroundColor: 'rgba(0,0,0,0)' }); await im.decode()
+        g.beginPath(); g.roundRect(x0, y0, r.width, r.height, sy.rad); g.clip(); g.drawImage(im, x0 + pd, y0 + pd, r.width - 2 * pd, r.height - 2 * pd)
       }
+      g.restore()
     }
     save(cv.toDataURL('image/png'), 'dashboard.png')
   }
+  const openMain = f => { if (!f) return; nameRef.current = f.name.replace(/\.[^.]+$/, ''); f.text().then(parse) }
+  const readTable = text => {
+    const t = text.trim()
+    try {
+      if (/^[\[{]/.test(t)) { const j = JSON.parse(t), arr = Array.isArray(j) ? j : j.data, h = [...new Set(arr.flatMap(o => Object.keys(o)))]; return { h, rows: arr.map(o => Object.fromEntries(h.map(k => [k, o[k] == null ? '' : String(o[k])]))) } }
+      const r = Papa.parse(t, { header: true, skipEmptyLines: true })
+      if (r.meta.fields && r.meta.fields.length >= 2 && r.data.length) return { h: r.meta.fields, rows: r.data }
+    } catch { /* abaikan */ }
+    return null
+  }
+  const uname = (a, name) => { let n = name, i = 2; while (a.some(t => t.name === n)) n = name + ' ' + i++; return n }
+  const addFiles = async fs => {
+    const items = []
+    for (const f of fs) { const r = readTable(await f.text()); if (!r) { alert(`File ${f.name} tidak terbaca.`); continue } items.push({ ...r, name: f.name.replace(/\.[^.]+$/, '') }) }
+    items.forEach((it, i) => { if (!tabs.length && i === 0) { nameRef.current = it.name; load(it.h, it.rows) } else setTabs(a => [...a, { id: nid(), name: uname(a, it.name), ...mk(it.h, it.rows) }]) })
+  }
+  const delTable = id => {
+    if (tabs.length === 1) return clear()
+    const left = tabs.filter(t => t.id !== id); setTabs(left); setRels(a => a.filter(r => r.from !== id && r.to !== id)); if (main === id) setMain(left[0].id)
+  }
+  const ra = tabs.some(t => t.id === rb.a) ? rb.a : main, ta = tabs.find(t => t.id === ra) || { h: [], rows: [] }
+  const rbb = tabs.some(t => t.id === rb.b) && rb.b !== ra ? rb.b : (tabs.find(t => t.id !== ra) || {}).id, tb = tabs.find(t => t.id === rbb) || { h: [], rows: [] }
+  const rac = ta.h.includes(rb.ac) ? rb.ac : ta.h[0], rbc = tb.h.includes(rb.bc) ? rb.bc : tb.h[0]
+  const addRel = () => {
+    const uq = (t, c) => new Set(t.rows.map(r => r[c])).size === t.rows.length
+    let r = { from: ra, fromCol: rac, to: rbb, toCol: rbc }
+    if (!uq(tb, rbc) && uq(ta, rac)) r = { from: rbb, fromCol: rbc, to: ra, toCol: rac }
+    if (rels.some(q => q.from === r.from && q.to === r.to && q.fromCol === r.fromCol && q.toCol === r.toCol)) return
+    setRels(a => [...a, r])
+  }
+  const fb = Math.max(0, ...tiles.filter(t => t.fl).map(t => (t.y || 0) + t.h))
+  const toggleFloat = t => {
+    const D = document.getElementById('dash').getBoundingClientRect(), r = document.getElementById('tile-' + t.id).getBoundingClientRect(), cwid = document.querySelector('.dgrid').clientWidth / 12
+    setTiles(a => a.map(o => (o.id !== t.id ? o : o.fl ? { ...o, fl: false, span: Math.max(2, Math.min(12, Math.round(o.w / cwid))) } : { ...o, fl: true, x: Math.round(r.left - D.left), y: Math.round(r.top - D.top), w: Math.round(r.width), z: Math.max(0, ...a.map(q => q.z || 0)) + 1 })))
+  }
+  const startMove = (e, t) => {
+    e.preventDefault(); e.stopPropagation(); setDsel(t.id)
+    const sx = e.clientX, sy = e.clientY, x0 = t.x, y0 = t.y
+    const mv = ev => setTiles(a => a.map(o => (o.id === t.id ? { ...o, x: Math.max(0, Math.round(x0 + ev.clientX - sx)), y: Math.max(0, Math.round(y0 + ev.clientY - sy)) } : o)))
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up) }
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up)
+  }
+  const zTile = (id, dir) => setTiles(a => { const zs = a.map(q => q.z || 0); return a.map(o => (o.id === id ? { ...o, z: dir > 0 ? Math.max(...zs) + 1 : Math.min(...zs) - 1 } : o)) })
+  const tileStyle = t => { const q = { ...TS, ...t.s }; return { background: q.bg, border: q.bw > 0 && q.bs !== 'none' ? `${q.bw}px ${q.bs} ${q.bc}` : 'none', borderRadius: q.rad, boxShadow: q.sh ? `${q.sx}px ${q.sy}px ${q.sb}px ${hexA(q.sc, q.sa)}` : 'none', padding: q.pad, opacity: q.op / 100 } }
+  const renderTile = t => (
+    <div key={t.id} id={'tile-' + t.id} className={'tile' + (t.id === dsel ? ' sel' : '')} style={{ ...tileStyle(t), ...(t.fl ? { position: 'absolute', left: t.x, top: t.y, width: t.w, height: t.h, zIndex: 100 + (t.z || 0) } : { gridColumn: 'span ' + t.span, height: t.h }) }} onClick={() => setDsel(t.id)} onDragOver={e => e.preventDefault()} onDrop={e => { e.stopPropagation(); const id = e.dataTransfer.getData('tile'); if (id && !t.fl) moveTile(id, t.id) }}>
+      {t.fl && <div className="fgrip" onMouseDown={e => startMove(e, t)} title="Tarik untuk memindah" />}
+      <div className="tt">{!t.fl && <span draggable onDragStart={e => e.dataTransfer.setData('tile', t.id)} title="Tarik untuk memindah">⠿</span>}<span onClick={() => editTile(t)} title="Edit sheet">✎</span><span onClick={() => delTile(t.id)} title="Hapus">×</span></div>
+      {(() => { const sh = sheets.find(q => q.id === t.sheet); if (!sh) return <div className="hint" style={{ padding: 12 }}>Sheet dihapus</div>; return sh.kind === 'chart' ? <ChartTile tid={t.id} cfg={sh.cfg} d={d} /> : <KpiTile k={sh.k} d={d} font={st.font} /> })()}
+      <div className="rw" onMouseDown={e => startResize(e, t, 'w')} /><div className="rb" onMouseDown={e => startResize(e, t, 'h')} /><div className="rc" onMouseDown={e => startResize(e, t, 'wh')} />
+    </div>
+  )
   const applyTheme = k => { const t = THEMES[k]; setSt(o => ({ ...o, ...t, xLc: t.textColor, yLc: t.textColor, xNc: t.textColor, yNc: t.textColor })) }
   const uniq = c => [...new Set(d.rows.map(r => r[c]))].filter(v => v !== '' && v != null)
-  const addF = c => { const t = d.t[c]; setFlt(a => [...a, t === 'angka' ? { col: c, t: 'num', min: '', max: '' } : t === 'tanggal' ? { col: c, t: 'tgl', min: '', max: '' } : { col: c, t: 'kat', vals: uniq(c) }]) }
-  const updF = (i, q) => setFlt(a => a.map((f, j) => (j === i ? { ...f, ...q } : f)))
+  const addF = c => { const t = d.t[c]; setCf(a => [...a, t === 'angka' ? { col: c, t: 'num', min: '', max: '' } : t === 'tanggal' ? { col: c, t: 'tgl', min: '', max: '' } : { col: c, t: 'kat', vals: uniq(c) }]) }
+  const updF = (i, q) => setCf(a => a.map((f, j) => (j === i ? { ...f, ...q } : f)))
   const addCalc = () => {
     const nm = cn.trim()
     if (!nm || d.h.includes(nm)) return setCerr('Nama kolom kosong atau sudah dipakai.')
@@ -595,14 +849,15 @@ export default function App() {
   const p0 = Math.max(0, Math.min(pg - 3, pages - 7)), pageList = Array.from({ length: Math.min(7, pages) }, (_, i) => p0 + i)
 
   return (
-    <div className="app" style={{ "--sw": sw + "px" }} onDragOver={e => e.preventDefault()} onDrop={e => { e.preventDefault(); e.dataTransfer.files[0]?.text().then(parse) }}>
+    <div className="app" style={{ "--sw": sw + "px" }} onDragOver={e => e.preventDefault()} onDrop={e => { e.preventDefault(); const fs = [...e.dataTransfer.files]; if (fs.length > 1) addFiles(fs); else openMain(fs[0]) }}>
       <aside>
         <h1>Chart Builder</h1>
         <div className="row" style={{ marginBottom: 12 }}><button className={mode === 'chart' ? 'on' : ''} onClick={() => setMode('chart')}>Chart</button><button className={mode === 'kpi' ? 'on' : ''} onClick={() => setMode('kpi')}>KPI</button><button className={mode === 'dash' ? 'on' : ''} onClick={() => setMode('dash')}>Dashboard{tiles.length ? ` (${tiles.length})` : ''}</button></div>
         <div className="drop" onClick={() => document.getElementById('f').click()}>Tarik file CSV / JSON ke mana saja di halaman ini, atau klik</div>
-        <input id="f" type="file" accept=".csv,.tsv,.txt,.json" hidden onChange={e => e.target.files[0]?.text().then(parse)} />
+        <input id="f" type="file" accept=".csv,.tsv,.txt,.json" hidden onChange={e => { openMain(e.target.files[0]); e.target.value = '' }} />
+        <input id="ft" type="file" accept=".csv,.tsv,.txt,.json" multiple hidden onChange={e => { addFiles(e.target.files); e.target.value = '' }} />
         <div className="row">{d ? <button onClick={clear}>Clear</button> : <button onClick={() => parse(SAMPLE)}>Data contoh</button>}<button disabled={!d || !ys.length} onClick={swap}>Tukar baris ↔ kolom</button></div>
-        <div className="row"><button className={pops.includes('source') ? 'on' : ''} onClick={() => togPop('source')}>Tempel / link data</button></div>
+        <div className="row"><button className={pops.includes('source') ? 'on' : ''} onClick={() => togPop('source')}>Tempel / link data</button><button className={pops.includes('rel') ? 'on' : ''} onClick={() => togPop('rel')}>Tabel & relasi{tabs.length > 1 ? ` (${tabs.length})` : ''}</button></div>
         {d && mode === 'chart' && <>
           <h2>2. Kolom</h2>
           <div className="zones">
@@ -641,85 +896,102 @@ export default function App() {
           <label className="f"><input type="checkbox" checked={st.grid} onChange={e => set('grid', e.target.checked)} /> Tampilkan garis grid</label>
         </>}
         {d && mode === 'kpi' && (() => {
-          const k = kpis[ksel]; if (!k) return null
-          const up = q => setKpis(a => a.map((o, i) => (i === ksel ? { ...o, ...q } : o)))
-          const hasDate = d.h.some(h => d.t[h] === 'tanggal')
+          const q = ksh
+          if (!q) return <><h2>Kartu KPI</h2><div className="row"><button onClick={addKpi}>+ KPI</button></div></>
+          const k = nk(q.k), up = u => upKpi(q.id, u), c = kpiCalc(k, d), dcols = d.h.filter(h => d.t[h] === 'tanggal')
           return <>
             <h2>Kartu KPI</h2>
-            <div className="row"><button onClick={addK}>+ Tambah KPI</button><button disabled={kpis.length < 2} onClick={delK}>Hapus</button></div>
-            <div className="row"><button className={pops.includes('kstyle') ? 'on' : ''} onClick={() => togPop('kstyle')}>Gaya kartu</button></div>
-            <div className="row"><button onClick={() => addTile('kpi', k)}>+ Kartu ini ke dashboard</button><button onClick={addAllKpi}>Semua KPI</button></div>
-            <F l="Judul"><input type="text" value={k.title} onChange={e => up({ title: e.target.value })} /></F>
+            <div className="row"><button onClick={addKpi}>+ KPI</button><button onClick={() => dupSheet(q.id)}>Duplikat</button><button disabled={ksheets.length < 2} onClick={() => delSheet(q.id)}>Hapus</button></div>
+            <div className="row"><button onClick={() => addTile(q.id)}>+ Ke dashboard</button><button onClick={tidyKpi}>Rapikan</button></div>
+            <F l="Judul kartu"><input type="text" value={k.title} onChange={e => up({ title: e.target.value })} /></F>
+            <h2>Data</h2>
             <F l="Kolom"><select value={k.col} onChange={e => up({ col: e.target.value })}>{d.h.filter(h => k.agg === 'count' || d.t[h] === 'angka').map(h => <option key={h}>{h}</option>)}</select></F>
             <F l="Agregasi"><select value={k.agg} onChange={e => up({ agg: e.target.value })}>{Object.entries(AGG).map(([a, n]) => <option key={a} value={a}>{n}</option>)}</select></F>
-            {hasDate && <div className="row"><F l="Nilai utama"><select value={k.basis} onChange={e => up({ basis: e.target.value })}><option value="all">Keseluruhan</option><option value="last">Periode terakhir</option></select></F><F l="Periode"><select value={k.per} onChange={e => up({ per: e.target.value })}><option value="asli">Harian</option><option value="ym">Bulanan</option><option value="y">Tahunan</option></select></F></div>}
-            <div className="row"><F l="Format angka"><select value={k.nf} onChange={e => up({ nf: e.target.value })}>{Object.entries(NFS).map(([a, n]) => <option key={a} value={a}>{n}</option>)}</select></F><F l="Desimal"><Num v={k.dec} max={4} on={v => up({ dec: v })} /></F></div>
-            <div className="row"><F l="Ukuran angka (px)"><Num v={k.size} min={16} max={96} on={v => up({ size: v })} /></F><F l="Target (0 = mati)"><Num v={k.target} max={1e12} on={v => up({ target: v })} /></F></div>
-            <F l="Warna angka"><Color v={k.color} on={v => up({ color: v })} /></F>
-            <F l="Warna kartu"><Color v={k.bg} on={v => up({ bg: v })} /></F>
-            {hasDate && <label className="f"><input type="checkbox" checked={k.cmp} onChange={e => up({ cmp: e.target.checked })} /> Bandingkan dengan periode sebelumnya</label>}
-            {hasDate && <label className="f"><input type="checkbox" checked={k.spark} onChange={e => up({ spark: e.target.checked })} /> Sparkline</label>}
+            <div className="row"><button className={pops.includes('filter') ? 'on' : ''} onClick={() => togPop('filter')}>Filter{(k.flt || []).length ? ` (${k.flt.length})` : ''}</button></div>
+            {dcols.length > 0 && <>
+              <h2>Periode & perbandingan</h2>
+              <div className="row"><F l="Kolom tanggal"><select value={k.dcol || dcols[0]} onChange={e => up({ dcol: e.target.value })}>{dcols.map(h => <option key={h}>{h}</option>)}</select></F><F l="Periode"><select value={k.per} onChange={e => up({ per: e.target.value })}><option value="asli">Harian</option><option value="ym">Bulanan</option><option value="y">Tahunan</option></select></F></div>
+              <F l="Nilai utama"><select value={k.basis} onChange={e => up({ basis: e.target.value })}><option value="all">Total semua data</option><option value="last">Periode terakhir</option><option value="pick">Pilih periode…</option></select></F>
+              {k.basis === 'pick' && c && <F l="Periode dipilih"><select value={k.pick || (c.series.length ? c.series[c.series.length - 1].l : '')} onChange={e => up({ pick: e.target.value })}>{[...c.series].reverse().map(p => <option key={p.l}>{p.l}</option>)}</select></F>}
+              <div className="row"><F l="Bandingkan dengan"><select value={k.cmp} onChange={e => up({ cmp: e.target.value })}><option value="none">Tanpa perbandingan</option><option value="prev">Periode sebelumnya</option><option value="yoy">Periode sama tahun lalu</option></select></F><F l="Tampilkan"><select value={k.dmode} onChange={e => up({ dmode: e.target.value })}><option value="pct">Persen</option><option value="abs">Selisih</option><option value="both">Keduanya</option></select></F></div>
+            </>}
+            {c && <div className="kinfo">{c.exp}</div>}
+            <h2>Format angka</h2>
+            <div className="row"><F l="Format"><select value={k.nf} onChange={e => up({ nf: e.target.value })}>{Object.entries(NFS).map(([a, n]) => <option key={a} value={a}>{n}</option>)}</select></F><F l="Desimal"><Num v={k.dec} max={4} on={v => up({ dec: v })} /></F></div>
+            <h2>Desain</h2>
+            <div className="row"><button className={pops.includes('kstyle') ? 'on' : ''} onClick={() => togPop('kstyle')}>Gaya elemen</button><button className={pops.includes('tstyle') ? 'on' : ''} onClick={() => togPop('tstyle')}>Gaya kartu</button></div>
           </>
         })()}
         {mode === 'dash' && (() => {
-          const t = tiles.find(q => q.id === dsel), upT = q => setTiles(a => a.map(o => (o.id === dsel ? { ...o, ...q } : o))), upK = q => upT({ k: { ...t.k, ...q } })
+          const t = tiles.find(q => q.id === dsel), upT = u => setTiles(a => a.map(o => (o.id === dsel ? { ...o, ...u } : o)))
+          const cur = dcv.w ? `${dcv.w}x${dcv.h}` : 'auto', known = ['auto', '1280x720', '1920x1080', '1080x1080'].includes(cur) ? cur : 'custom'
+          const sdc = (k, v) => setDcv(o => ({ ...o, [k]: v }))
           return <>
             <h2>Dashboard</h2>
             <div className="row"><button className={pops.includes('dtitle') ? 'on' : ''} onClick={() => togPop('dtitle')}>Judul & subjudul</button><button disabled={!tiles.length} onClick={autoLayout}>Rapikan otomatis</button></div>
             <F l="Warna latar"><Color v={dbg} on={setDbg} /></F>
-            <div className="row"><button className="on" disabled={!tiles.length} onClick={exportDash}>Download PNG</button><button disabled={!tiles.length} onClick={() => window.print()}>Cetak / PDF</button></div>
-            <div className="row"><button onClick={saveProject}>Simpan proyek</button></div>
+            <F l="Tambah sheet ke dashboard"><select value="" onChange={e => e.target.value && addTile(e.target.value)}><option value="">Pilih sheet…</option>{sheets.map(o => <option key={o.id} value={o.id}>{(o.kind === 'kpi' ? 'KPI · ' : 'Chart · ') + o.name}</option>)}</select></F>
+            <h2>Kanvas</h2>
+            <F l="Ukuran"><select value={known} onChange={e => { if (e.target.value === 'custom') return; const [w, h] = e.target.value === 'auto' ? [0, 0] : e.target.value.split('x').map(Number); setDcv(o => ({ ...o, w, h })) }}><option value="auto">Otomatis (penuh)</option><option value="1280x720">1280 × 720</option><option value="1920x1080">1920 × 1080</option><option value="1080x1080">1080 × 1080</option><option value="custom">Custom</option></select></F>
+            <div className="row"><F l="Lebar (px, 0 = penuh)"><Num v={dcv.w} max={6000} on={v => sdc('w', v)} /></F><F l="Tinggi min (px)"><Num v={dcv.h} max={6000} on={v => sdc('h', v)} /></F></div>
+            <div className="row"><F l="Jarak tile (px)"><Num v={dcv.gap} max={60} on={v => sdc('gap', v)} /></F><F l="Padding (px)"><Num v={dcv.pad} max={120} on={v => sdc('pad', v)} /></F></div>
+            <div className="row"><button className="on" disabled={!tiles.length} onClick={exportDash}>Download PNG</button><button onClick={saveProject}>Simpan proyek</button></div>
             {t && <>
               <h2>Tile terpilih</h2>
-              <div className="row"><F l="Lebar (kolom 2–12)"><Num v={t.span} min={2} max={12} on={v => upT({ span: v })} /></F><F l="Tinggi (px)"><Num v={t.h} min={140} max={900} on={v => upT({ h: v })} /></F></div>
-              <div className="row"><button onClick={() => moveBy(t.id, -1)}>↑ Naik</button><button onClick={() => moveBy(t.id, 1)}>↓ Turun</button></div>
-              <div className="row">{t.kind === 'chart' && <button onClick={() => editTile(t)}>Edit di Chart</button>}<button onClick={() => dupTile(t)}>Duplikat</button><button onClick={() => delTile(t.id)}>Hapus</button></div>
-              {t.kind === 'kpi' && <>
-                <h2>Kartu KPI</h2>
-                <F l="Judul"><input type="text" value={t.k.title} onChange={e => upK({ title: e.target.value })} /></F>
-                <div className="row"><F l="Ukuran angka (px)"><Num v={t.k.size} min={16} max={96} on={v => upK({ size: v })} /></F><F l="Warna angka"><Color v={t.k.color} on={v => upK({ color: v })} /></F></div>
-                <F l="Warna kartu"><Color v={t.k.bg} on={v => upK({ bg: v })} /></F>
-                <KpiStyle k={t.k} up={upK} />
+              <div className="row"><button className={!t.fl ? 'on' : ''} onClick={() => t.fl && toggleFloat(t)}>Tiled</button><button className={t.fl ? 'on' : ''} onClick={() => !t.fl && toggleFloat(t)}>Mengambang</button></div>
+              {t.fl ? <>
+                <div className="row"><F l="X (px)"><Num v={t.x} max={9999} on={v => upT({ x: v })} /></F><F l="Y (px)"><Num v={t.y} max={9999} on={v => upT({ y: v })} /></F></div>
+                <div className="row"><F l="Lebar (px)"><Num v={t.w} min={80} max={4000} on={v => upT({ w: v })} /></F><F l="Tinggi (px)"><Num v={t.h} min={60} max={4000} on={v => upT({ h: v })} /></F></div>
+                <div className="row"><button onClick={() => zTile(t.id, 1)}>Ke depan</button><button onClick={() => zTile(t.id, -1)}>Ke belakang</button></div>
+              </> : <>
+                <div className="row"><F l="Lebar (kolom 2–12)"><Num v={t.span} min={2} max={12} on={v => upT({ span: v })} /></F><F l="Tinggi (px)"><Num v={t.h} min={120} max={1000} on={v => upT({ h: v })} /></F></div>
+                <div className="row"><button onClick={() => moveBy(t.id, -1)}>↑ Naik</button><button onClick={() => moveBy(t.id, 1)}>↓ Turun</button></div>
               </>}
+              <div className="row"><button className={pops.includes('tstyle') ? 'on' : ''} onClick={() => togPop('tstyle')}>Gaya tile</button><button onClick={() => editTile(t)}>Edit sheet</button></div>
+              <div className="row"><button onClick={() => dupTile(t)}>Duplikat</button><button onClick={() => delTile(t.id)}>Hapus tile</button></div>
             </>}
           </>
         })()}
       </aside>
       <div className="rz" onMouseDown={startRz} />
       <div className="stage">
+        {mode === 'chart' && d && <div className="stabs">
+          {sheets.filter(o => o.kind === 'chart').map(o => <div key={o.id} className={'stab' + (o.id === asheet ? ' on' : '')} onClick={() => selectSheet(o.id)} onDoubleClick={() => renameSheet(o.id)} title="Klik dua kali untuk ganti nama"><span>{o.name}</span>{o.id === asheet && <><i title="Duplikat" onClick={e => { e.stopPropagation(); dupSheet(o.id) }}>⧉</i>{sheets.filter(q => q.kind === 'chart').length > 1 && <i title="Hapus" onClick={e => { e.stopPropagation(); delSheet(o.id) }}>×</i>}</>}</div>)}
+          <button onClick={newSheet}>+ Sheet</button>
+        </div>}
         <div className="box" ref={el} style={{ display: mode === 'chart' ? 'block' : 'none' }} />
         {mode === 'chart' && ins && <div className="insight">{ins}</div>}
         <div className="row bar" style={{ display: mode === 'chart' ? 'flex' : 'none' }}>
           <button disabled={H.current.i <= 0} onClick={undo} title="Undo (Ctrl+Z)">↶ Undo</button>
           <button disabled={H.current.i >= H.current.s.length - 1} onClick={redo} title="Redo (Ctrl+Y)">↷ Redo</button>
           <button className={pops.includes('export') ? 'on' : ''} disabled={!built} onClick={() => togPop('export')}>Export & simpan</button>
-          {d && (editId ? <><button className="on" onClick={updateTile}>Perbarui tile</button><button onClick={() => setEditId(null)}>Batal edit</button></> : <button onClick={() => addTile('chart')}>+ Ke dashboard</button>)}
+          {d && asheet && <button onClick={() => addTile(asheet)}>+ Ke dashboard</button>}
           {d && <button onClick={() => setShowTable(t => !t)}>{showTable ? 'Table On' : 'Table Off'}</button>}
           <span className="hint">{d ? '' : 'Upload CSV, tempel data, atau pakai data contoh untuk mulai.'}</span>
         </div>
         {mode === 'kpi' && <>
-          <div className="kboard">
-            {!d && <div className="hint">Upload CSV atau pakai data contoh untuk mulai.</div>}
-            {d && kpis.map((k, i) => <KpiCard key={i} k={k} c={kpiCalc(k, fd)} font={st.font} sel={i === ksel} onClick={() => setKsel(i)} />)}
+          <div className="kcanvas" style={{ minHeight: Math.max(300, ...ksheets.map(o => o.y + o.h + 24)) }}>
+            {!d && <div className="hint" style={{ padding: 16 }}>Upload CSV atau pakai data contoh untuk mulai.</div>}
+            {d && ksheets.map(o => (
+              <div key={o.id} className={'tile kfloat' + (o.id === ksel ? ' sel' : '')} style={{ ...tileStyle(o), position: 'absolute', left: o.x, top: o.y, width: o.w, height: o.h }} onClick={() => setKsel(o.id)}>
+                <div className="fgrip" onMouseDown={e => kMove(e, o)} title="Tarik untuk memindah" />
+                <div className="tt"><span onClick={() => dupSheet(o.id)} title="Duplikat">⧉</span>{ksheets.length > 1 && <span onClick={() => delSheet(o.id)} title="Hapus">×</span>}</div>
+                <KpiCard k={o.k} c={kpiCalc(o.k, d)} font={st.font} onClick={() => {}} />
+                <div className="rw" onMouseDown={e => kResize(e, o, 'w')} /><div className="rb" onMouseDown={e => kResize(e, o, 'h')} /><div className="rc" onMouseDown={e => kResize(e, o, 'wh')} />
+              </div>
+            ))}
           </div>
           {d && <div className="row bar"><button className="on" onClick={exportKpi}>Download PNG</button><button onClick={() => setShowTable(t => !t)}>{showTable ? 'Table On' : 'Table Off'}</button></div>}
         </>}
-        {mode === 'dash' && <div id="dash" className="dash" style={{ background: dbg }}>
+        {mode === 'dash' && <div className="dscroll"><div id="dash" className="dash" style={{ background: dbg, width: dcv.w || '100%', minHeight: Math.max(dcv.h, fb ? fb + dcv.pad : 0) || undefined, padding: dcv.pad, gap: dcv.gap }}>
           <div className="dh" style={{ textAlign: dst.align, fontFamily: (dst.font || st.font) + ', sans-serif' }} onClick={() => setPop('dtitle')}>
             <div className="dtt" style={{ fontSize: dst.tsize, color: dst.tcolor }}><RichText text={dtitle} /></div>
             {dsub && <div className="dss" style={{ fontSize: dst.ssize, color: dst.scolor }}><RichText text={dsub} /></div>}
           </div>
           {!tiles.length && <div className="hint">Dashboard masih kosong. Buat chart di mode Chart lalu klik "+ Ke dashboard", atau tambahkan kartu dari mode KPI.</div>}
-          <div className="dgrid">
-            {tiles.map(t => (
-              <div key={t.id} id={'tile-' + t.id} className={'tile' + (t.kind === 'kpi' ? ' kpi' : '') + (t.id === dsel ? ' sel' : '')} style={{ gridColumn: 'span ' + t.span, height: t.h }} onClick={() => setDsel(t.id)} onDragOver={e => e.preventDefault()} onDrop={e => { e.stopPropagation(); const id = e.dataTransfer.getData('tile'); if (id) moveTile(id, t.id) }}>
-                <div className="tt"><span draggable onDragStart={e => e.dataTransfer.setData('tile', t.id)} title="Tarik untuk memindah">⠿</span>{t.kind === 'chart' && <span onClick={() => editTile(t)} title="Edit">✎</span>}<span onClick={() => delTile(t.id)} title="Hapus">×</span></div>
-                {t.kind === 'chart' ? <ChartTile t={t} d0={d0} /> : <KpiTile t={t} d0={d0} font={st.font} />}
-                <div className="rw" onMouseDown={e => startResize(e, t, 'w')} /><div className="rb" onMouseDown={e => startResize(e, t, 'h')} /><div className="rc" onMouseDown={e => startResize(e, t, 'wh')} />
-              </div>
-            ))}
-          </div>
-        </div>}
+          <div className="dgrid" style={{ gap: dcv.gap }}>{tiles.filter(t => !t.fl).map(renderTile)}</div>
+          {tiles.filter(t => t.fl).map(renderTile)}
+        </div></div>}
         {d && showTable && mode !== 'dash' && <>
           <div className="tbl">
             <table><thead><tr><th>#</th>{cols.map(c => <th key={c}>{c}</th>)}</tr></thead>
@@ -778,9 +1050,9 @@ export default function App() {
             </>
           })()}
           {n === 'filter' && d && <>
-            <div className="row"><select value="" onChange={e => e.target.value && addF(e.target.value)}><option value="">+ Tambah filter pada kolom…</option>{d.h.filter(h => !flt.some(f => f.col === h)).map(h => <option key={h}>{h}</option>)}</select><button disabled={!flt.length} onClick={() => setFlt([])}>Reset semua</button></div>
-            {flt.map((f, i) => <div className="sec" key={f.col}>
-              <div className="row"><b>{f.col}</b><button onClick={() => setFlt(a => a.filter((_, j) => j !== i))}>Hapus</button></div>
+            <div className="row"><select value="" onChange={e => e.target.value && addF(e.target.value)}><option value="">+ Tambah filter pada kolom…</option>{d.h.filter(h => !cf.some(f => f.col === h)).map(h => <option key={h}>{h}</option>)}</select><button disabled={!cf.length} onClick={() => setCf([])}>Reset semua</button></div>
+            {cf.map((f, i) => <div className="sec" key={f.col}>
+              <div className="row"><b>{f.col}</b><button onClick={() => setCf(a => a.filter((_, j) => j !== i))}>Hapus</button></div>
               {f.t === 'kat' && <>
                 <div className="row"><button onClick={() => updF(i, { vals: uniq(f.col) })}>Pilih semua</button><button onClick={() => updF(i, { vals: [] })}>Kosongkan</button></div>
                 <div className="fl">{uniq(f.col).slice(0, 200).map(v => <label key={v} className="chk"><input type="checkbox" checked={f.vals.includes(v)} onChange={e => updF(i, { vals: e.target.checked ? [...f.vals, v] : f.vals.filter(q => q !== v) })} />{v}</label>)}</div>
@@ -788,7 +1060,7 @@ export default function App() {
               {f.t === 'num' && <div className="row"><F l="Min"><input type="number" value={f.min} onChange={e => updF(i, { min: e.target.value })} /></F><F l="Maks"><input type="number" value={f.max} onChange={e => updF(i, { max: e.target.value })} /></F></div>}
               {f.t === 'tgl' && <div className="row"><F l="Dari"><input type="date" value={f.min} onChange={e => updF(i, { min: e.target.value })} /></F><F l="Sampai"><input type="date" value={f.max} onChange={e => updF(i, { max: e.target.value })} /></F></div>}
             </div>)}
-            <div className="stat">{fd.rows.length} dari {d.rows.length} baris dipakai</div>
+            <div className="stat">{mkFd(d, cf).rows.length} dari {d.rows.length} baris dipakai</div>
           </>}
           {n === 'cols' && d && <>
             {d.h.map(h => <div className="row" key={h}><span style={{ flex: 2 }}>{h}</span><select value={d.t[h]} onChange={e => setTov(o => ({ ...o, [h]: e.target.value }))}><option value="angka">angka</option><option value="tanggal">tanggal</option><option value="kategori">kategori</option></select></div>)}
@@ -819,7 +1091,7 @@ export default function App() {
             <button className="on" disabled={!built} onClick={exportAs}>Download</button>
             <div className="sec"><b>Proyek (data + pengaturan + dashboard)</b><div className="row"><button onClick={saveProject}>Simpan proyek</button><button onClick={() => document.getElementById('f').click()}>Buka file…</button></div></div>
           </>}
-          {n === 'kstyle' && kpis[ksel] && <KpiStyle k={kpis[ksel]} up={q => setKpis(a => a.map((o, i) => (i === ksel ? { ...o, ...q } : o)))} />}
+          {n === 'kstyle' && ksh && <KpiStyle k={ksh.k} up={u => upKpi(ksh.id, u)} />}
           {n === 'dtitle' && <>
             <F l="Judul"><RichInput v={dtitle} rows={2} on={setDt} /></F>
             <div className="row"><F l="Ukuran (px)"><Num v={dst.tsize} min={12} max={80} on={v => sd('tsize', v)} /></F><F l="Warna"><Color v={dst.tcolor} on={v => sd('tcolor', v)} /></F></div>
@@ -827,6 +1099,48 @@ export default function App() {
             <div className="row"><F l="Ukuran (px)"><Num v={dst.ssize} min={8} max={40} on={v => sd('ssize', v)} /></F><F l="Warna"><Color v={dst.scolor} on={v => sd('scolor', v)} /></F></div>
             <div className="row"><F l="Rata"><select value={dst.align} onChange={e => sd('align', e.target.value)}><option value="left">Kiri</option><option value="center">Tengah</option><option value="right">Kanan</option></select></F><F l="Font"><select value={dst.font} onChange={e => sd('font', e.target.value)}><option value="">Ikut chart</option>{FONTS.map(f => <option key={f}>{f}</option>)}</select></F></div>
           </>}
+          {n === 'rel' && (() => {
+            const nm = id => (tabs.find(t => t.id === id) || {}).name
+            const used = new Set([main]); let ch = true
+            while (ch) { ch = false; rels.forEach(r => { if (used.has(r.from) && !used.has(r.to)) { used.add(r.to); ch = true } }) }
+            const sug = tabs.length > 1 ? suggestRels(tabs, rels) : []
+            return <>
+              <div className="hint">Pilih tabel utama (dasar chart). Pilih relasi bila punya lebih dari satu tabel.</div>
+              {tabs.map(t => <div className="trow" key={t.id}><label><input type="radio" name="mt" checked={main === t.id} onChange={() => setMain(t.id)} /> <b>{t.name}</b></label><span className="hint">{t.rows.length} baris · {t.h.length} kolom</span><button onClick={() => delTable(t.id)}>×</button></div>)}
+              <button onClick={() => document.getElementById('ft').click()}>+ Tambah tabel</button>
+              {tabs.length > 1 && <div className="sec">
+                <b>Hubungkan dua tabel lewat kolom kunci</b>
+                <div className="row"><F l="Tabel A"><select value={ra} onChange={e => setRb({ ...rb, a: e.target.value, ac: '' })}>{tabs.map(t => <option key={t.id} value={t.id}>{t.name}</option>)}</select></F><F l="Kolom kunci A"><select value={rac} onChange={e => setRb({ ...rb, ac: e.target.value })}>{ta.h.map(c => <option key={c}>{c}</option>)}</select></F></div>
+                <div className="row"><F l="Tabel B"><select value={rbb} onChange={e => setRb({ ...rb, b: e.target.value, bc: '' })}>{tabs.filter(t => t.id !== ra).map(t => <option key={t.id} value={t.id}>{t.name}</option>)}</select></F><F l="Kolom kunci B"><select value={rbc} onChange={e => setRb({ ...rb, bc: e.target.value })}>{tb.h.map(c => <option key={c}>{c}</option>)}</select></F></div>
+                <button className="on" onClick={addRel}>Hubungkan</button>
+                {sug.length > 0 && <div className="sugs">{sug.map((r, i) => <button key={i} onClick={() => setRels(a => [...a, { from: r.from, fromCol: r.fromCol, to: r.to, toCol: r.toCol }])}>Saran: {nm(r.from)}.{r.fromCol} → {nm(r.to)}.{r.toCol} ({r.pct}% cocok)</button>)}</div>}
+              </div>}
+              {rels.length > 0 && <div className="sec"><b>Relasi aktif</b>
+                {rels.map((r, i) => <div className="relrow" key={i}><span className="rtab">{nm(r.from)}.{r.fromCol}</span><span className="rarr">N ➜ 1</span><span className="rtab">{nm(r.to)}.{r.toCol}</span><small>{relStats(tabs, r)}% cocok{used.has(r.from) && used.has(r.to) ? '' : ' · tidak dipakai'}</small><button onClick={() => setRels(a => a.filter((_, j) => j !== i))}>×</button></div>)}
+              </div>}
+            </>
+          })()}
+          {n === 'tstyle' && (() => {
+            const kt = mode === 'kpi' && ksh, t = kt ? ksh : tiles.find(q => q.id === dsel)
+            if (!t) return <div className="hint">Pilih tile atau kartu dulu.</div>
+            const q = { ...TS, ...t.s }, us = v => (kt ? upSheet(ksh.id, { s: { ...TS, ...ksh.s, ...v } }) : setTiles(a => a.map(o => (o.id === dsel ? { ...o, s: { ...TS, ...o.s, ...v } } : o))))
+            return <>
+              <div className="chips">{Object.entries(TSP).map(([k, v]) => <button key={k} onClick={() => us(v.s)}>{v.n}</button>)}</div>
+              <F l="Warna latar"><Color v={q.bg} on={v => us({ bg: v })} /></F>
+              <div className="sec"><b>Garis tepi</b>
+                <div className="row"><F l="Tebal (px)"><Num v={q.bw} max={12} on={v => us({ bw: v })} /></F><F l="Gaya"><select value={q.bs} onChange={e => us({ bs: e.target.value })}><option value="solid">Solid</option><option value="dashed">Putus-putus</option><option value="dotted">Titik</option><option value="none">Tanpa</option></select></F></div>
+                <div className="row"><F l="Warna"><Color v={q.bc} on={v => us({ bc: v })} /></F><F l="Sudut (px)"><Num v={q.rad} max={80} on={v => us({ rad: v })} /></F></div>
+              </div>
+              <div className="sec"><label className="f"><input type="checkbox" checked={q.sh} onChange={e => us({ sh: e.target.checked })} /> Bayangan</label>
+                {q.sh && <>
+                  <div className="row"><F l="X (px)"><Num v={q.sx} min={-60} max={60} on={v => us({ sx: v })} /></F><F l="Y (px)"><Num v={q.sy} min={-60} max={60} on={v => us({ sy: v })} /></F><F l="Blur"><Num v={q.sb} max={100} on={v => us({ sb: v })} /></F></div>
+                  <div className="row"><F l="Warna"><Color v={q.sc} on={v => us({ sc: v })} /></F><F l="Transparansi (%)"><Num v={q.sa} max={100} on={v => us({ sa: v })} /></F></div>
+                </>}
+              </div>
+              <div className="row"><F l="Jarak dalam (px)"><Num v={q.pad} max={60} on={v => us({ pad: v })} /></F><F l="Opasitas (%)"><Num v={q.op} min={10} max={100} on={v => us({ op: v })} /></F></div>
+              <div className="row"><button onClick={() => { const { bg, ...rest } = q; (kt ? setSheets(a => a.map(o => (o.kind === 'kpi' ? { ...o, s: { ...TS, ...o.s, ...rest } } : o))) : setTiles(a => a.map(o => ({ ...o, s: { ...TS, ...o.s, ...rest } })))) }}>Terapkan ke semua tile</button><button onClick={() => us({ ...TS, bg: q.bg })}>Reset</button></div>
+            </>
+          })()}
         </Floating>
       ))}
     </div>

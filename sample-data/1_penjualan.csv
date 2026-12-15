@@ -1,0 +1,901 @@
+order_id,tanggal,wilayah,provinsi,kota,channel,nama_sales,kategori,produk,qty,harga_satuan,diskon_persen,pendapatan_bersih,hpp,laba_kotor,status,rating
+ORD-00001,2025-01-02,Jawa,Jawa Barat,Bandung,Website,Andi,Elektronik,Earphone Bluetooth,8,250000,10,1800000,1133200,666800,Selesai,4
+ORD-00002,2025-01-02,Jabodetabek,Jawa Barat,Depok,Social Commerce,Hadi,Rumah Tangga,Blender,10,380000,25,0,0,0,Dibatalkan,2
+ORD-00003,2025-01-04,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Fashion,Kaos Polos,4,85000,10,306000,195400,110600,Selesai,4
+ORD-00004,2025-01-05,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Kecantikan,Serum Wajah,1,135000,0,135000,89600,45400,Selesai,5
+ORD-00005,2025-01-05,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Andi,Kecantikan,Serum Wajah,1,135000,0,135000,77900,57100,Selesai,4
+ORD-00006,2025-01-05,Jawa,Jawa Barat,Bandung,Social Commerce,Fajar,Elektronik,Powerbank,5,210000,0,1050000,616600,433400,Selesai,4
+ORD-00007,2025-01-07,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Kecantikan,Sunscreen,2,95000,5,180500,119800,60700,Selesai,4
+ORD-00008,2025-01-07,Jabodetabek,DKI Jakarta,Jakarta,Website,Hadi,Elektronik,Earphone Bluetooth,8,250000,0,2000000,1162300,837700,Selesai,4
+ORD-00009,2025-01-09,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Elektronik,Earphone Bluetooth,3,250000,5,712500,472300,240200,Selesai,3
+ORD-00010,2025-01-10,Indonesia Timur,Bali,Denpasar,Website,Fajar,Kecantikan,Lip Tint,1,65000,20,52000,36200,15800,Selesai,4
+ORD-00011,2025-01-12,Sumatera,Sumatera Utara,Medan,Toko Offline,Gita,Rumah Tangga,Blender,1,380000,20,304000,245400,58600,Selesai,1
+ORD-00012,2025-01-12,Indonesia Timur,Bali,Denpasar,Website,Andi,Elektronik,Powerbank,1,210000,0,210000,127900,82100,Selesai,5
+ORD-00013,2025-01-13,Jabodetabek,Jawa Barat,Depok,Toko Offline,Dewi,Rumah Tangga,Set Panci,2,350000,5,0,0,0,Dibatalkan,4
+ORD-00014,2025-01-14,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Rumah Tangga,Set Panci,2,350000,20,560000,489100,70900,Selesai,4
+ORD-00015,2025-01-15,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Fashion,Hoodie,3,225000,5,641250,444100,197150,Selesai,4
+ORD-00016,2025-01-16,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Fajar,Fashion,Kaos Polos,2,85000,5,161500,95800,65700,Selesai,5
+ORD-00017,2025-01-17,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Rumah Tangga,Blender,1,380000,15,323000,223100,99900,Selesai,5
+ORD-00018,2025-01-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Elektronik,Powerbank,3,210000,20,504000,397700,106300,Selesai,5
+ORD-00019,2025-01-18,Indonesia Timur,Bali,Denpasar,Toko Offline,Citra,Fashion,Sneakers,1,450000,25,337500,293800,43700,Selesai,1
+ORD-00020,2025-01-19,Jabodetabek,Jawa Barat,Bekasi,Website,Eka,Kecantikan,Lip Tint,5,65000,15,276250,205300,70950,Selesai,4
+ORD-00021,2025-01-20,Jawa,Jawa Timur,Surabaya,Social Commerce,Budi,Fashion,Tas Ransel,5,275000,15,0,0,0,Retur,5
+ORD-00022,2025-01-21,Sumatera,Sumatera Utara,Medan,Website,Dewi,Rumah Tangga,Blender,1,380000,10,342000,223700,118300,Selesai,4
+ORD-00023,2025-01-21,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Gita,Elektronik,Speaker Mini,1,320000,0,320000,214300,105700,Selesai,5
+ORD-00024,2025-01-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Rumah Tangga,Rice Cooker,10,420000,0,4200000,2576400,1623600,Selesai,4
+ORD-00025,2025-01-23,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Kecantikan,Serum Wajah,4,135000,0,540000,350700,189300,Selesai,3
+ORD-00026,2025-01-23,Sumatera,Sumatera Utara,Medan,Website,Dewi,Elektronik,Earphone Bluetooth,2,250000,10,450000,349400,100600,Selesai,5
+ORD-00027,2025-01-27,Jawa,Jawa Barat,Bandung,Social Commerce,Fajar,Elektronik,Speaker Mini,1,320000,5,304000,178500,125500,Selesai,5
+ORD-00028,2025-01-27,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Gita,Rumah Tangga,Set Panci,2,350000,0,700000,469100,230900,Selesai,4
+ORD-00029,2025-01-27,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Elektronik,Speaker Mini,1,320000,5,304000,178500,125500,Selesai,1
+ORD-00030,2025-01-28,Jawa,Jawa Barat,Bandung,Toko Offline,Andi,Rumah Tangga,Blender,4,380000,0,1520000,1032300,487700,Selesai,5
+ORD-00031,2025-01-29,Jawa,Jawa Barat,Bandung,Marketplace,Andi,Kecantikan,Sunscreen,3,95000,0,285000,178300,106700,Selesai,5
+ORD-00032,2025-02-02,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Fashion,Hoodie,3,225000,0,675000,389100,285900,Selesai,3
+ORD-00033,2025-02-02,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Fashion,Sneakers,3,450000,5,1282500,919700,362800,Selesai,5
+ORD-00034,2025-02-02,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Budi,Elektronik,Speaker Mini,1,320000,10,288000,202400,85600,Selesai,5
+ORD-00035,2025-02-03,Jawa,Jawa Timur,Surabaya,Website,Andi,Elektronik,Speaker Mini,2,320000,0,640000,424800,215200,Selesai,5
+ORD-00036,2025-02-03,Jawa,Jawa Tengah,Semarang,Website,Citra,Fashion,Tas Ransel,1,275000,10,247500,154000,93500,Selesai,1
+ORD-00037,2025-02-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Kecantikan,Lip Tint,5,65000,5,308750,224400,84350,Selesai,2
+ORD-00038,2025-02-06,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Fashion,Hoodie,1,225000,0,225000,138000,87000,Selesai,3
+ORD-00039,2025-02-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Kecantikan,Sunscreen,1,95000,0,95000,60900,34100,Selesai,3
+ORD-00040,2025-02-07,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Kecantikan,Lip Tint,1,65000,10,58500,44100,14400,Selesai,5
+ORD-00041,2025-02-08,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Fashion,Kaos Polos,2,85000,0,0,0,0,Dibatalkan,4
+ORD-00042,2025-02-09,Sumatera,Sumatera Utara,Medan,Website,Hadi,Elektronik,Powerbank,2,210000,25,315000,256000,59000,Selesai,4
+ORD-00043,2025-02-09,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Kaos Polos,4,85000,10,306000,207800,98200,Selesai,4
+ORD-00044,2025-02-10,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Kecantikan,Lip Tint,1,65000,5,61750,40300,21450,Selesai,5
+ORD-00045,2025-02-10,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Tas Ransel,1,275000,0,275000,167300,107700,Selesai,3
+ORD-00046,2025-02-12,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Rumah Tangga,Rice Cooker,5,420000,10,1890000,1171600,718400,Selesai,5
+ORD-00047,2025-02-13,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Kecantikan,Lip Tint,1,65000,10,58500,36000,22500,Selesai,5
+ORD-00048,2025-02-13,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Fashion,Kaos Polos,4,85000,0,340000,206000,134000,Selesai,4
+ORD-00049,2025-02-13,Jabodetabek,Jawa Barat,Depok,Website,Gita,Elektronik,Smartwatch,2,750000,25,0,0,0,Retur,5
+ORD-00050,2025-02-14,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Tas Ransel,1,275000,15,233750,174500,59250,Selesai,5
+ORD-00051,2025-02-15,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Tas Ransel,1,275000,15,233750,163000,70750,Selesai,4
+ORD-00052,2025-02-15,Sumatera,Sumatera Selatan,Palembang,Website,Eka,Elektronik,Powerbank,3,210000,0,630000,382100,247900,Selesai,4
+ORD-00053,2025-02-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Fashion,Tas Ransel,1,275000,0,275000,155200,119800,Selesai,5
+ORD-00054,2025-02-16,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Hadi,Kecantikan,Serum Wajah,3,135000,20,324000,248800,75200,Selesai,4
+ORD-00055,2025-02-17,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Hadi,Fashion,Hoodie,1,225000,10,202500,154200,48300,Selesai,2
+ORD-00056,2025-02-18,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Kecantikan,Lip Tint,4,65000,0,260000,178700,81300,Selesai,4
+ORD-00057,2025-02-19,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Andi,Fashion,Tas Ransel,1,275000,0,275000,191000,84000,Selesai,3
+ORD-00058,2025-02-19,Sumatera,Sumatera Selatan,Palembang,Social Commerce,Gita,Rumah Tangga,Rice Cooker,4,420000,20,1344000,1124500,219500,Selesai,4
+ORD-00059,2025-02-21,Jawa,Jawa Barat,Bandung,Toko Offline,Hadi,Kecantikan,Sunscreen,2,95000,5,180500,114800,65700,Selesai,4
+ORD-00060,2025-02-22,Jabodetabek,DKI Jakarta,Jakarta,Website,Gita,Elektronik,Speaker Mini,5,320000,10,1440000,917800,522200,Selesai,3
+ORD-00061,2025-02-22,Indonesia Timur,Bali,Denpasar,Social Commerce,Eka,Elektronik,Smartwatch,8,750000,0,6000000,3438200,2561800,Selesai,2
+ORD-00062,2025-02-24,Jabodetabek,DKI Jakarta,Jakarta,Website,Hadi,Fashion,Hoodie,3,225000,0,675000,433800,241200,Selesai,5
+ORD-00063,2025-02-27,Indonesia Timur,Bali,Denpasar,Marketplace,Andi,Fashion,Kaos Polos,2,85000,20,136000,113200,22800,Selesai,4
+ORD-00064,2025-02-28,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Fashion,Kaos Polos,2,85000,0,170000,97800,72200,Selesai,5
+ORD-00065,2025-03-01,Jabodetabek,DKI Jakarta,Jakarta,Website,Dewi,Elektronik,Speaker Mini,2,320000,5,0,0,0,Retur,4
+ORD-00066,2025-03-01,Jawa,Jawa Barat,Bandung,Website,Andi,Fashion,Tas Ransel,1,275000,10,247500,191700,55800,Selesai,4
+ORD-00067,2025-03-05,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Andi,Fashion,Sneakers,3,450000,15,1147500,871700,275800,Selesai,5
+ORD-00068,2025-03-08,Jawa,Jawa Timur,Surabaya,Toko Offline,Fajar,Fashion,Hoodie,8,225000,0,1800000,1209300,590700,Selesai,4
+ORD-00069,2025-03-10,Jawa,Jawa Timur,Surabaya,Toko Offline,Budi,Fashion,Sneakers,1,450000,0,450000,297900,152100,Selesai,5
+ORD-00070,2025-03-11,Jabodetabek,Jawa Barat,Depok,Marketplace,Hadi,Elektronik,Earphone Bluetooth,1,250000,0,250000,170600,79400,Selesai,5
+ORD-00071,2025-03-12,Jawa,Jawa Timur,Surabaya,Website,Citra,Elektronik,Powerbank,1,210000,0,210000,119500,90500,Selesai,4
+ORD-00072,2025-03-13,Jawa,Jawa Timur,Surabaya,Toko Offline,Dewi,Elektronik,Smartwatch,3,750000,15,1912500,1514400,398100,Selesai,4
+ORD-00073,2025-03-13,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Elektronik,Earphone Bluetooth,1,250000,15,212500,147700,64800,Selesai,3
+ORD-00074,2025-03-13,Jawa,Jawa Barat,Bandung,Marketplace,Citra,Fashion,Tas Ransel,3,275000,20,660000,533300,126700,Selesai,5
+ORD-00075,2025-03-13,Indonesia Timur,Bali,Denpasar,Social Commerce,Hadi,Fashion,Hoodie,4,225000,5,855000,497100,357900,Selesai,4
+ORD-00076,2025-03-15,Jawa,Jawa Barat,Bandung,Website,Eka,Fashion,Hoodie,4,225000,0,900000,602100,297900,Selesai,5
+ORD-00077,2025-03-15,Indonesia Timur,Bali,Denpasar,Marketplace,Hadi,Kecantikan,Sunscreen,2,95000,0,190000,131300,58700,Selesai,4
+ORD-00078,2025-03-16,Jawa,Jawa Tengah,Semarang,Marketplace,Budi,Elektronik,Earphone Bluetooth,1,250000,20,200000,168800,31200,Selesai,5
+ORD-00079,2025-03-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Elektronik,Earphone Bluetooth,5,250000,0,1250000,840200,409800,Selesai,4
+ORD-00080,2025-03-17,Jabodetabek,Jawa Barat,Depok,Website,Citra,Kecantikan,Serum Wajah,2,135000,0,270000,179800,90200,Selesai,4
+ORD-00081,2025-03-19,Sumatera,Sumatera Selatan,Palembang,Website,Andi,Elektronik,Speaker Mini,10,320000,0,3200000,2009100,1190900,Selesai,5
+ORD-00082,2025-03-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Hoodie,1,225000,0,225000,139900,85100,Selesai,5
+ORD-00083,2025-03-19,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Rumah Tangga,Blender,2,380000,20,608000,501200,106800,Selesai,5
+ORD-00084,2025-03-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Kaos Polos,2,85000,0,170000,116600,53400,Selesai,5
+ORD-00085,2025-03-19,Jabodetabek,Jawa Barat,Depok,Marketplace,Citra,Elektronik,Earphone Bluetooth,8,250000,5,1900000,1354000,546000,Selesai,4
+ORD-00086,2025-03-20,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Elektronik,Powerbank,1,210000,20,168000,142200,25800,Selesai,4
+ORD-00087,2025-03-22,Jabodetabek,DKI Jakarta,Jakarta,Website,Citra,Kecantikan,Serum Wajah,3,135000,0,405000,279800,125200,Selesai,5
+ORD-00088,2025-03-22,Jawa,Jawa Barat,Bandung,Toko Offline,Eka,Kecantikan,Sunscreen,4,95000,10,342000,215700,126300,Selesai,4
+ORD-00089,2025-03-22,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Fashion,Sneakers,4,450000,20,1440000,1188900,251100,Selesai,5
+ORD-00090,2025-03-24,Jawa,Jawa Barat,Bandung,Social Commerce,Gita,Elektronik,Smartwatch,3,750000,20,0,0,0,Retur,4
+ORD-00091,2025-03-24,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Fashion,Kaos Polos,2,85000,20,136000,113600,22400,Selesai,4
+ORD-00092,2025-03-24,Indonesia Timur,Bali,Denpasar,Toko Offline,Citra,Kecantikan,Lip Tint,1,65000,10,58500,43800,14700,Selesai,1
+ORD-00093,2025-03-25,Jabodetabek,DKI Jakarta,Jakarta,Website,Eka,Rumah Tangga,Blender,1,380000,0,380000,210800,169200,Selesai,4
+ORD-00094,2025-03-25,Indonesia Timur,Bali,Denpasar,Marketplace,Fajar,Elektronik,Smartwatch,4,750000,10,2700000,1747200,952800,Selesai,4
+ORD-00095,2025-03-26,Sumatera,Sumatera Utara,Medan,Marketplace,Budi,Elektronik,Powerbank,8,210000,10,1512000,1111500,400500,Selesai,4
+ORD-00096,2025-03-26,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Fashion,Kaos Polos,5,85000,15,361250,270600,90650,Selesai,3
+ORD-00097,2025-03-26,Indonesia Timur,Bali,Denpasar,Marketplace,Hadi,Kecantikan,Lip Tint,1,65000,0,65000,36900,28100,Selesai,2
+ORD-00098,2025-03-27,Indonesia Timur,Bali,Denpasar,Toko Offline,Budi,Elektronik,Earphone Bluetooth,2,250000,15,425000,341200,83800,Selesai,5
+ORD-00099,2025-03-27,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Rumah Tangga,Rice Cooker,2,420000,0,840000,494800,345200,Selesai,3
+ORD-00100,2025-03-28,Jabodetabek,Jawa Barat,Depok,Toko Offline,Citra,Kecantikan,Lip Tint,4,65000,0,260000,155000,105000,Selesai,3
+ORD-00101,2025-03-28,Jawa,Jawa Timur,Surabaya,Website,Citra,Kecantikan,Sunscreen,1,95000,10,85500,60900,24600,Selesai,5
+ORD-00102,2025-03-28,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Rumah Tangga,Rice Cooker,1,420000,5,399000,236500,162500,Selesai,4
+ORD-00103,2025-03-29,Jawa,Jawa Barat,Bandung,Toko Offline,Budi,Rumah Tangga,Set Panci,2,350000,15,595000,437400,157600,Selesai,4
+ORD-00104,2025-03-29,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Eka,Fashion,Tas Ransel,3,275000,0,825000,513300,311700,Selesai,5
+ORD-00105,2025-03-30,Jawa,Jawa Barat,Bandung,Website,Hadi,Fashion,Tas Ransel,1,275000,0,275000,151300,123700,Selesai,4
+ORD-00106,2025-03-30,Sumatera,Sumatera Utara,Medan,Website,Andi,Rumah Tangga,Set Panci,1,350000,20,280000,225400,54600,Selesai,4
+ORD-00107,2025-04-01,Jawa,Jawa Timur,Surabaya,Marketplace,Gita,Fashion,Hoodie,5,225000,5,1068750,762100,306650,Selesai,5
+ORD-00108,2025-04-01,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Elektronik,Smartwatch,2,750000,25,0,0,0,Retur,4
+ORD-00109,2025-04-02,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Kecantikan,Serum Wajah,2,135000,15,229500,166300,63200,Selesai,5
+ORD-00110,2025-04-02,Indonesia Timur,Bali,Denpasar,Marketplace,Gita,Kecantikan,Serum Wajah,1,135000,5,128250,84500,43750,Selesai,5
+ORD-00111,2025-04-03,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Rumah Tangga,Set Panci,1,350000,0,350000,215900,134100,Selesai,4
+ORD-00112,2025-04-04,Sumatera,Sumatera Utara,Medan,Marketplace,Andi,Fashion,Kaos Polos,1,85000,10,76500,47600,28900,Selesai,2
+ORD-00113,2025-04-04,Jawa,Jawa Tengah,Semarang,Marketplace,Gita,Elektronik,Earphone Bluetooth,3,250000,5,712500,420600,291900,Selesai,5
+ORD-00114,2025-04-05,Indonesia Timur,Sulawesi Selatan,Makassar,Social Commerce,Budi,Elektronik,Speaker Mini,2,320000,0,640000,415400,224600,Selesai,5
+ORD-00115,2025-04-06,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Kecantikan,Lip Tint,2,65000,0,130000,72400,57600,Selesai,4
+ORD-00116,2025-04-06,Jawa,Jawa Timur,Surabaya,Toko Offline,Dewi,Elektronik,Smartwatch,3,750000,15,1912500,1477700,434800,Selesai,3
+ORD-00117,2025-04-07,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Fashion,Sneakers,1,450000,5,427500,259400,168100,Selesai,5
+ORD-00118,2025-04-08,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Elektronik,Speaker Mini,5,320000,20,1280000,1063100,216900,Selesai,5
+ORD-00119,2025-04-08,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Eka,Kecantikan,Sunscreen,4,95000,10,342000,232800,109200,Selesai,4
+ORD-00120,2025-04-09,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Andi,Rumah Tangga,Set Panci,4,350000,5,1330000,835600,494400,Selesai,5
+ORD-00121,2025-04-09,Jawa,Jawa Timur,Surabaya,Marketplace,Budi,Fashion,Tas Ransel,2,275000,20,440000,320300,119700,Selesai,5
+ORD-00122,2025-04-10,Jabodetabek,Jawa Barat,Bekasi,Website,Budi,Kecantikan,Lip Tint,5,65000,0,325000,226900,98100,Selesai,3
+ORD-00123,2025-04-11,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Rumah Tangga,Set Panci,2,350000,15,595000,420200,174800,Selesai,5
+ORD-00124,2025-04-12,Jawa,Jawa Barat,Bandung,Social Commerce,Dewi,Kecantikan,Sunscreen,3,95000,0,285000,177700,107300,Selesai,3
+ORD-00125,2025-04-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Rumah Tangga,Blender,1,380000,5,361000,238700,122300,Selesai,4
+ORD-00126,2025-04-15,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Fashion,Hoodie,1,225000,0,225000,139200,85800,Selesai,4
+ORD-00127,2025-04-16,Sumatera,Sumatera Utara,Medan,Website,Eka,Fashion,Tas Ransel,1,275000,5,261250,168600,92650,Selesai,3
+ORD-00128,2025-04-16,Sumatera,Sumatera Utara,Medan,Website,Andi,Kecantikan,Sunscreen,3,95000,0,285000,183800,101200,Selesai,5
+ORD-00129,2025-04-16,Indonesia Timur,Bali,Denpasar,Website,Dewi,Elektronik,Smartwatch,1,750000,0,0,0,0,Retur,1
+ORD-00130,2025-04-17,Jawa,Jawa Barat,Bandung,Website,Citra,Kecantikan,Serum Wajah,8,135000,5,1026000,602400,423600,Selesai,5
+ORD-00131,2025-04-18,Jabodetabek,Jawa Barat,Depok,Website,Andi,Fashion,Kaos Polos,5,85000,5,0,0,0,Retur,4
+ORD-00132,2025-04-19,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Kecantikan,Sunscreen,4,95000,0,380000,264700,115300,Selesai,3
+ORD-00133,2025-04-19,Jabodetabek,Jawa Barat,Depok,Marketplace,Dewi,Elektronik,Smartwatch,3,750000,0,2250000,1326400,923600,Selesai,4
+ORD-00134,2025-04-21,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Rumah Tangga,Rice Cooker,4,420000,10,1512000,1150800,361200,Selesai,4
+ORD-00135,2025-04-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Sneakers,3,450000,0,1350000,932200,417800,Selesai,4
+ORD-00136,2025-04-22,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Rumah Tangga,Set Panci,1,350000,5,332500,201800,130700,Selesai,4
+ORD-00137,2025-04-24,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Kecantikan,Serum Wajah,1,135000,0,135000,74900,60100,Selesai,4
+ORD-00138,2025-04-24,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Fashion,Hoodie,1,225000,0,225000,130600,94400,Selesai,5
+ORD-00139,2025-04-24,Indonesia Timur,Bali,Denpasar,Website,Eka,Kecantikan,Sunscreen,1,95000,15,80750,64300,16450,Selesai,5
+ORD-00140,2025-04-24,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Rumah Tangga,Set Panci,5,350000,0,0,0,0,Retur,5
+ORD-00141,2025-04-24,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Andi,Rumah Tangga,Blender,4,380000,10,1368000,858300,509700,Selesai,4
+ORD-00142,2025-04-25,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Elektronik,Speaker Mini,2,320000,5,608000,378000,230000,Selesai,5
+ORD-00143,2025-04-26,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Fashion,Sneakers,1,450000,5,427500,271300,156200,Selesai,4
+ORD-00144,2025-04-27,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Citra,Kecantikan,Lip Tint,4,65000,25,195000,148500,46500,Selesai,4
+ORD-00145,2025-04-27,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Kecantikan,Sunscreen,5,95000,0,475000,312600,162400,Selesai,2
+ORD-00146,2025-04-27,Jawa,Jawa Tengah,Semarang,Website,Andi,Kecantikan,Sunscreen,1,95000,10,85500,65600,19900,Selesai,5
+ORD-00147,2025-04-28,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Fashion,Kaos Polos,2,85000,0,170000,119000,51000,Selesai,4
+ORD-00148,2025-04-28,Sumatera,Sumatera Selatan,Palembang,Marketplace,Hadi,Fashion,Tas Ransel,1,275000,20,0,0,0,Dibatalkan,4
+ORD-00149,2025-04-29,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Fashion,Sneakers,5,450000,0,2250000,1260200,989800,Selesai,2
+ORD-00150,2025-05-01,Jawa,Jawa Timur,Surabaya,Marketplace,Fajar,Fashion,Sneakers,8,450000,10,3240000,2053700,1186300,Selesai,4
+ORD-00151,2025-05-01,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Fashion,Hoodie,2,225000,0,450000,260800,189200,Selesai,4
+ORD-00152,2025-05-02,Jawa,Jawa Timur,Surabaya,Website,Citra,Fashion,Kaos Polos,4,85000,0,340000,236300,103700,Selesai,4
+ORD-00153,2025-05-03,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Andi,Rumah Tangga,Rice Cooker,3,420000,25,945000,710500,234500,Selesai,4
+ORD-00154,2025-05-03,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Rumah Tangga,Blender,4,380000,10,1368000,1008000,360000,Selesai,5
+ORD-00155,2025-05-05,Sumatera,Sumatera Selatan,Palembang,Marketplace,Eka,Elektronik,Earphone Bluetooth,4,250000,10,900000,578200,321800,Selesai,4
+ORD-00156,2025-05-06,Jawa,Jawa Timur,Surabaya,Social Commerce,Andi,Elektronik,Speaker Mini,3,320000,0,960000,668000,292000,Selesai,5
+ORD-00157,2025-05-06,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Sneakers,3,450000,0,1350000,890200,459800,Selesai,5
+ORD-00158,2025-05-06,Jawa,Jawa Timur,Surabaya,Website,Dewi,Fashion,Kaos Polos,1,85000,5,80750,54400,26350,Selesai,5
+ORD-00159,2025-05-07,Indonesia Timur,Bali,Denpasar,Marketplace,Dewi,Elektronik,Smartwatch,2,750000,0,1500000,996900,503100,Selesai,4
+ORD-00160,2025-05-07,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Elektronik,Powerbank,1,210000,0,0,0,0,Retur,3
+ORD-00161,2025-05-08,Jabodetabek,DKI Jakarta,Jakarta,Website,Dewi,Fashion,Hoodie,2,225000,15,382500,276400,106100,Selesai,5
+ORD-00162,2025-05-10,Sumatera,Sumatera Selatan,Palembang,Marketplace,Eka,Fashion,Sneakers,1,450000,0,450000,266900,183100,Selesai,5
+ORD-00163,2025-05-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Kecantikan,Lip Tint,1,65000,0,65000,38000,27000,Selesai,4
+ORD-00164,2025-05-14,Jabodetabek,Jawa Barat,Bekasi,Website,Dewi,Rumah Tangga,Set Panci,10,350000,0,3500000,1952200,1547800,Selesai,4
+ORD-00165,2025-05-14,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Fajar,Rumah Tangga,Set Panci,2,350000,0,700000,433500,266500,Selesai,4
+ORD-00166,2025-05-15,Jabodetabek,Jawa Barat,Depok,Marketplace,Citra,Elektronik,Powerbank,5,210000,10,945000,686800,258200,Selesai,5
+ORD-00167,2025-05-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Elektronik,Speaker Mini,3,320000,25,720000,635700,84300,Selesai,2
+ORD-00168,2025-05-17,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Rumah Tangga,Set Panci,2,350000,25,525000,404900,120100,Selesai,3
+ORD-00169,2025-05-17,Jawa,Jawa Tengah,Semarang,Toko Offline,Gita,Fashion,Kaos Polos,5,85000,15,361250,269200,92050,Selesai,4
+ORD-00170,2025-05-17,Jabodetabek,Jawa Barat,Depok,Social Commerce,Fajar,Kecantikan,Serum Wajah,2,135000,5,256500,152800,103700,Selesai,4
+ORD-00171,2025-05-18,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Elektronik,Powerbank,1,210000,15,178500,143900,34600,Selesai,5
+ORD-00172,2025-05-21,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Rumah Tangga,Set Panci,4,350000,10,1260000,837700,422300,Selesai,5
+ORD-00173,2025-05-22,Indonesia Timur,Bali,Denpasar,Website,Fajar,Fashion,Kaos Polos,3,85000,25,191250,148000,43250,Selesai,4
+ORD-00174,2025-05-23,Jawa,Jawa Barat,Bandung,Marketplace,Andi,Fashion,Kaos Polos,2,85000,10,153000,111900,41100,Selesai,5
+ORD-00175,2025-05-23,Sumatera,Sumatera Utara,Medan,Website,Eka,Rumah Tangga,Set Panci,1,350000,0,350000,238300,111700,Selesai,5
+ORD-00176,2025-05-24,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Fashion,Kaos Polos,4,85000,10,306000,204300,101700,Selesai,4
+ORD-00177,2025-05-25,Sumatera,Sumatera Selatan,Palembang,Marketplace,Eka,Rumah Tangga,Rice Cooker,1,420000,0,420000,254500,165500,Selesai,5
+ORD-00178,2025-05-27,Jawa,Jawa Barat,Bandung,Marketplace,Andi,Elektronik,Powerbank,4,210000,0,840000,563100,276900,Selesai,3
+ORD-00179,2025-05-27,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Kecantikan,Sunscreen,5,95000,20,380000,300600,79400,Selesai,3
+ORD-00180,2025-05-28,Sumatera,Sumatera Utara,Medan,Toko Offline,Andi,Fashion,Kaos Polos,8,85000,15,578000,379400,198600,Selesai,5
+ORD-00181,2025-05-29,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Fajar,Fashion,Tas Ransel,2,275000,0,550000,321700,228300,Selesai,5
+ORD-00182,2025-05-31,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Elektronik,Powerbank,1,210000,10,189000,135200,53800,Selesai,5
+ORD-00183,2025-05-31,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Kecantikan,Sunscreen,3,95000,10,256500,186300,70200,Selesai,1
+ORD-00184,2025-06-02,Indonesia Timur,Bali,Denpasar,Marketplace,Gita,Fashion,Kaos Polos,1,85000,5,80750,52300,28450,Selesai,4
+ORD-00185,2025-06-03,Jabodetabek,Jawa Barat,Depok,Social Commerce,Dewi,Fashion,Tas Ransel,1,275000,0,275000,173700,101300,Selesai,4
+ORD-00186,2025-06-04,Jawa,Jawa Timur,Surabaya,Toko Offline,Citra,Kecantikan,Sunscreen,1,95000,0,95000,52700,42300,Selesai,4
+ORD-00187,2025-06-06,Jawa,Jawa Timur,Surabaya,Website,Eka,Rumah Tangga,Blender,2,380000,0,760000,492700,267300,Selesai,5
+ORD-00188,2025-06-06,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Fashion,Sneakers,2,450000,10,810000,611000,199000,Selesai,3
+ORD-00189,2025-06-07,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Gita,Elektronik,Smartwatch,1,750000,0,750000,450100,299900,Selesai,3
+ORD-00190,2025-06-09,Jawa,Jawa Barat,Bandung,Social Commerce,Gita,Fashion,Tas Ransel,3,275000,0,825000,566800,258200,Selesai,3
+ORD-00191,2025-06-10,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Hadi,Kecantikan,Serum Wajah,3,135000,5,384750,224700,160050,Selesai,3
+ORD-00192,2025-06-12,Jawa,Jawa Tengah,Semarang,Marketplace,Fajar,Elektronik,Powerbank,5,210000,15,892500,699200,193300,Selesai,4
+ORD-00193,2025-06-13,Jawa,Jawa Barat,Bandung,Toko Offline,Gita,Elektronik,Smartwatch,5,750000,20,0,0,0,Dibatalkan,4
+ORD-00194,2025-06-14,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Dewi,Fashion,Kaos Polos,1,85000,0,85000,47800,37200,Selesai,4
+ORD-00195,2025-06-15,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Eka,Rumah Tangga,Set Panci,2,350000,0,700000,405800,294200,Selesai,5
+ORD-00196,2025-06-16,Sumatera,Sumatera Utara,Medan,Marketplace,Gita,Fashion,Hoodie,5,225000,10,1012500,730900,281600,Selesai,5
+ORD-00197,2025-06-16,Indonesia Timur,Bali,Denpasar,Toko Offline,Gita,Fashion,Kaos Polos,2,85000,20,136000,107900,28100,Selesai,3
+ORD-00198,2025-06-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Kecantikan,Lip Tint,1,65000,5,61750,44500,17250,Selesai,2
+ORD-00199,2025-06-18,Jawa,Jawa Tengah,Semarang,Website,Eka,Fashion,Hoodie,2,225000,5,427500,281300,146200,Selesai,4
+ORD-00200,2025-06-18,Sumatera,Sumatera Utara,Medan,Toko Offline,Citra,Rumah Tangga,Blender,4,380000,0,1520000,901100,618900,Selesai,5
+ORD-00201,2025-06-19,Jabodetabek,DKI Jakarta,Jakarta,Website,Citra,Rumah Tangga,Blender,8,380000,0,3040000,2122000,918000,Selesai,5
+ORD-00202,2025-06-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Kecantikan,Serum Wajah,5,135000,10,607500,410500,197000,Selesai,5
+ORD-00203,2025-06-19,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Fashion,Sneakers,1,450000,10,0,0,0,Retur,4
+ORD-00204,2025-06-21,Jabodetabek,Jawa Barat,Depok,Marketplace,Gita,Elektronik,Earphone Bluetooth,2,250000,25,375000,316700,58300,Selesai,4
+ORD-00205,2025-06-23,Sumatera,Sumatera Utara,Medan,Marketplace,Dewi,Fashion,Sneakers,3,450000,15,1147500,822200,325300,Selesai,5
+ORD-00206,2025-06-25,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Elektronik,Earphone Bluetooth,1,250000,5,237500,157400,80100,Selesai,5
+ORD-00207,2025-06-28,Jawa,Jawa Tengah,Semarang,Marketplace,Gita,Elektronik,Smartwatch,3,750000,0,2250000,1307100,942900,Selesai,3
+ORD-00208,2025-06-30,Jawa,Jawa Barat,Bandung,Toko Offline,Budi,Elektronik,Powerbank,4,210000,0,840000,562500,277500,Selesai,5
+ORD-00209,2025-07-01,Jawa,Jawa Timur,Surabaya,Toko Offline,Eka,Rumah Tangga,Rice Cooker,5,420000,0,2100000,1177800,922200,Selesai,5
+ORD-00210,2025-07-02,Jawa,Jawa Barat,Bandung,Social Commerce,Gita,Rumah Tangga,Blender,1,380000,15,323000,211800,111200,Selesai,5
+ORD-00211,2025-07-10,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Rumah Tangga,Rice Cooker,1,420000,0,420000,271200,148800,Selesai,4
+ORD-00212,2025-07-11,Jabodetabek,DKI Jakarta,Jakarta,Website,Fajar,Rumah Tangga,Blender,5,380000,0,1900000,1066400,833600,Selesai,5
+ORD-00213,2025-07-11,Indonesia Timur,Bali,Denpasar,Toko Offline,Eka,Kecantikan,Sunscreen,2,95000,10,171000,132900,38100,Selesai,4
+ORD-00214,2025-07-12,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Sneakers,1,450000,10,405000,258700,146300,Selesai,2
+ORD-00215,2025-07-13,Sumatera,Sumatera Selatan,Palembang,Marketplace,Andi,Rumah Tangga,Rice Cooker,2,420000,0,840000,516800,323200,Selesai,5
+ORD-00216,2025-07-14,Jabodetabek,Jawa Barat,Depok,Social Commerce,Andi,Rumah Tangga,Rice Cooker,10,420000,10,3780000,2448600,1331400,Selesai,5
+ORD-00217,2025-07-15,Jawa,Jawa Timur,Surabaya,Website,Dewi,Elektronik,Powerbank,4,210000,10,756000,543900,212100,Selesai,4
+ORD-00218,2025-07-16,Jabodetabek,Jawa Barat,Bekasi,Website,Gita,Elektronik,Earphone Bluetooth,2,250000,0,500000,319100,180900,Selesai,4
+ORD-00219,2025-07-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Rumah Tangga,Set Panci,2,350000,15,595000,464600,130400,Selesai,5
+ORD-00220,2025-07-16,Jawa,Jawa Timur,Surabaya,Website,Fajar,Fashion,Kaos Polos,2,85000,5,161500,96200,65300,Selesai,4
+ORD-00221,2025-07-17,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Eka,Fashion,Sneakers,1,450000,10,405000,248900,156100,Selesai,4
+ORD-00222,2025-07-18,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Elektronik,Earphone Bluetooth,2,250000,0,500000,282000,218000,Selesai,4
+ORD-00223,2025-07-18,Jabodetabek,Jawa Barat,Depok,Marketplace,Budi,Fashion,Hoodie,8,225000,0,1800000,1029600,770400,Selesai,5
+ORD-00224,2025-07-20,Jawa,Jawa Tengah,Semarang,Marketplace,Hadi,Fashion,Sneakers,8,450000,0,3600000,2206800,1393200,Selesai,4
+ORD-00225,2025-07-20,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Elektronik,Smartwatch,3,750000,25,1687500,1549000,138500,Selesai,4
+ORD-00226,2025-07-20,Jawa,Jawa Timur,Surabaya,Toko Offline,Eka,Elektronik,Speaker Mini,2,320000,0,640000,434000,206000,Selesai,2
+ORD-00227,2025-07-21,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Kecantikan,Serum Wajah,3,135000,0,405000,264300,140700,Selesai,4
+ORD-00228,2025-07-23,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Rumah Tangga,Rice Cooker,2,420000,20,672000,521400,150600,Selesai,4
+ORD-00229,2025-07-23,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Andi,Elektronik,Speaker Mini,1,320000,15,272000,189600,82400,Selesai,4
+ORD-00230,2025-07-24,Jabodetabek,Jawa Barat,Depok,Social Commerce,Hadi,Rumah Tangga,Blender,1,380000,15,323000,261100,61900,Selesai,4
+ORD-00231,2025-07-24,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Andi,Elektronik,Speaker Mini,5,320000,15,0,0,0,Retur,3
+ORD-00232,2025-07-25,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Elektronik,Powerbank,1,210000,10,189000,130300,58700,Selesai,5
+ORD-00233,2025-07-26,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Kecantikan,Lip Tint,3,65000,10,175500,132800,42700,Selesai,4
+ORD-00234,2025-07-26,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Elektronik,Speaker Mini,1,320000,0,320000,183700,136300,Selesai,4
+ORD-00235,2025-07-28,Sumatera,Sumatera Utara,Medan,Website,Citra,Kecantikan,Sunscreen,2,95000,5,180500,110500,70000,Selesai,5
+ORD-00236,2025-07-30,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Kecantikan,Serum Wajah,3,135000,0,405000,258600,146400,Selesai,3
+ORD-00237,2025-07-31,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Citra,Rumah Tangga,Blender,3,380000,10,1026000,748200,277800,Selesai,5
+ORD-00238,2025-08-04,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Hoodie,3,225000,5,641250,403100,238150,Selesai,3
+ORD-00239,2025-08-04,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Kecantikan,Sunscreen,4,95000,0,380000,222100,157900,Selesai,5
+ORD-00240,2025-08-04,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Fashion,Tas Ransel,3,275000,0,0,0,0,Dibatalkan,5
+ORD-00241,2025-08-06,Jawa,Jawa Barat,Bandung,Website,Hadi,Rumah Tangga,Blender,3,380000,20,912000,778600,133400,Selesai,3
+ORD-00242,2025-08-10,Jawa,Jawa Timur,Surabaya,Website,Eka,Rumah Tangga,Rice Cooker,3,420000,0,1260000,744000,516000,Selesai,4
+ORD-00243,2025-08-12,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Elektronik,Earphone Bluetooth,2,250000,5,475000,329900,145100,Selesai,4
+ORD-00244,2025-08-15,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Kecantikan,Sunscreen,4,95000,20,304000,243800,60200,Selesai,4
+ORD-00245,2025-08-15,Jabodetabek,Jawa Barat,Depok,Toko Offline,Andi,Elektronik,Earphone Bluetooth,4,250000,15,850000,580800,269200,Selesai,4
+ORD-00246,2025-08-16,Jawa,Jawa Tengah,Semarang,Social Commerce,Gita,Kecantikan,Serum Wajah,4,135000,25,405000,300800,104200,Selesai,3
+ORD-00247,2025-08-19,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Budi,Elektronik,Earphone Bluetooth,1,250000,20,200000,161500,38500,Selesai,5
+ORD-00248,2025-08-19,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Budi,Rumah Tangga,Rice Cooker,1,420000,0,420000,272400,147600,Selesai,4
+ORD-00249,2025-08-20,Jawa,Jawa Timur,Surabaya,Marketplace,Fajar,Elektronik,Powerbank,1,210000,0,210000,125900,84100,Selesai,4
+ORD-00250,2025-08-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Elektronik,Smartwatch,3,750000,20,1800000,1541600,258400,Selesai,3
+ORD-00251,2025-08-23,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Rumah Tangga,Rice Cooker,1,420000,15,357000,250100,106900,Selesai,3
+ORD-00252,2025-08-26,Indonesia Timur,Bali,Denpasar,Toko Offline,Gita,Elektronik,Smartwatch,3,750000,10,2025000,1299500,725500,Selesai,1
+ORD-00253,2025-08-26,Jawa,Jawa Tengah,Semarang,Marketplace,Andi,Fashion,Tas Ransel,1,275000,0,275000,189000,86000,Selesai,4
+ORD-00254,2025-08-26,Indonesia Timur,Bali,Denpasar,Toko Offline,Budi,Kecantikan,Lip Tint,3,65000,10,175500,112800,62700,Selesai,2
+ORD-00255,2025-08-28,Jawa,Jawa Tengah,Semarang,Toko Offline,Fajar,Kecantikan,Serum Wajah,10,135000,10,1215000,918100,296900,Selesai,4
+ORD-00256,2025-08-29,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Sneakers,2,450000,0,900000,505900,394100,Selesai,5
+ORD-00257,2025-08-29,Sumatera,Sumatera Selatan,Palembang,Marketplace,Citra,Elektronik,Speaker Mini,1,320000,10,288000,207100,80900,Selesai,4
+ORD-00258,2025-08-30,Jawa,Jawa Tengah,Semarang,Social Commerce,Budi,Elektronik,Speaker Mini,3,320000,20,0,0,0,Dibatalkan,5
+ORD-00259,2025-08-31,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Fashion,Kaos Polos,1,85000,0,85000,55700,29300,Selesai,5
+ORD-00260,2025-09-01,Jawa,Jawa Tengah,Semarang,Marketplace,Fajar,Elektronik,Powerbank,1,210000,0,210000,124100,85900,Selesai,5
+ORD-00261,2025-09-01,Sumatera,Sumatera Utara,Medan,Toko Offline,Budi,Rumah Tangga,Blender,3,380000,0,1140000,709700,430300,Selesai,4
+ORD-00262,2025-09-02,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Hoodie,1,225000,20,180000,135700,44300,Selesai,4
+ORD-00263,2025-09-04,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Fashion,Sneakers,1,450000,10,405000,301600,103400,Selesai,5
+ORD-00264,2025-09-04,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Kecantikan,Serum Wajah,2,135000,0,270000,152600,117400,Selesai,4
+ORD-00265,2025-09-04,Jawa,Jawa Tengah,Semarang,Toko Offline,Andi,Elektronik,Earphone Bluetooth,1,250000,5,237500,146100,91400,Selesai,3
+ORD-00266,2025-09-06,Sumatera,Sumatera Utara,Medan,Social Commerce,Budi,Kecantikan,Sunscreen,2,95000,10,171000,124600,46400,Selesai,5
+ORD-00267,2025-09-07,Jawa,Jawa Barat,Bandung,Marketplace,Citra,Fashion,Kaos Polos,3,85000,0,255000,143900,111100,Selesai,3
+ORD-00268,2025-09-09,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Rumah Tangga,Blender,2,380000,0,760000,484000,276000,Selesai,4
+ORD-00269,2025-09-10,Jawa,Jawa Barat,Bandung,Website,Gita,Kecantikan,Serum Wajah,2,135000,0,0,0,0,Dibatalkan,4
+ORD-00270,2025-09-10,Jabodetabek,Jawa Barat,Depok,Marketplace,Fajar,Kecantikan,Sunscreen,1,95000,0,95000,53300,41700,Selesai,5
+ORD-00271,2025-09-11,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Eka,Fashion,Tas Ransel,1,275000,10,247500,154800,92700,Selesai,4
+ORD-00272,2025-09-12,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Fashion,Tas Ransel,3,275000,15,701250,558800,142450,Selesai,4
+ORD-00273,2025-09-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Kecantikan,Serum Wajah,1,135000,0,135000,84900,50100,Selesai,5
+ORD-00274,2025-09-14,Jabodetabek,Jawa Barat,Depok,Toko Offline,Citra,Fashion,Kaos Polos,1,85000,0,85000,55300,29700,Selesai,5
+ORD-00275,2025-09-15,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Rumah Tangga,Blender,1,380000,0,380000,237200,142800,Selesai,4
+ORD-00276,2025-09-16,Jawa,Jawa Tengah,Semarang,Toko Offline,Fajar,Fashion,Sneakers,1,450000,0,450000,287800,162200,Selesai,4
+ORD-00277,2025-09-16,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Fajar,Rumah Tangga,Blender,2,380000,20,608000,515500,92500,Selesai,3
+ORD-00278,2025-09-16,Jawa,Jawa Barat,Bandung,Social Commerce,Andi,Fashion,Sneakers,2,450000,20,720000,611900,108100,Selesai,5
+ORD-00279,2025-09-16,Jawa,Jawa Tengah,Semarang,Website,Fajar,Elektronik,Speaker Mini,8,320000,5,2432000,1461100,970900,Selesai,5
+ORD-00280,2025-09-18,Indonesia Timur,Bali,Denpasar,Social Commerce,Fajar,Elektronik,Earphone Bluetooth,1,250000,0,250000,161800,88200,Selesai,2
+ORD-00281,2025-09-19,Sumatera,Sumatera Utara,Medan,Social Commerce,Hadi,Fashion,Hoodie,4,225000,5,855000,563300,291700,Selesai,3
+ORD-00282,2025-09-20,Jawa,Jawa Timur,Surabaya,Marketplace,Eka,Elektronik,Speaker Mini,1,320000,0,320000,213800,106200,Selesai,2
+ORD-00283,2025-09-21,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Citra,Kecantikan,Serum Wajah,2,135000,0,270000,152000,118000,Selesai,5
+ORD-00284,2025-09-24,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Eka,Kecantikan,Lip Tint,10,65000,0,650000,412300,237700,Selesai,4
+ORD-00285,2025-09-24,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Elektronik,Speaker Mini,1,320000,0,320000,218200,101800,Selesai,4
+ORD-00286,2025-09-24,Jawa,Jawa Timur,Surabaya,Toko Offline,Citra,Rumah Tangga,Blender,3,380000,10,1026000,633000,393000,Selesai,5
+ORD-00287,2025-09-26,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Kecantikan,Sunscreen,4,95000,5,361000,209400,151600,Selesai,4
+ORD-00288,2025-09-26,Jawa,Jawa Timur,Surabaya,Marketplace,Eka,Rumah Tangga,Blender,1,380000,25,285000,234500,50500,Selesai,4
+ORD-00289,2025-09-27,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Dewi,Fashion,Sneakers,5,450000,20,1800000,1386700,413300,Selesai,5
+ORD-00290,2025-09-27,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Fajar,Fashion,Sneakers,3,450000,10,1215000,843400,371600,Selesai,4
+ORD-00291,2025-09-27,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Kecantikan,Serum Wajah,4,135000,10,486000,328800,157200,Selesai,5
+ORD-00292,2025-09-29,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Andi,Fashion,Hoodie,3,225000,10,607500,453300,154200,Selesai,5
+ORD-00293,2025-09-29,Jabodetabek,Jawa Barat,Depok,Social Commerce,Fajar,Kecantikan,Serum Wajah,8,135000,20,864000,692700,171300,Selesai,3
+ORD-00294,2025-09-30,Jawa,Jawa Barat,Bandung,Social Commerce,Eka,Rumah Tangga,Rice Cooker,1,420000,0,420000,258200,161800,Selesai,3
+ORD-00295,2025-09-30,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Kecantikan,Lip Tint,1,65000,5,61750,42600,19150,Selesai,5
+ORD-00296,2025-09-30,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Tas Ransel,5,275000,5,1306250,802700,503550,Selesai,4
+ORD-00297,2025-09-30,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Fashion,Tas Ransel,4,275000,15,935000,661800,273200,Selesai,4
+ORD-00298,2025-10-01,Jabodetabek,Jawa Barat,Depok,Social Commerce,Dewi,Rumah Tangga,Set Panci,3,350000,5,997500,656900,340600,Selesai,5
+ORD-00299,2025-10-01,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Gita,Kecantikan,Sunscreen,2,95000,15,161500,126200,35300,Selesai,3
+ORD-00300,2025-10-02,Jabodetabek,Jawa Barat,Depok,Marketplace,Citra,Fashion,Hoodie,4,225000,0,900000,505000,395000,Selesai,5
+ORD-00301,2025-10-05,Sumatera,Sumatera Utara,Medan,Social Commerce,Fajar,Fashion,Sneakers,4,450000,0,1800000,1200400,599600,Selesai,4
+ORD-00302,2025-10-05,Sumatera,Sumatera Utara,Medan,Marketplace,Gita,Fashion,Kaos Polos,1,85000,25,63750,58000,5750,Selesai,5
+ORD-00303,2025-10-07,Jawa,Jawa Barat,Bandung,Website,Budi,Elektronik,Smartwatch,1,750000,20,600000,428600,171400,Selesai,4
+ORD-00304,2025-10-08,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Elektronik,Smartwatch,3,750000,20,1800000,1471900,328100,Selesai,4
+ORD-00305,2025-10-09,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Fashion,Hoodie,1,225000,5,213750,146300,67450,Selesai,4
+ORD-00306,2025-10-10,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Fajar,Rumah Tangga,Set Panci,1,350000,25,262500,214300,48200,Selesai,4
+ORD-00307,2025-10-11,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Kecantikan,Sunscreen,2,95000,0,190000,127800,62200,Selesai,3
+ORD-00308,2025-10-12,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Rumah Tangga,Blender,1,380000,15,323000,221000,102000,Selesai,4
+ORD-00309,2025-10-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Tas Ransel,2,275000,20,440000,320000,120000,Selesai,5
+ORD-00310,2025-10-14,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Budi,Rumah Tangga,Rice Cooker,1,420000,0,420000,267300,152700,Selesai,4
+ORD-00311,2025-10-15,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Elektronik,Earphone Bluetooth,5,250000,0,1250000,739700,510300,Selesai,2
+ORD-00312,2025-10-15,Jawa,Jawa Timur,Surabaya,Website,Dewi,Elektronik,Powerbank,1,210000,0,210000,145500,64500,Selesai,4
+ORD-00313,2025-10-19,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Elektronik,Earphone Bluetooth,2,250000,15,425000,297500,127500,Selesai,2
+ORD-00314,2025-10-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Sneakers,2,450000,10,810000,515700,294300,Selesai,4
+ORD-00315,2025-10-20,Jawa,Jawa Timur,Surabaya,Social Commerce,Fajar,Fashion,Tas Ransel,3,275000,25,618750,559200,59550,Selesai,5
+ORD-00316,2025-10-21,Jawa,Jawa Timur,Surabaya,Website,Hadi,Kecantikan,Lip Tint,3,65000,5,185250,119900,65350,Selesai,5
+ORD-00317,2025-10-22,Sumatera,Sumatera Utara,Medan,Toko Offline,Budi,Kecantikan,Serum Wajah,3,135000,20,324000,257600,66400,Selesai,4
+ORD-00318,2025-10-23,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Kecantikan,Sunscreen,4,95000,5,361000,219800,141200,Selesai,5
+ORD-00319,2025-10-26,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Elektronik,Earphone Bluetooth,5,250000,0,1250000,703400,546600,Selesai,4
+ORD-00320,2025-10-26,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Rumah Tangga,Rice Cooker,1,420000,0,0,0,0,Dibatalkan,3
+ORD-00321,2025-10-26,Indonesia Timur,Bali,Denpasar,Marketplace,Andi,Fashion,Hoodie,1,225000,15,191250,135100,56150,Selesai,5
+ORD-00322,2025-10-28,Jawa,Jawa Timur,Surabaya,Toko Offline,Hadi,Kecantikan,Serum Wajah,4,135000,15,459000,354100,104900,Selesai,2
+ORD-00323,2025-11-02,Sumatera,Sumatera Utara,Medan,Toko Offline,Andi,Kecantikan,Serum Wajah,5,135000,0,675000,465200,209800,Selesai,5
+ORD-00324,2025-11-05,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Sneakers,1,450000,0,450000,285500,164500,Selesai,5
+ORD-00325,2025-11-05,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Rumah Tangga,Rice Cooker,1,420000,0,420000,242200,177800,Selesai,1
+ORD-00326,2025-11-05,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Fajar,Rumah Tangga,Set Panci,4,350000,10,1260000,888500,371500,Selesai,2
+ORD-00327,2025-11-07,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Fashion,Tas Ransel,3,275000,15,701250,531400,169850,Selesai,4
+ORD-00328,2025-11-07,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Rumah Tangga,Rice Cooker,1,420000,20,336000,261000,75000,Selesai,5
+ORD-00329,2025-11-07,Jabodetabek,Jawa Barat,Bekasi,Website,Citra,Fashion,Hoodie,3,225000,0,675000,399900,275100,Selesai,5
+ORD-00330,2025-11-08,Jawa,Jawa Timur,Surabaya,Social Commerce,Eka,Rumah Tangga,Blender,2,380000,10,684000,444900,239100,Selesai,4
+ORD-00331,2025-11-08,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Elektronik,Powerbank,3,210000,0,630000,387800,242200,Selesai,5
+ORD-00332,2025-11-08,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Andi,Fashion,Tas Ransel,1,275000,20,220000,174500,45500,Selesai,4
+ORD-00333,2025-11-10,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Kaos Polos,1,85000,0,0,0,0,Retur,4
+ORD-00334,2025-11-10,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Kecantikan,Sunscreen,3,95000,20,228000,176600,51400,Selesai,5
+ORD-00335,2025-11-10,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Gita,Kecantikan,Sunscreen,1,95000,0,95000,59600,35400,Selesai,4
+ORD-00336,2025-11-11,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Citra,Rumah Tangga,Set Panci,1,350000,0,350000,235000,115000,Selesai,5
+ORD-00337,2025-11-11,Jawa,Jawa Barat,Bandung,Toko Offline,Fajar,Fashion,Sneakers,5,450000,5,2137500,1410100,727400,Selesai,4
+ORD-00338,2025-11-12,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Fashion,Sneakers,2,450000,5,855000,553100,301900,Selesai,3
+ORD-00339,2025-11-12,Sumatera,Sumatera Selatan,Palembang,Marketplace,Hadi,Fashion,Hoodie,2,225000,5,427500,256900,170600,Selesai,5
+ORD-00340,2025-11-12,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Fashion,Kaos Polos,2,85000,0,170000,110100,59900,Selesai,4
+ORD-00341,2025-11-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Elektronik,Powerbank,3,210000,0,630000,366300,263700,Selesai,3
+ORD-00342,2025-11-14,Sumatera,Sumatera Selatan,Palembang,Social Commerce,Dewi,Elektronik,Earphone Bluetooth,8,250000,10,1800000,1278000,522000,Selesai,5
+ORD-00343,2025-11-14,Indonesia Timur,Bali,Denpasar,Marketplace,Dewi,Elektronik,Earphone Bluetooth,1,250000,10,225000,150400,74600,Selesai,3
+ORD-00344,2025-11-15,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Elektronik,Earphone Bluetooth,8,250000,0,2000000,1159100,840900,Selesai,2
+ORD-00345,2025-11-15,Jabodetabek,DKI Jakarta,Jakarta,Website,Budi,Elektronik,Speaker Mini,3,320000,0,960000,611700,348300,Selesai,4
+ORD-00346,2025-11-16,Jabodetabek,Jawa Barat,Bekasi,Website,Budi,Elektronik,Smartwatch,10,750000,25,0,0,0,Retur,4
+ORD-00347,2025-11-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Kaos Polos,1,85000,5,80750,49000,31750,Selesai,5
+ORD-00348,2025-11-17,Jabodetabek,Jawa Barat,Bekasi,Website,Budi,Kecantikan,Serum Wajah,1,135000,5,128250,77500,50750,Selesai,4
+ORD-00349,2025-11-18,Jabodetabek,Jawa Barat,Depok,Marketplace,Hadi,Elektronik,Earphone Bluetooth,2,250000,5,475000,309000,166000,Selesai,3
+ORD-00350,2025-11-19,Jawa,Jawa Timur,Surabaya,Marketplace,Budi,Elektronik,Powerbank,5,210000,15,0,0,0,Dibatalkan,5
+ORD-00351,2025-11-19,Jawa,Jawa Timur,Surabaya,Website,Hadi,Fashion,Sneakers,2,450000,10,810000,511700,298300,Selesai,4
+ORD-00352,2025-11-22,Jabodetabek,Jawa Barat,Depok,Toko Offline,Dewi,Kecantikan,Serum Wajah,2,135000,15,229500,185900,43600,Selesai,4
+ORD-00353,2025-11-22,Jabodetabek,Jawa Barat,Depok,Marketplace,Citra,Elektronik,Smartwatch,3,750000,20,1800000,1422200,377800,Selesai,4
+ORD-00354,2025-11-22,Sumatera,Sumatera Utara,Medan,Social Commerce,Citra,Kecantikan,Sunscreen,2,95000,15,0,0,0,Retur,5
+ORD-00355,2025-11-22,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Andi,Fashion,Kaos Polos,1,85000,10,0,0,0,Dibatalkan,3
+ORD-00356,2025-11-23,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Rumah Tangga,Rice Cooker,1,420000,5,399000,267200,131800,Selesai,3
+ORD-00357,2025-11-23,Jawa,Jawa Barat,Bandung,Toko Offline,Citra,Fashion,Hoodie,1,225000,5,0,0,0,Dibatalkan,4
+ORD-00358,2025-11-23,Jawa,Jawa Tengah,Semarang,Marketplace,Budi,Elektronik,Speaker Mini,3,320000,15,816000,559600,256400,Selesai,4
+ORD-00359,2025-11-24,Jawa,Jawa Tengah,Semarang,Social Commerce,Fajar,Rumah Tangga,Rice Cooker,1,420000,10,378000,250300,127700,Selesai,5
+ORD-00360,2025-11-24,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Fajar,Rumah Tangga,Blender,2,380000,0,760000,505900,254100,Selesai,4
+ORD-00361,2025-11-24,Sumatera,Sumatera Utara,Medan,Social Commerce,Eka,Elektronik,Powerbank,1,210000,5,0,0,0,Dibatalkan,5
+ORD-00362,2025-11-25,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Fashion,Hoodie,2,225000,5,427500,308800,118700,Selesai,5
+ORD-00363,2025-11-26,Jawa,Jawa Timur,Surabaya,Website,Eka,Fashion,Kaos Polos,1,85000,5,80750,55800,24950,Selesai,5
+ORD-00364,2025-11-28,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Andi,Fashion,Tas Ransel,2,275000,0,550000,359500,190500,Selesai,4
+ORD-00365,2025-11-29,Jabodetabek,Jawa Barat,Bekasi,Website,Eka,Elektronik,Smartwatch,2,750000,10,1350000,1029200,320800,Selesai,2
+ORD-00366,2025-11-30,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Elektronik,Speaker Mini,4,320000,0,1280000,751800,528200,Selesai,1
+ORD-00367,2025-11-30,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Dewi,Fashion,Sneakers,3,450000,25,1012500,902300,110200,Selesai,4
+ORD-00368,2025-11-30,Jawa,Jawa Tengah,Semarang,Social Commerce,Fajar,Kecantikan,Lip Tint,3,65000,0,195000,121400,73600,Selesai,5
+ORD-00369,2025-11-30,Sumatera,Sumatera Utara,Medan,Marketplace,Budi,Elektronik,Powerbank,2,210000,0,420000,265800,154200,Selesai,5
+ORD-00370,2025-11-30,Jabodetabek,Jawa Barat,Depok,Social Commerce,Andi,Fashion,Tas Ransel,1,275000,0,275000,184500,90500,Selesai,3
+ORD-00371,2025-12-02,Jawa,Jawa Tengah,Semarang,Marketplace,Gita,Rumah Tangga,Set Panci,1,350000,5,332500,229200,103300,Selesai,4
+ORD-00372,2025-12-02,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Elektronik,Speaker Mini,3,320000,0,0,0,0,Retur,5
+ORD-00373,2025-12-02,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Elektronik,Speaker Mini,1,320000,20,256000,184500,71500,Selesai,4
+ORD-00374,2025-12-03,Jabodetabek,Jawa Barat,Depok,Toko Offline,Andi,Kecantikan,Lip Tint,4,65000,0,260000,158000,102000,Selesai,5
+ORD-00375,2025-12-04,Jawa,Jawa Barat,Bandung,Toko Offline,Gita,Rumah Tangga,Rice Cooker,2,420000,5,798000,495200,302800,Selesai,5
+ORD-00376,2025-12-04,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Elektronik,Speaker Mini,1,320000,0,320000,216600,103400,Selesai,2
+ORD-00377,2025-12-04,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Sneakers,8,450000,20,2880000,2421200,458800,Selesai,5
+ORD-00378,2025-12-05,Jawa,Jawa Barat,Bandung,Toko Offline,Gita,Fashion,Hoodie,3,225000,25,506250,453000,53250,Selesai,5
+ORD-00379,2025-12-05,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Dewi,Elektronik,Speaker Mini,1,320000,10,288000,193100,94900,Selesai,4
+ORD-00380,2025-12-05,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Budi,Kecantikan,Lip Tint,1,65000,25,48750,36600,12150,Selesai,2
+ORD-00381,2025-12-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Fashion,Sneakers,2,450000,10,810000,587900,222100,Selesai,4
+ORD-00382,2025-12-06,Jawa,Jawa Timur,Surabaya,Marketplace,Citra,Kecantikan,Sunscreen,1,95000,10,85500,65600,19900,Selesai,5
+ORD-00383,2025-12-06,Jawa,Jawa Barat,Bandung,Toko Offline,Citra,Rumah Tangga,Blender,1,380000,10,0,0,0,Dibatalkan,5
+ORD-00384,2025-12-09,Sumatera,Sumatera Selatan,Palembang,Website,Gita,Fashion,Sneakers,3,450000,0,1350000,854100,495900,Selesai,2
+ORD-00385,2025-12-10,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Kecantikan,Sunscreen,5,95000,0,475000,321100,153900,Selesai,2
+ORD-00386,2025-12-12,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Elektronik,Powerbank,1,210000,0,210000,122900,87100,Selesai,5
+ORD-00387,2025-12-12,Indonesia Timur,Bali,Denpasar,Website,Hadi,Rumah Tangga,Rice Cooker,4,420000,0,1680000,1089300,590700,Selesai,2
+ORD-00388,2025-12-13,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Rumah Tangga,Set Panci,2,350000,10,630000,441900,188100,Selesai,5
+ORD-00389,2025-12-13,Indonesia Timur,Bali,Denpasar,Website,Andi,Rumah Tangga,Rice Cooker,2,420000,0,840000,497800,342200,Selesai,3
+ORD-00390,2025-12-13,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Elektronik,Powerbank,3,210000,0,630000,349000,281000,Selesai,4
+ORD-00391,2025-12-14,Jabodetabek,Jawa Barat,Depok,Toko Offline,Dewi,Elektronik,Earphone Bluetooth,5,250000,0,1250000,822500,427500,Selesai,4
+ORD-00392,2025-12-15,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Rumah Tangga,Blender,2,380000,5,722000,504200,217800,Selesai,3
+ORD-00393,2025-12-15,Sumatera,Sumatera Utara,Medan,Marketplace,Fajar,Rumah Tangga,Set Panci,1,350000,5,332500,240800,91700,Selesai,4
+ORD-00394,2025-12-16,Sumatera,Sumatera Selatan,Palembang,Marketplace,Citra,Elektronik,Smartwatch,3,750000,0,2250000,1499100,750900,Selesai,4
+ORD-00395,2025-12-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Elektronik,Speaker Mini,1,320000,10,288000,204400,83600,Selesai,4
+ORD-00396,2025-12-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Elektronik,Earphone Bluetooth,1,250000,20,200000,151500,48500,Selesai,4
+ORD-00397,2025-12-16,Jawa,Jawa Tengah,Semarang,Marketplace,Budi,Kecantikan,Serum Wajah,1,135000,0,135000,92000,43000,Selesai,5
+ORD-00398,2025-12-17,Jabodetabek,DKI Jakarta,Jakarta,Website,Dewi,Fashion,Sneakers,2,450000,0,900000,626400,273600,Selesai,5
+ORD-00399,2025-12-18,Jawa,Jawa Timur,Surabaya,Marketplace,Citra,Fashion,Kaos Polos,2,85000,0,170000,104200,65800,Selesai,4
+ORD-00400,2025-12-19,Jabodetabek,Jawa Barat,Depok,Marketplace,Budi,Kecantikan,Serum Wajah,1,135000,10,0,0,0,Retur,4
+ORD-00401,2025-12-20,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Fajar,Elektronik,Earphone Bluetooth,2,250000,10,450000,292800,157200,Selesai,5
+ORD-00402,2025-12-21,Indonesia Timur,Bali,Denpasar,Toko Offline,Fajar,Fashion,Tas Ransel,1,275000,15,233750,183300,50450,Selesai,3
+ORD-00403,2025-12-21,Jabodetabek,Jawa Barat,Depok,Social Commerce,Eka,Fashion,Tas Ransel,10,275000,0,2750000,1660000,1090000,Selesai,4
+ORD-00404,2025-12-22,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Kecantikan,Sunscreen,2,95000,10,171000,108200,62800,Selesai,4
+ORD-00405,2025-12-22,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Gita,Elektronik,Smartwatch,2,750000,5,1425000,852500,572500,Selesai,3
+ORD-00406,2025-12-24,Jabodetabek,Jawa Barat,Depok,Toko Offline,Citra,Fashion,Tas Ransel,1,275000,0,275000,183200,91800,Selesai,5
+ORD-00407,2025-12-24,Jawa,Jawa Timur,Surabaya,Toko Offline,Fajar,Fashion,Kaos Polos,1,85000,10,76500,50800,25700,Selesai,5
+ORD-00408,2025-12-24,Jawa,Jawa Barat,Bandung,Toko Offline,Andi,Fashion,Kaos Polos,4,85000,0,340000,189500,150500,Selesai,1
+ORD-00409,2025-12-24,Indonesia Timur,Bali,Denpasar,Marketplace,Citra,Fashion,Kaos Polos,10,85000,0,850000,503700,346300,Selesai,2
+ORD-00410,2025-12-25,Jawa,Jawa Timur,Surabaya,Marketplace,Fajar,Elektronik,Smartwatch,3,750000,15,1912500,1245800,666700,Selesai,5
+ORD-00411,2025-12-25,Indonesia Timur,Bali,Denpasar,Toko Offline,Citra,Elektronik,Earphone Bluetooth,1,250000,10,225000,138900,86100,Selesai,4
+ORD-00412,2025-12-27,Jawa,Jawa Tengah,Semarang,Marketplace,Hadi,Fashion,Kaos Polos,2,85000,15,144500,114400,30100,Selesai,2
+ORD-00413,2025-12-27,Jawa,Jawa Barat,Bandung,Toko Offline,Fajar,Elektronik,Speaker Mini,4,320000,25,960000,851700,108300,Selesai,4
+ORD-00414,2025-12-27,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Hadi,Rumah Tangga,Blender,2,380000,10,684000,442100,241900,Selesai,5
+ORD-00415,2025-12-28,Jawa,Jawa Barat,Bandung,Marketplace,Citra,Elektronik,Powerbank,3,210000,20,0,0,0,Retur,5
+ORD-00416,2025-12-28,Jawa,Jawa Timur,Surabaya,Marketplace,Gita,Fashion,Tas Ransel,1,275000,25,206250,163800,42450,Selesai,5
+ORD-00417,2025-12-29,Jawa,Jawa Barat,Bandung,Marketplace,Citra,Fashion,Sneakers,2,450000,5,855000,524100,330900,Selesai,5
+ORD-00418,2025-12-30,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Kecantikan,Serum Wajah,4,135000,0,540000,318500,221500,Selesai,4
+ORD-00419,2025-12-30,Jawa,Jawa Barat,Bandung,Toko Offline,Citra,Fashion,Sneakers,1,450000,0,450000,259400,190600,Selesai,4
+ORD-00420,2025-12-31,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Elektronik,Earphone Bluetooth,1,250000,25,0,0,0,Dibatalkan,3
+ORD-00421,2025-12-31,Jabodetabek,Jawa Barat,Depok,Toko Offline,Gita,Fashion,Kaos Polos,1,85000,0,85000,57800,27200,Selesai,5
+ORD-00422,2025-12-31,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Fashion,Hoodie,5,225000,5,1068750,716500,352250,Selesai,4
+ORD-00423,2026-01-01,Sumatera,Sumatera Utara,Medan,Marketplace,Gita,Fashion,Hoodie,1,225000,0,225000,133200,91800,Selesai,5
+ORD-00424,2026-01-02,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Elektronik,Smartwatch,5,750000,20,3000000,2490000,510000,Selesai,5
+ORD-00425,2026-01-02,Indonesia Timur,Bali,Denpasar,Website,Citra,Fashion,Kaos Polos,4,85000,10,306000,199500,106500,Selesai,5
+ORD-00426,2026-01-03,Sumatera,Sumatera Selatan,Palembang,Marketplace,Fajar,Fashion,Hoodie,2,225000,5,427500,313500,114000,Selesai,4
+ORD-00427,2026-01-04,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Budi,Fashion,Hoodie,1,225000,5,213750,135400,78350,Selesai,5
+ORD-00428,2026-01-05,Jabodetabek,Jawa Barat,Depok,Website,Hadi,Fashion,Hoodie,1,225000,0,225000,140800,84200,Selesai,3
+ORD-00429,2026-01-05,Jawa,Jawa Barat,Bandung,Website,Citra,Fashion,Sneakers,1,450000,0,450000,265000,185000,Selesai,4
+ORD-00430,2026-01-06,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Hadi,Fashion,Hoodie,1,225000,20,180000,146800,33200,Selesai,2
+ORD-00431,2026-01-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Rumah Tangga,Rice Cooker,4,420000,0,1680000,933200,746800,Selesai,4
+ORD-00432,2026-01-07,Jawa,Jawa Tengah,Semarang,Marketplace,Andi,Kecantikan,Lip Tint,2,65000,0,130000,89500,40500,Selesai,4
+ORD-00433,2026-01-07,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Andi,Kecantikan,Serum Wajah,2,135000,5,0,0,0,Dibatalkan,4
+ORD-00434,2026-01-08,Jawa,Jawa Barat,Bandung,Website,Fajar,Elektronik,Speaker Mini,1,320000,10,288000,195100,92900,Selesai,1
+ORD-00435,2026-01-09,Jawa,Jawa Barat,Bandung,Website,Andi,Elektronik,Powerbank,1,210000,0,210000,125200,84800,Selesai,5
+ORD-00436,2026-01-09,Indonesia Timur,Sulawesi Selatan,Makassar,Social Commerce,Hadi,Fashion,Hoodie,1,225000,10,202500,146900,55600,Selesai,4
+ORD-00437,2026-01-10,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Elektronik,Powerbank,1,210000,0,210000,142000,68000,Selesai,5
+ORD-00438,2026-01-11,Jawa,Jawa Barat,Bandung,Website,Andi,Elektronik,Smartwatch,4,750000,10,2700000,1917600,782400,Selesai,4
+ORD-00439,2026-01-13,Jawa,Jawa Tengah,Semarang,Website,Fajar,Fashion,Kaos Polos,8,85000,5,646000,398100,247900,Selesai,4
+ORD-00440,2026-01-15,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Fashion,Hoodie,3,225000,10,607500,412000,195500,Selesai,3
+ORD-00441,2026-01-15,Jabodetabek,Jawa Barat,Bekasi,Website,Hadi,Rumah Tangga,Set Panci,1,350000,10,315000,209900,105100,Selesai,5
+ORD-00442,2026-01-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Elektronik,Powerbank,5,210000,5,997500,645100,352400,Selesai,4
+ORD-00443,2026-01-16,Jabodetabek,Jawa Barat,Depok,Marketplace,Fajar,Elektronik,Earphone Bluetooth,4,250000,0,1000000,670800,329200,Selesai,3
+ORD-00444,2026-01-16,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Dewi,Kecantikan,Serum Wajah,1,135000,0,135000,92200,42800,Selesai,4
+ORD-00445,2026-01-17,Sumatera,Sumatera Utara,Medan,Marketplace,Andi,Rumah Tangga,Set Panci,1,350000,5,332500,215300,117200,Selesai,4
+ORD-00446,2026-01-18,Jawa,Jawa Timur,Surabaya,Website,Eka,Fashion,Sneakers,1,450000,10,405000,272000,133000,Selesai,3
+ORD-00447,2026-01-18,Jawa,Jawa Tengah,Semarang,Social Commerce,Citra,Fashion,Hoodie,4,225000,0,900000,548200,351800,Selesai,5
+ORD-00448,2026-01-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Elektronik,Smartwatch,3,750000,5,2137500,1408400,729100,Selesai,5
+ORD-00449,2026-01-20,Sumatera,Sumatera Utara,Medan,Marketplace,Citra,Fashion,Sneakers,5,450000,10,2025000,1534300,490700,Selesai,3
+ORD-00450,2026-01-22,Jawa,Jawa Timur,Surabaya,Website,Andi,Elektronik,Powerbank,2,210000,20,336000,282300,53700,Selesai,5
+ORD-00451,2026-01-23,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Kecantikan,Sunscreen,1,95000,0,95000,59000,36000,Selesai,4
+ORD-00452,2026-01-23,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Hoodie,3,225000,10,607500,396700,210800,Selesai,5
+ORD-00453,2026-01-25,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Fajar,Fashion,Tas Ransel,1,275000,15,233750,175800,57950,Selesai,5
+ORD-00454,2026-01-26,Jawa,Jawa Barat,Bandung,Toko Offline,Eka,Kecantikan,Sunscreen,3,95000,10,256500,188500,68000,Selesai,4
+ORD-00455,2026-01-26,Indonesia Timur,Bali,Denpasar,Social Commerce,Budi,Elektronik,Powerbank,1,210000,0,210000,120500,89500,Selesai,3
+ORD-00456,2026-01-26,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Elektronik,Earphone Bluetooth,2,250000,0,500000,321600,178400,Selesai,5
+ORD-00457,2026-01-27,Jabodetabek,DKI Jakarta,Jakarta,Website,Gita,Fashion,Sneakers,2,450000,5,855000,604600,250400,Selesai,5
+ORD-00458,2026-01-28,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Citra,Elektronik,Speaker Mini,1,320000,0,320000,185100,134900,Selesai,5
+ORD-00459,2026-01-28,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Elektronik,Smartwatch,2,750000,10,1350000,862900,487100,Selesai,4
+ORD-00460,2026-01-28,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Budi,Fashion,Hoodie,3,225000,0,675000,415800,259200,Selesai,5
+ORD-00461,2026-01-31,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Rumah Tangga,Set Panci,2,350000,0,700000,405700,294300,Selesai,4
+ORD-00462,2026-01-31,Jawa,Jawa Barat,Bandung,Website,Eka,Fashion,Hoodie,5,225000,15,956250,725000,231250,Selesai,5
+ORD-00463,2026-02-01,Jawa,Jawa Tengah,Semarang,Website,Citra,Fashion,Hoodie,1,225000,0,225000,125300,99700,Selesai,4
+ORD-00464,2026-02-02,Jawa,Jawa Tengah,Semarang,Marketplace,Hadi,Elektronik,Smartwatch,5,750000,15,3187500,2147300,1040200,Selesai,4
+ORD-00465,2026-02-02,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Hadi,Elektronik,Earphone Bluetooth,4,250000,0,0,0,0,Retur,4
+ORD-00466,2026-02-02,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Andi,Fashion,Tas Ransel,1,275000,5,261250,176100,85150,Selesai,2
+ORD-00467,2026-02-03,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Elektronik,Powerbank,5,210000,5,997500,633800,363700,Selesai,4
+ORD-00468,2026-02-03,Jawa,Jawa Barat,Bandung,Website,Citra,Elektronik,Smartwatch,2,750000,25,1125000,934800,190200,Selesai,3
+ORD-00469,2026-02-05,Jabodetabek,Jawa Barat,Bekasi,Website,Budi,Rumah Tangga,Set Panci,2,350000,0,0,0,0,Dibatalkan,4
+ORD-00470,2026-02-06,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Fashion,Sneakers,2,450000,15,765000,544200,220800,Selesai,5
+ORD-00471,2026-02-06,Jawa,Jawa Tengah,Semarang,Toko Offline,Fajar,Rumah Tangga,Set Panci,4,350000,10,1260000,774800,485200,Selesai,4
+ORD-00472,2026-02-06,Sumatera,Sumatera Utara,Medan,Marketplace,Budi,Fashion,Tas Ransel,2,275000,15,467500,353000,114500,Selesai,5
+ORD-00473,2026-02-07,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Hadi,Elektronik,Earphone Bluetooth,3,250000,0,750000,482500,267500,Selesai,4
+ORD-00474,2026-02-07,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Fashion,Tas Ransel,2,275000,0,0,0,0,Dibatalkan,5
+ORD-00475,2026-02-08,Jabodetabek,Jawa Barat,Depok,Website,Budi,Elektronik,Speaker Mini,5,320000,5,1520000,889600,630400,Selesai,4
+ORD-00476,2026-02-09,Sumatera,Sumatera Selatan,Palembang,Marketplace,Eka,Rumah Tangga,Blender,5,380000,0,1900000,1300300,599700,Selesai,4
+ORD-00477,2026-02-12,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Fajar,Elektronik,Earphone Bluetooth,2,250000,0,500000,275300,224700,Selesai,4
+ORD-00478,2026-02-13,Jawa,Jawa Tengah,Semarang,Social Commerce,Citra,Fashion,Kaos Polos,5,85000,0,425000,275100,149900,Selesai,5
+ORD-00479,2026-02-13,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Andi,Rumah Tangga,Blender,3,380000,10,1026000,635000,391000,Selesai,3
+ORD-00480,2026-02-14,Jabodetabek,DKI Jakarta,Jakarta,Website,Andi,Elektronik,Speaker Mini,2,320000,10,576000,352300,223700,Selesai,5
+ORD-00481,2026-02-16,Jabodetabek,DKI Jakarta,Jakarta,Website,Andi,Kecantikan,Sunscreen,5,95000,10,427500,309800,117700,Selesai,3
+ORD-00482,2026-02-17,Jawa,Jawa Timur,Surabaya,Website,Hadi,Kecantikan,Sunscreen,1,95000,15,80750,55900,24850,Selesai,3
+ORD-00483,2026-02-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Hoodie,1,225000,20,180000,126200,53800,Selesai,4
+ORD-00484,2026-02-19,Jabodetabek,Jawa Barat,Depok,Marketplace,Hadi,Kecantikan,Lip Tint,2,65000,0,130000,77200,52800,Selesai,3
+ORD-00485,2026-02-20,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Tas Ransel,2,275000,5,522500,302900,219600,Selesai,3
+ORD-00486,2026-02-26,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Kecantikan,Sunscreen,2,95000,10,171000,109700,61300,Selesai,3
+ORD-00487,2026-02-28,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Fashion,Hoodie,1,225000,0,225000,145800,79200,Selesai,4
+ORD-00488,2026-02-28,Jabodetabek,DKI Jakarta,Jakarta,Website,Gita,Elektronik,Speaker Mini,1,320000,0,320000,212100,107900,Selesai,5
+ORD-00489,2026-03-01,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Fashion,Tas Ransel,3,275000,10,742500,563400,179100,Selesai,4
+ORD-00490,2026-03-01,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Gita,Fashion,Tas Ransel,2,275000,20,440000,370600,69400,Selesai,5
+ORD-00491,2026-03-01,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Eka,Rumah Tangga,Set Panci,1,350000,10,0,0,0,Dibatalkan,4
+ORD-00492,2026-03-01,Indonesia Timur,Bali,Denpasar,Marketplace,Budi,Fashion,Tas Ransel,4,275000,10,990000,705400,284600,Selesai,4
+ORD-00493,2026-03-01,Jawa,Jawa Barat,Bandung,Toko Offline,Fajar,Kecantikan,Serum Wajah,2,135000,25,202500,159100,43400,Selesai,3
+ORD-00494,2026-03-01,Jawa,Jawa Tengah,Semarang,Marketplace,Fajar,Fashion,Tas Ransel,1,275000,10,0,0,0,Retur,4
+ORD-00495,2026-03-02,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Elektronik,Smartwatch,1,750000,10,675000,457100,217900,Selesai,2
+ORD-00496,2026-03-02,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Citra,Fashion,Tas Ransel,3,275000,15,701250,471700,229550,Selesai,3
+ORD-00497,2026-03-02,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Kecantikan,Lip Tint,3,65000,10,175500,112000,63500,Selesai,4
+ORD-00498,2026-03-03,Sumatera,Sumatera Utara,Medan,Toko Offline,Fajar,Rumah Tangga,Set Panci,1,350000,0,350000,238100,111900,Selesai,4
+ORD-00499,2026-03-04,Jabodetabek,Jawa Barat,Depok,Toko Offline,Fajar,Elektronik,Speaker Mini,3,320000,0,0,0,0,Dibatalkan,5
+ORD-00500,2026-03-05,Jawa,Jawa Timur,Surabaya,Social Commerce,Hadi,Rumah Tangga,Set Panci,2,350000,5,665000,471000,194000,Selesai,5
+ORD-00501,2026-03-06,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Hadi,Elektronik,Powerbank,8,210000,5,1596000,1132700,463300,Selesai,4
+ORD-00502,2026-03-06,Jabodetabek,DKI Jakarta,Jakarta,Website,Andi,Kecantikan,Lip Tint,3,65000,10,175500,128400,47100,Selesai,3
+ORD-00503,2026-03-07,Sumatera,Sumatera Utara,Medan,Toko Offline,Fajar,Elektronik,Powerbank,1,210000,0,210000,118200,91800,Selesai,3
+ORD-00504,2026-03-07,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Kecantikan,Sunscreen,8,95000,5,722000,464900,257100,Selesai,4
+ORD-00505,2026-03-08,Jabodetabek,Jawa Barat,Depok,Toko Offline,Andi,Rumah Tangga,Blender,1,380000,0,380000,240500,139500,Selesai,5
+ORD-00506,2026-03-08,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Budi,Elektronik,Powerbank,1,210000,15,178500,121400,57100,Selesai,5
+ORD-00507,2026-03-09,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Elektronik,Earphone Bluetooth,2,250000,0,500000,333900,166100,Selesai,1
+ORD-00508,2026-03-09,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Hadi,Rumah Tangga,Set Panci,5,350000,10,1575000,1078800,496200,Selesai,5
+ORD-00509,2026-03-10,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Andi,Rumah Tangga,Blender,1,380000,20,304000,216400,87600,Selesai,5
+ORD-00510,2026-03-10,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Rumah Tangga,Blender,4,380000,0,1520000,937600,582400,Selesai,1
+ORD-00511,2026-03-10,Jawa,Jawa Tengah,Semarang,Social Commerce,Budi,Rumah Tangga,Set Panci,2,350000,0,700000,405200,294800,Selesai,2
+ORD-00512,2026-03-10,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Elektronik,Earphone Bluetooth,1,250000,15,212500,142800,69700,Selesai,4
+ORD-00513,2026-03-11,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Andi,Rumah Tangga,Rice Cooker,1,420000,10,378000,244200,133800,Selesai,4
+ORD-00514,2026-03-13,Jawa,Jawa Tengah,Semarang,Marketplace,Andi,Kecantikan,Lip Tint,2,65000,0,130000,89300,40700,Selesai,5
+ORD-00515,2026-03-13,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Sneakers,3,450000,0,1350000,916700,433300,Selesai,4
+ORD-00516,2026-03-14,Indonesia Timur,Bali,Denpasar,Marketplace,Andi,Fashion,Kaos Polos,1,85000,5,80750,54700,26050,Selesai,5
+ORD-00517,2026-03-14,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Dewi,Elektronik,Smartwatch,2,750000,0,1500000,930300,569700,Selesai,4
+ORD-00518,2026-03-14,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Kecantikan,Serum Wajah,1,135000,10,121500,79300,42200,Selesai,4
+ORD-00519,2026-03-16,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Elektronik,Powerbank,1,210000,20,168000,126300,41700,Selesai,5
+ORD-00520,2026-03-16,Jawa,Jawa Barat,Bandung,Toko Offline,Gita,Fashion,Hoodie,1,225000,10,202500,123800,78700,Selesai,5
+ORD-00521,2026-03-17,Jawa,Jawa Tengah,Semarang,Website,Eka,Fashion,Hoodie,1,225000,25,168750,146400,22350,Selesai,4
+ORD-00522,2026-03-17,Jabodetabek,Jawa Barat,Depok,Marketplace,Citra,Elektronik,Smartwatch,3,750000,20,1800000,1349800,450200,Selesai,5
+ORD-00523,2026-03-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Kecantikan,Sunscreen,1,95000,20,76000,61700,14300,Selesai,3
+ORD-00524,2026-03-18,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Kecantikan,Sunscreen,2,95000,15,161500,108200,53300,Selesai,5
+ORD-00525,2026-03-18,Jawa,Jawa Timur,Surabaya,Toko Offline,Gita,Kecantikan,Lip Tint,2,65000,0,130000,85500,44500,Selesai,5
+ORD-00526,2026-03-19,Jawa,Jawa Tengah,Semarang,Website,Dewi,Elektronik,Speaker Mini,2,320000,15,544000,352900,191100,Selesai,4
+ORD-00527,2026-03-19,Jawa,Jawa Timur,Surabaya,Website,Dewi,Kecantikan,Sunscreen,2,95000,5,180500,130100,50400,Selesai,5
+ORD-00528,2026-03-19,Jawa,Jawa Tengah,Semarang,Website,Andi,Fashion,Kaos Polos,2,85000,10,153000,111600,41400,Selesai,4
+ORD-00529,2026-03-19,Jawa,Jawa Timur,Surabaya,Website,Budi,Rumah Tangga,Set Panci,4,350000,10,1260000,863000,397000,Selesai,4
+ORD-00530,2026-03-19,Jawa,Jawa Timur,Surabaya,Website,Andi,Fashion,Tas Ransel,3,275000,15,701250,491300,209950,Selesai,4
+ORD-00531,2026-03-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Kaos Polos,3,85000,0,255000,142100,112900,Selesai,4
+ORD-00532,2026-03-20,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Gita,Rumah Tangga,Rice Cooker,3,420000,0,1260000,708400,551600,Selesai,4
+ORD-00533,2026-03-20,Jabodetabek,DKI Jakarta,Jakarta,Website,Dewi,Kecantikan,Sunscreen,2,95000,0,190000,130500,59500,Selesai,5
+ORD-00534,2026-03-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Rumah Tangga,Set Panci,2,350000,0,700000,458100,241900,Selesai,4
+ORD-00535,2026-03-21,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Gita,Rumah Tangga,Set Panci,4,350000,0,1400000,878300,521700,Selesai,5
+ORD-00536,2026-03-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Fashion,Hoodie,4,225000,0,900000,573800,326200,Selesai,4
+ORD-00537,2026-03-21,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Elektronik,Speaker Mini,5,320000,5,1520000,1008300,511700,Selesai,5
+ORD-00538,2026-03-22,Jawa,Jawa Timur,Surabaya,Social Commerce,Andi,Elektronik,Earphone Bluetooth,4,250000,0,1000000,564600,435400,Selesai,2
+ORD-00539,2026-03-23,Sumatera,Sumatera Utara,Medan,Social Commerce,Dewi,Fashion,Kaos Polos,4,85000,0,340000,226400,113600,Selesai,4
+ORD-00540,2026-03-23,Indonesia Timur,Bali,Denpasar,Marketplace,Andi,Rumah Tangga,Rice Cooker,4,420000,25,1260000,949300,310700,Selesai,5
+ORD-00541,2026-03-23,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Elektronik,Speaker Mini,5,320000,10,1440000,1097500,342500,Selesai,4
+ORD-00542,2026-03-24,Jabodetabek,Jawa Barat,Depok,Social Commerce,Fajar,Kecantikan,Sunscreen,1,95000,20,76000,61800,14200,Selesai,5
+ORD-00543,2026-03-24,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Fajar,Rumah Tangga,Blender,5,380000,10,1710000,1097200,612800,Selesai,5
+ORD-00544,2026-03-24,Indonesia Timur,Bali,Denpasar,Marketplace,Andi,Kecantikan,Sunscreen,3,95000,15,242250,182800,59450,Selesai,3
+ORD-00545,2026-03-25,Jawa,Jawa Barat,Bandung,Marketplace,Andi,Elektronik,Earphone Bluetooth,5,250000,10,0,0,0,Dibatalkan,4
+ORD-00546,2026-03-25,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Fashion,Tas Ransel,3,275000,15,701250,483800,217450,Selesai,4
+ORD-00547,2026-03-26,Jabodetabek,DKI Jakarta,Jakarta,Website,Fajar,Elektronik,Speaker Mini,3,320000,0,0,0,0,Retur,5
+ORD-00548,2026-03-26,Jawa,Jawa Barat,Bandung,Toko Offline,Budi,Kecantikan,Serum Wajah,5,135000,15,573750,418100,155650,Selesai,5
+ORD-00549,2026-03-28,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Elektronik,Earphone Bluetooth,3,250000,5,712500,486700,225800,Selesai,4
+ORD-00550,2026-03-29,Jabodetabek,Jawa Barat,Bekasi,Website,Gita,Fashion,Sneakers,2,450000,10,810000,607100,202900,Selesai,2
+ORD-00551,2026-03-29,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Fashion,Tas Ransel,3,275000,5,783750,490900,292850,Selesai,3
+ORD-00552,2026-03-29,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Fajar,Fashion,Sneakers,3,450000,0,1350000,774600,575400,Selesai,5
+ORD-00553,2026-03-31,Jabodetabek,Jawa Barat,Depok,Toko Offline,Gita,Fashion,Sneakers,1,450000,0,450000,284600,165400,Selesai,3
+ORD-00554,2026-03-31,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Fashion,Tas Ransel,2,275000,0,550000,349300,200700,Selesai,4
+ORD-00555,2026-04-01,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Budi,Kecantikan,Lip Tint,4,65000,25,195000,143900,51100,Selesai,4
+ORD-00556,2026-04-02,Jabodetabek,DKI Jakarta,Jakarta,Website,Eka,Kecantikan,Lip Tint,2,65000,0,130000,72100,57900,Selesai,5
+ORD-00557,2026-04-03,Jawa,Jawa Timur,Surabaya,Toko Offline,Citra,Rumah Tangga,Rice Cooker,3,420000,0,1260000,813400,446600,Selesai,4
+ORD-00558,2026-04-03,Jabodetabek,DKI Jakarta,Jakarta,Website,Budi,Elektronik,Earphone Bluetooth,3,250000,0,750000,444100,305900,Selesai,4
+ORD-00559,2026-04-04,Jabodetabek,DKI Jakarta,Jakarta,Website,Hadi,Rumah Tangga,Set Panci,1,350000,0,350000,236700,113300,Selesai,3
+ORD-00560,2026-04-04,Indonesia Timur,Bali,Denpasar,Toko Offline,Eka,Fashion,Hoodie,1,225000,15,191250,152100,39150,Selesai,4
+ORD-00561,2026-04-07,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Kecantikan,Serum Wajah,4,135000,5,513000,348500,164500,Selesai,5
+ORD-00562,2026-04-08,Jabodetabek,Jawa Barat,Depok,Marketplace,Hadi,Elektronik,Speaker Mini,2,320000,0,640000,409100,230900,Selesai,5
+ORD-00563,2026-04-10,Sumatera,Sumatera Utara,Medan,Website,Citra,Kecantikan,Sunscreen,1,95000,10,85500,60300,25200,Selesai,3
+ORD-00564,2026-04-10,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Kecantikan,Serum Wajah,10,135000,0,1350000,793000,557000,Selesai,4
+ORD-00565,2026-04-11,Jawa,Jawa Tengah,Semarang,Toko Offline,Dewi,Elektronik,Speaker Mini,4,320000,10,1152000,732400,419600,Selesai,5
+ORD-00566,2026-04-11,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Andi,Elektronik,Earphone Bluetooth,2,250000,10,450000,309200,140800,Selesai,4
+ORD-00567,2026-04-12,Jabodetabek,DKI Jakarta,Jakarta,Website,Fajar,Fashion,Kaos Polos,1,85000,10,76500,46900,29600,Selesai,3
+ORD-00568,2026-04-13,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Fashion,Tas Ransel,4,275000,0,1100000,736900,363100,Selesai,4
+ORD-00569,2026-04-13,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Hadi,Fashion,Hoodie,1,225000,15,191250,129200,62050,Selesai,5
+ORD-00570,2026-04-13,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Fashion,Hoodie,3,225000,0,675000,409500,265500,Selesai,5
+ORD-00571,2026-04-13,Jawa,Jawa Barat,Bandung,Social Commerce,Fajar,Elektronik,Smartwatch,5,750000,10,3375000,2389100,985900,Selesai,5
+ORD-00572,2026-04-13,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Kecantikan,Serum Wajah,2,135000,0,270000,168700,101300,Selesai,5
+ORD-00573,2026-04-14,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Gita,Rumah Tangga,Blender,3,380000,0,1140000,647600,492400,Selesai,2
+ORD-00574,2026-04-15,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Fajar,Kecantikan,Serum Wajah,8,135000,20,864000,736300,127700,Selesai,5
+ORD-00575,2026-04-15,Sumatera,Sumatera Selatan,Palembang,Social Commerce,Andi,Elektronik,Speaker Mini,1,320000,0,320000,182000,138000,Selesai,1
+ORD-00576,2026-04-17,Indonesia Timur,Bali,Denpasar,Marketplace,Hadi,Kecantikan,Serum Wajah,1,135000,5,128250,74400,53850,Selesai,5
+ORD-00577,2026-04-18,Indonesia Timur,Bali,Denpasar,Marketplace,Dewi,Fashion,Hoodie,1,225000,0,225000,138300,86700,Selesai,4
+ORD-00578,2026-04-19,Sumatera,Sumatera Selatan,Palembang,Marketplace,Andi,Elektronik,Smartwatch,1,750000,10,675000,512300,162700,Selesai,5
+ORD-00579,2026-04-20,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Elektronik,Powerbank,5,210000,5,997500,623000,374500,Selesai,3
+ORD-00580,2026-04-22,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Andi,Elektronik,Smartwatch,4,750000,5,2850000,1811000,1039000,Selesai,2
+ORD-00581,2026-04-23,Sumatera,Sumatera Selatan,Palembang,Website,Andi,Elektronik,Earphone Bluetooth,1,250000,0,250000,155900,94100,Selesai,4
+ORD-00582,2026-04-23,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Andi,Rumah Tangga,Set Panci,3,350000,10,0,0,0,Retur,4
+ORD-00583,2026-04-24,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Kaos Polos,2,85000,0,170000,114800,55200,Selesai,4
+ORD-00584,2026-04-24,Indonesia Timur,Bali,Denpasar,Marketplace,Budi,Kecantikan,Sunscreen,3,95000,0,285000,167900,117100,Selesai,5
+ORD-00585,2026-04-25,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Rumah Tangga,Rice Cooker,4,420000,0,1680000,1015800,664200,Selesai,5
+ORD-00586,2026-04-25,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Elektronik,Earphone Bluetooth,1,250000,5,237500,148300,89200,Selesai,5
+ORD-00587,2026-04-26,Jawa,Jawa Timur,Surabaya,Marketplace,Citra,Elektronik,Smartwatch,8,750000,0,6000000,3700500,2299500,Selesai,3
+ORD-00588,2026-04-26,Jabodetabek,DKI Jakarta,Jakarta,Website,Fajar,Elektronik,Smartwatch,3,750000,15,1912500,1547500,365000,Selesai,5
+ORD-00589,2026-04-26,Sumatera,Sumatera Utara,Medan,Marketplace,Citra,Rumah Tangga,Blender,2,380000,0,760000,422900,337100,Selesai,1
+ORD-00590,2026-04-27,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Eka,Rumah Tangga,Blender,2,380000,20,608000,486700,121300,Selesai,4
+ORD-00591,2026-04-28,Jabodetabek,Jawa Barat,Bekasi,Website,Hadi,Rumah Tangga,Rice Cooker,2,420000,5,798000,586800,211200,Selesai,5
+ORD-00592,2026-04-29,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Fashion,Tas Ransel,2,275000,15,467500,318900,148600,Selesai,5
+ORD-00593,2026-04-30,Jawa,Jawa Timur,Surabaya,Website,Eka,Elektronik,Speaker Mini,4,320000,0,1280000,797300,482700,Selesai,2
+ORD-00594,2026-05-02,Jabodetabek,Jawa Barat,Bekasi,Website,Budi,Rumah Tangga,Rice Cooker,10,420000,5,3990000,2662000,1328000,Selesai,3
+ORD-00595,2026-05-02,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Rumah Tangga,Rice Cooker,1,420000,15,357000,278200,78800,Selesai,4
+ORD-00596,2026-05-03,Jawa,Jawa Tengah,Semarang,Website,Budi,Elektronik,Smartwatch,3,750000,0,2250000,1387600,862400,Selesai,3
+ORD-00597,2026-05-03,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Elektronik,Speaker Mini,2,320000,0,640000,393600,246400,Selesai,5
+ORD-00598,2026-05-04,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Kecantikan,Lip Tint,1,65000,5,61750,43900,17850,Selesai,4
+ORD-00599,2026-05-04,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Elektronik,Smartwatch,1,750000,0,0,0,0,Dibatalkan,5
+ORD-00600,2026-05-05,Jawa,Jawa Tengah,Semarang,Marketplace,Gita,Fashion,Kaos Polos,2,85000,0,0,0,0,Dibatalkan,5
+ORD-00601,2026-05-07,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Elektronik,Powerbank,5,210000,0,1050000,688400,361600,Selesai,4
+ORD-00602,2026-05-07,Sumatera,Sumatera Selatan,Palembang,Marketplace,Gita,Elektronik,Earphone Bluetooth,1,250000,5,237500,159800,77700,Selesai,1
+ORD-00603,2026-05-08,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Budi,Rumah Tangga,Rice Cooker,3,420000,0,1260000,743700,516300,Selesai,4
+ORD-00604,2026-05-08,Jabodetabek,DKI Jakarta,Jakarta,Website,Eka,Kecantikan,Sunscreen,8,95000,0,760000,500000,260000,Selesai,5
+ORD-00605,2026-05-09,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Budi,Kecantikan,Serum Wajah,4,135000,10,486000,375200,110800,Selesai,3
+ORD-00606,2026-05-09,Jawa,Jawa Barat,Bandung,Toko Offline,Budi,Fashion,Sneakers,1,450000,10,405000,271100,133900,Selesai,5
+ORD-00607,2026-05-11,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Kecantikan,Sunscreen,3,95000,5,270750,187000,83750,Selesai,4
+ORD-00608,2026-05-11,Jawa,Jawa Tengah,Semarang,Social Commerce,Dewi,Elektronik,Earphone Bluetooth,1,250000,10,225000,169200,55800,Selesai,4
+ORD-00609,2026-05-13,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Dewi,Elektronik,Smartwatch,2,750000,5,1425000,910300,514700,Selesai,4
+ORD-00610,2026-05-13,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Fajar,Elektronik,Speaker Mini,5,320000,20,1280000,948200,331800,Selesai,5
+ORD-00611,2026-05-13,Indonesia Timur,Bali,Denpasar,Toko Offline,Dewi,Rumah Tangga,Rice Cooker,4,420000,20,1344000,1033200,310800,Selesai,4
+ORD-00612,2026-05-15,Jawa,Jawa Barat,Bandung,Website,Hadi,Fashion,Hoodie,2,225000,0,450000,282600,167400,Selesai,3
+ORD-00613,2026-05-16,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Fashion,Sneakers,2,450000,10,810000,502000,308000,Selesai,5
+ORD-00614,2026-05-16,Jawa,Jawa Timur,Surabaya,Marketplace,Budi,Elektronik,Speaker Mini,5,320000,0,1600000,1049400,550600,Selesai,5
+ORD-00615,2026-05-17,Jawa,Jawa Timur,Surabaya,Social Commerce,Budi,Rumah Tangga,Rice Cooker,1,420000,0,0,0,0,Retur,3
+ORD-00616,2026-05-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Rumah Tangga,Set Panci,3,350000,15,892500,602000,290500,Selesai,4
+ORD-00617,2026-05-18,Sumatera,Sumatera Utara,Medan,Marketplace,Budi,Elektronik,Smartwatch,2,750000,0,1500000,1041500,458500,Selesai,3
+ORD-00618,2026-05-18,Jawa,Jawa Timur,Surabaya,Toko Offline,Andi,Elektronik,Smartwatch,2,750000,20,1200000,860400,339600,Selesai,4
+ORD-00619,2026-05-19,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Kecantikan,Serum Wajah,2,135000,10,243000,151700,91300,Selesai,1
+ORD-00620,2026-05-20,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Fashion,Kaos Polos,2,85000,5,161500,116900,44600,Selesai,4
+ORD-00621,2026-05-24,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Citra,Fashion,Tas Ransel,2,275000,5,0,0,0,Dibatalkan,5
+ORD-00622,2026-05-24,Sumatera,Sumatera Utara,Medan,Toko Offline,Budi,Elektronik,Earphone Bluetooth,2,250000,10,450000,297100,152900,Selesai,4
+ORD-00623,2026-05-25,Jawa,Jawa Barat,Bandung,Toko Offline,Fajar,Elektronik,Smartwatch,2,750000,10,1350000,985400,364600,Selesai,4
+ORD-00624,2026-05-26,Jawa,Jawa Timur,Surabaya,Website,Citra,Rumah Tangga,Set Panci,4,350000,0,1400000,970300,429700,Selesai,5
+ORD-00625,2026-05-27,Jabodetabek,Jawa Barat,Bekasi,Website,Hadi,Fashion,Tas Ransel,1,275000,0,275000,168700,106300,Selesai,4
+ORD-00626,2026-05-27,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Dewi,Rumah Tangga,Blender,3,380000,25,855000,670500,184500,Selesai,5
+ORD-00627,2026-05-27,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Kecantikan,Serum Wajah,4,135000,0,540000,298000,242000,Selesai,4
+ORD-00628,2026-05-28,Jawa,Jawa Barat,Bandung,Social Commerce,Eka,Fashion,Kaos Polos,1,85000,10,76500,56600,19900,Selesai,2
+ORD-00629,2026-05-28,Indonesia Timur,Bali,Denpasar,Website,Eka,Elektronik,Speaker Mini,4,320000,0,1280000,848400,431600,Selesai,3
+ORD-00630,2026-05-29,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Rumah Tangga,Set Panci,1,350000,25,262500,194800,67700,Selesai,3
+ORD-00631,2026-05-29,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Kecantikan,Sunscreen,2,95000,0,190000,132800,57200,Selesai,5
+ORD-00632,2026-05-30,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Sneakers,2,450000,5,855000,615500,239500,Selesai,4
+ORD-00633,2026-05-30,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Citra,Fashion,Sneakers,1,450000,10,405000,266400,138600,Selesai,5
+ORD-00634,2026-06-01,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Kecantikan,Lip Tint,2,65000,15,110500,88600,21900,Selesai,4
+ORD-00635,2026-06-01,Jawa,Jawa Barat,Bandung,Social Commerce,Andi,Fashion,Kaos Polos,2,85000,10,153000,106300,46700,Selesai,4
+ORD-00636,2026-06-03,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Eka,Rumah Tangga,Blender,3,380000,5,1083000,702900,380100,Selesai,5
+ORD-00637,2026-06-04,Indonesia Timur,Bali,Denpasar,Website,Gita,Kecantikan,Serum Wajah,3,135000,0,405000,238400,166600,Selesai,1
+ORD-00638,2026-06-04,Indonesia Timur,Bali,Denpasar,Marketplace,Eka,Kecantikan,Sunscreen,3,95000,5,270750,199500,71250,Selesai,4
+ORD-00639,2026-06-05,Jabodetabek,Jawa Barat,Depok,Marketplace,Andi,Elektronik,Smartwatch,1,750000,0,750000,430500,319500,Selesai,5
+ORD-00640,2026-06-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Kecantikan,Sunscreen,1,95000,10,85500,59500,26000,Selesai,3
+ORD-00641,2026-06-08,Indonesia Timur,Bali,Denpasar,Social Commerce,Dewi,Elektronik,Smartwatch,1,750000,0,750000,443300,306700,Selesai,1
+ORD-00642,2026-06-09,Jawa,Jawa Barat,Bandung,Toko Offline,Hadi,Elektronik,Earphone Bluetooth,2,250000,0,500000,325800,174200,Selesai,2
+ORD-00643,2026-06-10,Sumatera,Sumatera Selatan,Palembang,Marketplace,Gita,Fashion,Kaos Polos,1,85000,10,76500,51700,24800,Selesai,1
+ORD-00644,2026-06-10,Sumatera,Sumatera Utara,Medan,Toko Offline,Citra,Elektronik,Speaker Mini,1,320000,0,320000,220000,100000,Selesai,4
+ORD-00645,2026-06-11,Jawa,Jawa Timur,Surabaya,Website,Fajar,Kecantikan,Serum Wajah,2,135000,0,270000,187300,82700,Selesai,5
+ORD-00646,2026-06-11,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Hadi,Fashion,Sneakers,4,450000,0,1800000,1207700,592300,Selesai,4
+ORD-00647,2026-06-12,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Kecantikan,Sunscreen,2,95000,5,180500,108400,72100,Selesai,4
+ORD-00648,2026-06-13,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Dewi,Elektronik,Earphone Bluetooth,5,250000,10,1125000,729300,395700,Selesai,4
+ORD-00649,2026-06-15,Indonesia Timur,Bali,Denpasar,Website,Eka,Kecantikan,Serum Wajah,2,135000,0,270000,181600,88400,Selesai,4
+ORD-00650,2026-06-15,Jabodetabek,Jawa Barat,Depok,Toko Offline,Andi,Fashion,Hoodie,2,225000,0,450000,313600,136400,Selesai,3
+ORD-00651,2026-06-15,Jawa,Jawa Barat,Bandung,Website,Budi,Fashion,Hoodie,3,225000,0,675000,458000,217000,Selesai,4
+ORD-00652,2026-06-16,Jawa,Jawa Timur,Surabaya,Toko Offline,Gita,Rumah Tangga,Rice Cooker,4,420000,10,1512000,1023200,488800,Selesai,4
+ORD-00653,2026-06-18,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Dewi,Elektronik,Smartwatch,1,750000,0,750000,477500,272500,Selesai,5
+ORD-00654,2026-06-19,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Kecantikan,Sunscreen,8,95000,0,760000,508300,251700,Selesai,4
+ORD-00655,2026-06-20,Jawa,Jawa Tengah,Semarang,Marketplace,Andi,Fashion,Hoodie,1,225000,0,225000,141500,83500,Selesai,4
+ORD-00656,2026-06-20,Jawa,Jawa Timur,Surabaya,Toko Offline,Citra,Elektronik,Smartwatch,5,750000,5,3562500,2511800,1050700,Selesai,5
+ORD-00657,2026-06-21,Jabodetabek,Jawa Barat,Bekasi,Website,Andi,Elektronik,Powerbank,5,210000,10,945000,678800,266200,Selesai,5
+ORD-00658,2026-06-21,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Kecantikan,Sunscreen,2,95000,5,0,0,0,Retur,4
+ORD-00659,2026-06-21,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Fashion,Kaos Polos,3,85000,0,255000,163800,91200,Selesai,2
+ORD-00660,2026-06-23,Jawa,Jawa Timur,Surabaya,Toko Offline,Dewi,Fashion,Kaos Polos,3,85000,15,216750,152800,63950,Selesai,5
+ORD-00661,2026-06-24,Jawa,Jawa Tengah,Semarang,Toko Offline,Eka,Rumah Tangga,Blender,1,380000,10,342000,232200,109800,Selesai,5
+ORD-00662,2026-06-24,Jawa,Jawa Barat,Bandung,Toko Offline,Hadi,Fashion,Kaos Polos,2,85000,20,136000,113600,22400,Selesai,3
+ORD-00663,2026-06-25,Jabodetabek,Jawa Barat,Depok,Website,Andi,Fashion,Kaos Polos,1,85000,10,76500,48300,28200,Selesai,5
+ORD-00664,2026-06-26,Jawa,Jawa Timur,Surabaya,Marketplace,Dewi,Kecantikan,Sunscreen,2,95000,10,171000,129000,42000,Selesai,4
+ORD-00665,2026-06-27,Jawa,Jawa Timur,Surabaya,Marketplace,Eka,Fashion,Sneakers,8,450000,5,3420000,2010200,1409800,Selesai,5
+ORD-00666,2026-06-27,Indonesia Timur,Bali,Denpasar,Social Commerce,Fajar,Kecantikan,Lip Tint,3,65000,0,195000,109600,85400,Selesai,4
+ORD-00667,2026-06-27,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Hadi,Elektronik,Smartwatch,2,750000,10,1350000,856400,493600,Selesai,4
+ORD-00668,2026-06-28,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Fashion,Sneakers,1,450000,20,360000,269400,90600,Selesai,4
+ORD-00669,2026-06-29,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Andi,Fashion,Sneakers,2,450000,10,810000,554100,255900,Selesai,4
+ORD-00670,2026-06-29,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Fashion,Tas Ransel,3,275000,0,825000,534500,290500,Selesai,4
+ORD-00671,2026-06-30,Sumatera,Sumatera Utara,Medan,Website,Hadi,Kecantikan,Lip Tint,1,65000,10,58500,41800,16700,Selesai,4
+ORD-00672,2026-07-01,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Elektronik,Earphone Bluetooth,5,250000,0,1250000,865200,384800,Selesai,4
+ORD-00673,2026-07-02,Jawa,Jawa Barat,Bandung,Website,Citra,Rumah Tangga,Set Panci,4,350000,10,1260000,977300,282700,Selesai,4
+ORD-00674,2026-07-03,Jawa,Jawa Timur,Surabaya,Toko Offline,Fajar,Fashion,Sneakers,3,450000,20,1080000,874800,205200,Selesai,4
+ORD-00675,2026-07-04,Jawa,Jawa Tengah,Semarang,Website,Gita,Rumah Tangga,Blender,2,380000,0,760000,447700,312300,Selesai,5
+ORD-00676,2026-07-06,Jabodetabek,Jawa Barat,Depok,Toko Offline,Budi,Kecantikan,Lip Tint,2,65000,10,117000,85300,31700,Selesai,5
+ORD-00677,2026-07-07,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Elektronik,Powerbank,2,210000,5,399000,255100,143900,Selesai,5
+ORD-00678,2026-07-08,Jawa,Jawa Timur,Surabaya,Social Commerce,Fajar,Rumah Tangga,Set Panci,2,350000,25,525000,451400,73600,Selesai,5
+ORD-00679,2026-07-08,Jawa,Jawa Barat,Bandung,Marketplace,Eka,Elektronik,Powerbank,5,210000,0,1050000,668300,381700,Selesai,4
+ORD-00680,2026-07-10,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Fashion,Kaos Polos,2,85000,10,153000,102700,50300,Selesai,4
+ORD-00681,2026-07-10,Indonesia Timur,Bali,Denpasar,Toko Offline,Andi,Fashion,Tas Ransel,1,275000,15,233750,191200,42550,Selesai,5
+ORD-00682,2026-07-11,Jabodetabek,Jawa Barat,Depok,Toko Offline,Citra,Rumah Tangga,Set Panci,2,350000,0,700000,391100,308900,Selesai,3
+ORD-00683,2026-07-11,Jabodetabek,Jawa Barat,Depok,Toko Offline,Eka,Kecantikan,Sunscreen,4,95000,10,342000,258200,83800,Selesai,5
+ORD-00684,2026-07-11,Jawa,Jawa Timur,Surabaya,Website,Eka,Kecantikan,Serum Wajah,5,135000,5,641250,376700,264550,Selesai,1
+ORD-00685,2026-07-12,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Elektronik,Powerbank,3,210000,0,0,0,0,Retur,4
+ORD-00686,2026-07-15,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Eka,Elektronik,Earphone Bluetooth,8,250000,0,2000000,1130100,869900,Selesai,4
+ORD-00687,2026-07-15,Jawa,Jawa Tengah,Semarang,Social Commerce,Eka,Elektronik,Speaker Mini,1,320000,0,320000,181900,138100,Selesai,3
+ORD-00688,2026-07-17,Jawa,Jawa Timur,Surabaya,Social Commerce,Fajar,Elektronik,Powerbank,5,210000,10,945000,590900,354100,Selesai,4
+ORD-00689,2026-07-17,Indonesia Timur,Bali,Denpasar,Marketplace,Dewi,Kecantikan,Sunscreen,2,95000,0,0,0,0,Retur,4
+ORD-00690,2026-07-17,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Budi,Fashion,Kaos Polos,4,85000,0,340000,207700,132300,Selesai,3
+ORD-00691,2026-07-18,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Elektronik,Earphone Bluetooth,4,250000,10,0,0,0,Dibatalkan,4
+ORD-00692,2026-07-18,Jawa,Jawa Timur,Surabaya,Marketplace,Budi,Rumah Tangga,Set Panci,2,350000,15,595000,408900,186100,Selesai,5
+ORD-00693,2026-07-18,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Kecantikan,Lip Tint,4,65000,0,260000,172500,87500,Selesai,5
+ORD-00694,2026-07-19,Jabodetabek,Jawa Barat,Depok,Website,Citra,Elektronik,Powerbank,2,210000,15,357000,273600,83400,Selesai,4
+ORD-00695,2026-07-20,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Fashion,Kaos Polos,1,85000,0,85000,47500,37500,Selesai,4
+ORD-00696,2026-07-21,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Rumah Tangga,Set Panci,1,350000,20,280000,228200,51800,Selesai,4
+ORD-00697,2026-07-21,Sumatera,Sumatera Utara,Medan,Toko Offline,Dewi,Kecantikan,Serum Wajah,1,135000,10,121500,74400,47100,Selesai,5
+ORD-00698,2026-07-21,Sumatera,Sumatera Selatan,Palembang,Marketplace,Hadi,Elektronik,Powerbank,2,210000,15,357000,259400,97600,Selesai,5
+ORD-00699,2026-07-22,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Fashion,Kaos Polos,1,85000,0,85000,48700,36300,Selesai,4
+ORD-00700,2026-07-22,Jawa,Jawa Timur,Surabaya,Social Commerce,Andi,Rumah Tangga,Rice Cooker,3,420000,0,1260000,830600,429400,Selesai,4
+ORD-00701,2026-07-22,Jawa,Jawa Tengah,Semarang,Website,Hadi,Rumah Tangga,Blender,4,380000,10,1368000,1053600,314400,Selesai,3
+ORD-00702,2026-07-23,Jabodetabek,DKI Jakarta,Jakarta,Website,Dewi,Fashion,Hoodie,4,225000,20,720000,591900,128100,Selesai,3
+ORD-00703,2026-07-23,Jawa,Jawa Barat,Bandung,Website,Eka,Elektronik,Earphone Bluetooth,3,250000,10,675000,413100,261900,Selesai,3
+ORD-00704,2026-07-23,Indonesia Timur,Bali,Denpasar,Marketplace,Citra,Kecantikan,Serum Wajah,2,135000,10,243000,151200,91800,Selesai,4
+ORD-00705,2026-07-23,Jabodetabek,Jawa Barat,Depok,Toko Offline,Budi,Fashion,Hoodie,2,225000,0,450000,280800,169200,Selesai,5
+ORD-00706,2026-07-24,Indonesia Timur,Bali,Denpasar,Toko Offline,Hadi,Elektronik,Smartwatch,3,750000,0,2250000,1239400,1010600,Selesai,5
+ORD-00707,2026-07-24,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Fashion,Sneakers,1,450000,10,405000,300600,104400,Selesai,5
+ORD-00708,2026-07-24,Jawa,Jawa Tengah,Semarang,Toko Offline,Andi,Kecantikan,Lip Tint,3,65000,0,195000,113500,81500,Selesai,3
+ORD-00709,2026-07-25,Jawa,Jawa Barat,Bandung,Marketplace,Fajar,Elektronik,Speaker Mini,1,320000,0,320000,223500,96500,Selesai,4
+ORD-00710,2026-07-25,Jabodetabek,DKI Jakarta,Jakarta,Website,Citra,Elektronik,Speaker Mini,4,320000,0,1280000,796600,483400,Selesai,5
+ORD-00711,2026-07-25,Jawa,Jawa Tengah,Semarang,Toko Offline,Fajar,Elektronik,Smartwatch,2,750000,25,1125000,869300,255700,Selesai,5
+ORD-00712,2026-07-25,Jawa,Jawa Tengah,Semarang,Social Commerce,Eka,Fashion,Sneakers,3,450000,5,1282500,833300,449200,Selesai,5
+ORD-00713,2026-07-26,Jawa,Jawa Timur,Surabaya,Toko Offline,Hadi,Elektronik,Powerbank,2,210000,0,420000,234400,185600,Selesai,4
+ORD-00714,2026-07-27,Jawa,Jawa Timur,Surabaya,Social Commerce,Citra,Kecantikan,Lip Tint,5,65000,0,325000,213400,111600,Selesai,5
+ORD-00715,2026-07-27,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Eka,Rumah Tangga,Rice Cooker,3,420000,0,1260000,718100,541900,Selesai,5
+ORD-00716,2026-07-28,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Andi,Rumah Tangga,Set Panci,1,350000,0,350000,236000,114000,Selesai,3
+ORD-00717,2026-07-28,Jawa,Jawa Timur,Surabaya,Marketplace,Fajar,Kecantikan,Serum Wajah,5,135000,10,607500,438000,169500,Selesai,5
+ORD-00718,2026-07-31,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Fashion,Tas Ransel,4,275000,0,1100000,668800,431200,Selesai,4
+ORD-00719,2026-08-01,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Fashion,Hoodie,4,225000,25,675000,539100,135900,Selesai,2
+ORD-00720,2026-08-02,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Fashion,Tas Ransel,1,275000,25,206250,162700,43550,Selesai,4
+ORD-00721,2026-08-03,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Kecantikan,Serum Wajah,2,135000,20,216000,168300,47700,Selesai,3
+ORD-00722,2026-08-03,Indonesia Timur,Sulawesi Selatan,Makassar,Social Commerce,Citra,Fashion,Hoodie,1,225000,0,225000,135200,89800,Selesai,4
+ORD-00723,2026-08-04,Jabodetabek,Jawa Barat,Depok,Marketplace,Andi,Elektronik,Earphone Bluetooth,8,250000,10,1800000,1215300,584700,Selesai,5
+ORD-00724,2026-08-05,Jabodetabek,DKI Jakarta,Jakarta,Website,Fajar,Elektronik,Smartwatch,4,750000,20,2400000,1732900,667100,Selesai,3
+ORD-00725,2026-08-05,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Hadi,Rumah Tangga,Rice Cooker,1,420000,15,357000,282800,74200,Selesai,4
+ORD-00726,2026-08-05,Jabodetabek,DKI Jakarta,Jakarta,Website,Hadi,Elektronik,Powerbank,2,210000,0,420000,290500,129500,Selesai,2
+ORD-00727,2026-08-06,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Rumah Tangga,Rice Cooker,1,420000,0,420000,231900,188100,Selesai,3
+ORD-00728,2026-08-06,Jawa,Jawa Timur,Surabaya,Marketplace,Hadi,Kecantikan,Lip Tint,1,65000,25,48750,41000,7750,Selesai,4
+ORD-00729,2026-08-06,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Fashion,Kaos Polos,8,85000,10,612000,395600,216400,Selesai,5
+ORD-00730,2026-08-06,Jawa,Jawa Timur,Surabaya,Toko Offline,Eka,Elektronik,Earphone Bluetooth,4,250000,0,1000000,619200,380800,Selesai,3
+ORD-00731,2026-08-07,Jabodetabek,DKI Jakarta,Jakarta,Website,Citra,Elektronik,Earphone Bluetooth,3,250000,0,0,0,0,Retur,3
+ORD-00732,2026-08-07,Jawa,Jawa Tengah,Semarang,Toko Offline,Gita,Kecantikan,Lip Tint,3,65000,0,195000,119900,75100,Selesai,3
+ORD-00733,2026-08-08,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Hadi,Elektronik,Smartwatch,4,750000,10,2700000,1671800,1028200,Selesai,5
+ORD-00734,2026-08-08,Jawa,Jawa Timur,Surabaya,Website,Dewi,Fashion,Sneakers,1,450000,0,450000,288200,161800,Selesai,5
+ORD-00735,2026-08-08,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Rumah Tangga,Rice Cooker,3,420000,5,1197000,700300,496700,Selesai,5
+ORD-00736,2026-08-09,Indonesia Timur,Bali,Denpasar,Marketplace,Budi,Elektronik,Speaker Mini,4,320000,10,1152000,860300,291700,Selesai,4
+ORD-00737,2026-08-11,Jawa,Jawa Barat,Bandung,Website,Eka,Fashion,Hoodie,1,225000,5,213750,140700,73050,Selesai,5
+ORD-00738,2026-08-11,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Rumah Tangga,Rice Cooker,1,420000,0,420000,232400,187600,Selesai,5
+ORD-00739,2026-08-14,Indonesia Timur,Bali,Denpasar,Social Commerce,Andi,Rumah Tangga,Blender,3,380000,0,1140000,740200,399800,Selesai,1
+ORD-00740,2026-08-15,Jawa,Jawa Barat,Bandung,Website,Budi,Rumah Tangga,Rice Cooker,2,420000,10,0,0,0,Retur,5
+ORD-00741,2026-08-15,Jawa,Jawa Timur,Surabaya,Website,Eka,Fashion,Kaos Polos,1,85000,10,76500,53300,23200,Selesai,5
+ORD-00742,2026-08-17,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Fashion,Sneakers,2,450000,5,855000,520600,334400,Selesai,4
+ORD-00743,2026-08-21,Sumatera,Sumatera Utara,Medan,Marketplace,Dewi,Rumah Tangga,Set Panci,1,350000,0,350000,194900,155100,Selesai,4
+ORD-00744,2026-08-21,Indonesia Timur,Bali,Denpasar,Marketplace,Gita,Fashion,Hoodie,1,225000,20,180000,145600,34400,Selesai,5
+ORD-00745,2026-08-22,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Fashion,Hoodie,1,225000,0,225000,146400,78600,Selesai,4
+ORD-00746,2026-08-23,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Rumah Tangga,Set Panci,1,350000,15,297500,240500,57000,Selesai,4
+ORD-00747,2026-08-24,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Citra,Fashion,Kaos Polos,1,85000,10,76500,59200,17300,Selesai,5
+ORD-00748,2026-08-24,Indonesia Timur,Bali,Denpasar,Marketplace,Citra,Elektronik,Earphone Bluetooth,10,250000,20,2000000,1381800,618200,Selesai,4
+ORD-00749,2026-08-24,Jabodetabek,Jawa Barat,Depok,Toko Offline,Budi,Kecantikan,Serum Wajah,2,135000,0,270000,188900,81100,Selesai,4
+ORD-00750,2026-08-26,Jawa,Jawa Barat,Bandung,Toko Offline,Hadi,Fashion,Sneakers,4,450000,10,1620000,1070800,549200,Selesai,5
+ORD-00751,2026-08-26,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Hadi,Fashion,Kaos Polos,2,85000,10,153000,118600,34400,Selesai,5
+ORD-00752,2026-08-27,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Fashion,Tas Ransel,3,275000,10,742500,503700,238800,Selesai,5
+ORD-00753,2026-08-28,Jabodetabek,Jawa Barat,Depok,Toko Offline,Fajar,Rumah Tangga,Blender,1,380000,10,342000,216900,125100,Selesai,4
+ORD-00754,2026-08-28,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Kecantikan,Serum Wajah,4,135000,5,513000,368800,144200,Selesai,4
+ORD-00755,2026-08-28,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Dewi,Elektronik,Speaker Mini,2,320000,0,640000,439800,200200,Selesai,4
+ORD-00756,2026-08-30,Jawa,Jawa Timur,Surabaya,Marketplace,Citra,Rumah Tangga,Blender,2,380000,0,760000,511500,248500,Selesai,4
+ORD-00757,2026-08-30,Jawa,Jawa Barat,Bandung,Toko Offline,Budi,Elektronik,Smartwatch,4,750000,15,2550000,1898000,652000,Selesai,4
+ORD-00758,2026-08-31,Indonesia Timur,Bali,Denpasar,Marketplace,Hadi,Rumah Tangga,Set Panci,2,350000,15,595000,451400,143600,Selesai,4
+ORD-00759,2026-08-31,Indonesia Timur,Bali,Denpasar,Marketplace,Hadi,Elektronik,Powerbank,2,210000,5,399000,291700,107300,Selesai,5
+ORD-00760,2026-09-01,Indonesia Timur,Bali,Denpasar,Website,Fajar,Kecantikan,Serum Wajah,4,135000,0,540000,337300,202700,Selesai,5
+ORD-00761,2026-09-01,Jabodetabek,Jawa Barat,Bekasi,Website,Andi,Fashion,Kaos Polos,2,85000,0,170000,108400,61600,Selesai,4
+ORD-00762,2026-09-03,Sumatera,Sumatera Utara,Medan,Marketplace,Eka,Elektronik,Earphone Bluetooth,2,250000,10,450000,307100,142900,Selesai,4
+ORD-00763,2026-09-03,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Citra,Fashion,Sneakers,2,450000,15,765000,526800,238200,Selesai,4
+ORD-00764,2026-09-04,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Gita,Fashion,Kaos Polos,2,85000,0,170000,94900,75100,Selesai,4
+ORD-00765,2026-09-04,Sumatera,Sumatera Selatan,Palembang,Marketplace,Andi,Fashion,Tas Ransel,3,275000,0,825000,508000,317000,Selesai,4
+ORD-00766,2026-09-05,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Dewi,Kecantikan,Serum Wajah,2,135000,0,270000,169100,100900,Selesai,4
+ORD-00767,2026-09-08,Sumatera,Sumatera Utara,Medan,Website,Gita,Kecantikan,Sunscreen,2,95000,10,171000,127600,43400,Selesai,5
+ORD-00768,2026-09-09,Jabodetabek,Jawa Barat,Depok,Website,Gita,Kecantikan,Serum Wajah,5,135000,0,675000,406500,268500,Selesai,4
+ORD-00769,2026-09-09,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Kecantikan,Lip Tint,3,65000,0,195000,118300,76700,Selesai,5
+ORD-00770,2026-09-09,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Elektronik,Earphone Bluetooth,8,250000,10,1800000,1160100,639900,Selesai,5
+ORD-00771,2026-09-09,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Gita,Rumah Tangga,Blender,2,380000,0,760000,528000,232000,Selesai,5
+ORD-00772,2026-09-10,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Budi,Fashion,Tas Ransel,2,275000,0,550000,354900,195100,Selesai,5
+ORD-00773,2026-09-10,Jabodetabek,Jawa Barat,Depok,Marketplace,Dewi,Kecantikan,Sunscreen,1,95000,15,80750,59100,21650,Selesai,4
+ORD-00774,2026-09-10,Jawa,Jawa Timur,Surabaya,Social Commerce,Citra,Rumah Tangga,Set Panci,1,350000,0,350000,229300,120700,Selesai,4
+ORD-00775,2026-09-11,Jawa,Jawa Tengah,Semarang,Toko Offline,Eka,Fashion,Kaos Polos,8,85000,5,646000,433000,213000,Selesai,4
+ORD-00776,2026-09-11,Jabodetabek,Jawa Barat,Depok,Toko Offline,Budi,Kecantikan,Serum Wajah,1,135000,15,114750,93800,20950,Selesai,5
+ORD-00777,2026-09-11,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Rumah Tangga,Rice Cooker,1,420000,10,378000,251600,126400,Selesai,5
+ORD-00778,2026-09-11,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Elektronik,Smartwatch,1,750000,5,712500,436700,275800,Selesai,5
+ORD-00779,2026-09-13,Jawa,Jawa Tengah,Semarang,Website,Eka,Kecantikan,Sunscreen,1,95000,15,80750,55700,25050,Selesai,5
+ORD-00780,2026-09-13,Jawa,Jawa Timur,Surabaya,Marketplace,Andi,Fashion,Tas Ransel,2,275000,10,495000,303900,191100,Selesai,3
+ORD-00781,2026-09-13,Jawa,Jawa Tengah,Semarang,Marketplace,Andi,Rumah Tangga,Set Panci,1,350000,0,350000,199000,151000,Selesai,5
+ORD-00782,2026-09-14,Sumatera,Sumatera Utara,Medan,Marketplace,Hadi,Kecantikan,Serum Wajah,1,135000,0,135000,75500,59500,Selesai,4
+ORD-00783,2026-09-15,Jabodetabek,Jawa Barat,Depok,Toko Offline,Fajar,Elektronik,Smartwatch,2,750000,20,1200000,858700,341300,Selesai,4
+ORD-00784,2026-09-15,Jawa,Jawa Timur,Surabaya,Social Commerce,Andi,Fashion,Kaos Polos,1,85000,0,85000,58800,26200,Selesai,5
+ORD-00785,2026-09-15,Indonesia Timur,Bali,Denpasar,Toko Offline,Eka,Elektronik,Smartwatch,2,750000,0,0,0,0,Retur,3
+ORD-00786,2026-09-16,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Hadi,Kecantikan,Lip Tint,5,65000,0,0,0,0,Dibatalkan,4
+ORD-00787,2026-09-18,Jawa,Jawa Timur,Surabaya,Website,Gita,Fashion,Tas Ransel,4,275000,0,1100000,677700,422300,Selesai,1
+ORD-00788,2026-09-20,Jawa,Jawa Timur,Surabaya,Marketplace,Eka,Elektronik,Earphone Bluetooth,1,250000,10,225000,145600,79400,Selesai,4
+ORD-00789,2026-09-20,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Budi,Rumah Tangga,Set Panci,3,350000,5,997500,617000,380500,Selesai,5
+ORD-00790,2026-09-21,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Hadi,Elektronik,Smartwatch,3,750000,20,1800000,1520200,279800,Selesai,5
+ORD-00791,2026-09-21,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Andi,Elektronik,Smartwatch,1,750000,0,750000,492400,257600,Selesai,3
+ORD-00792,2026-09-21,Sumatera,Sumatera Utara,Medan,Marketplace,Gita,Fashion,Sneakers,1,450000,10,405000,282900,122100,Selesai,1
+ORD-00793,2026-09-25,Sumatera,Sumatera Utara,Medan,Social Commerce,Gita,Kecantikan,Lip Tint,5,65000,5,308750,222400,86350,Selesai,5
+ORD-00794,2026-09-26,Indonesia Timur,Bali,Denpasar,Social Commerce,Budi,Rumah Tangga,Set Panci,8,350000,10,2520000,1775700,744300,Selesai,5
+ORD-00795,2026-09-26,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Kecantikan,Serum Wajah,1,135000,5,128250,93500,34750,Selesai,4
+ORD-00796,2026-09-26,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Andi,Elektronik,Smartwatch,3,750000,5,2137500,1521000,616500,Selesai,4
+ORD-00797,2026-09-29,Indonesia Timur,Bali,Denpasar,Marketplace,Fajar,Rumah Tangga,Blender,1,380000,0,380000,249500,130500,Selesai,4
+ORD-00798,2026-09-29,Jawa,Jawa Timur,Surabaya,Social Commerce,Citra,Elektronik,Speaker Mini,2,320000,0,640000,389200,250800,Selesai,5
+ORD-00799,2026-09-30,Indonesia Timur,Bali,Denpasar,Marketplace,Eka,Fashion,Kaos Polos,2,85000,0,170000,115600,54400,Selesai,4
+ORD-00800,2026-09-30,Jawa,Jawa Barat,Bandung,Marketplace,Gita,Elektronik,Earphone Bluetooth,2,250000,15,425000,344800,80200,Selesai,3
+ORD-00801,2026-10-02,Jawa,Jawa Timur,Surabaya,Toko Offline,Eka,Kecantikan,Sunscreen,2,95000,15,161500,124500,37000,Selesai,5
+ORD-00802,2026-10-04,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Fashion,Hoodie,5,225000,10,1012500,710600,301900,Selesai,5
+ORD-00803,2026-10-04,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Budi,Elektronik,Earphone Bluetooth,1,250000,25,187500,157500,30000,Selesai,4
+ORD-00804,2026-10-05,Jawa,Jawa Barat,Bandung,Marketplace,Dewi,Kecantikan,Sunscreen,1,95000,25,0,0,0,Retur,3
+ORD-00805,2026-10-06,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Elektronik,Speaker Mini,4,320000,20,1024000,792800,231200,Selesai,3
+ORD-00806,2026-10-07,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Citra,Elektronik,Earphone Bluetooth,1,250000,15,212500,157300,55200,Selesai,4
+ORD-00807,2026-10-07,Indonesia Timur,Sulawesi Selatan,Makassar,Toko Offline,Budi,Elektronik,Speaker Mini,3,320000,10,864000,565400,298600,Selesai,5
+ORD-00808,2026-10-08,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Sneakers,8,450000,10,3240000,2486400,753600,Selesai,4
+ORD-00809,2026-10-09,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Fajar,Fashion,Hoodie,2,225000,10,405000,311200,93800,Selesai,4
+ORD-00810,2026-10-09,Jabodetabek,Jawa Barat,Bekasi,Website,Eka,Rumah Tangga,Blender,3,380000,20,912000,767900,144100,Selesai,4
+ORD-00811,2026-10-10,Jabodetabek,Jawa Barat,Bekasi,Toko Offline,Andi,Fashion,Kaos Polos,1,85000,0,85000,50400,34600,Selesai,4
+ORD-00812,2026-10-11,Jawa,Jawa Tengah,Semarang,Marketplace,Citra,Fashion,Tas Ransel,4,275000,0,1100000,690900,409100,Selesai,4
+ORD-00813,2026-10-11,Indonesia Timur,Sulawesi Selatan,Makassar,Social Commerce,Hadi,Rumah Tangga,Blender,1,380000,0,380000,231300,148700,Selesai,4
+ORD-00814,2026-10-11,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Dewi,Elektronik,Powerbank,3,210000,25,472500,383600,88900,Selesai,5
+ORD-00815,2026-10-12,Jawa,Jawa Timur,Surabaya,Marketplace,Eka,Fashion,Kaos Polos,5,85000,10,382500,268100,114400,Selesai,4
+ORD-00816,2026-10-12,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Rumah Tangga,Set Panci,2,350000,20,560000,428400,131600,Selesai,5
+ORD-00817,2026-10-15,Sumatera,Sumatera Utara,Medan,Marketplace,Gita,Rumah Tangga,Set Panci,5,350000,20,1400000,1126500,273500,Selesai,3
+ORD-00818,2026-10-15,Jawa,Jawa Barat,Bandung,Social Commerce,Andi,Elektronik,Smartwatch,1,750000,10,675000,454200,220800,Selesai,4
+ORD-00819,2026-10-15,Jabodetabek,Jawa Barat,Bekasi,Website,Hadi,Rumah Tangga,Blender,8,380000,10,2736000,1780100,955900,Selesai,2
+ORD-00820,2026-10-16,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Dewi,Fashion,Kaos Polos,1,85000,15,72250,58500,13750,Selesai,4
+ORD-00821,2026-10-16,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Budi,Rumah Tangga,Blender,3,380000,0,1140000,785000,355000,Selesai,4
+ORD-00822,2026-10-18,Indonesia Timur,Sulawesi Selatan,Makassar,Website,Hadi,Elektronik,Powerbank,3,210000,0,630000,437000,193000,Selesai,5
+ORD-00823,2026-10-19,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Budi,Kecantikan,Serum Wajah,1,135000,0,135000,82200,52800,Selesai,3
+ORD-00824,2026-10-20,Jawa,Jawa Timur,Surabaya,Marketplace,Fajar,Kecantikan,Sunscreen,3,95000,0,285000,181000,104000,Selesai,4
+ORD-00825,2026-10-20,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Kecantikan,Serum Wajah,8,135000,20,864000,712500,151500,Selesai,4
+ORD-00826,2026-10-21,Jawa,Jawa Barat,Bandung,Toko Offline,Hadi,Elektronik,Smartwatch,1,750000,0,750000,496600,253400,Selesai,5
+ORD-00827,2026-10-22,Jabodetabek,Jawa Barat,Depok,Marketplace,Eka,Fashion,Kaos Polos,2,85000,0,170000,103700,66300,Selesai,5
+ORD-00828,2026-10-24,Jabodetabek,Jawa Barat,Bekasi,Social Commerce,Fajar,Elektronik,Powerbank,2,210000,0,420000,257100,162900,Selesai,5
+ORD-00829,2026-10-25,Jabodetabek,Jawa Barat,Depok,Toko Offline,Citra,Elektronik,Earphone Bluetooth,2,250000,0,500000,331400,168600,Selesai,3
+ORD-00830,2026-10-25,Jawa,Jawa Timur,Surabaya,Social Commerce,Citra,Rumah Tangga,Rice Cooker,5,420000,0,2100000,1252100,847900,Selesai,3
+ORD-00831,2026-10-25,Jawa,Jawa Tengah,Semarang,Marketplace,Gita,Kecantikan,Sunscreen,2,95000,0,190000,106300,83700,Selesai,5
+ORD-00832,2026-10-26,Sumatera,Sumatera Selatan,Palembang,Website,Fajar,Elektronik,Powerbank,4,210000,5,798000,542600,255400,Selesai,3
+ORD-00833,2026-10-26,Jawa,Jawa Tengah,Semarang,Toko Offline,Fajar,Elektronik,Smartwatch,1,750000,5,712500,430900,281600,Selesai,4
+ORD-00834,2026-10-26,Jawa,Jawa Timur,Surabaya,Website,Gita,Fashion,Sneakers,3,450000,0,1350000,752800,597200,Selesai,5
+ORD-00835,2026-10-28,Sumatera,Sumatera Selatan,Palembang,Website,Budi,Kecantikan,Lip Tint,4,65000,10,234000,177900,56100,Selesai,3
+ORD-00836,2026-10-28,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Dewi,Kecantikan,Serum Wajah,2,135000,25,202500,179200,23300,Selesai,4
+ORD-00837,2026-10-31,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Fashion,Hoodie,2,225000,10,405000,296300,108700,Selesai,5
+ORD-00838,2026-10-31,Jabodetabek,Jawa Barat,Bekasi,Website,Dewi,Fashion,Sneakers,1,450000,0,450000,273500,176500,Selesai,5
+ORD-00839,2026-10-31,Jawa,Jawa Tengah,Semarang,Toko Offline,Eka,Fashion,Sneakers,2,450000,5,855000,503200,351800,Selesai,4
+ORD-00840,2026-10-31,Jawa,Jawa Tengah,Semarang,Toko Offline,Hadi,Rumah Tangga,Set Panci,2,350000,0,700000,472600,227400,Selesai,5
+ORD-00841,2026-11-01,Sumatera,Sumatera Utara,Medan,Social Commerce,Fajar,Elektronik,Smartwatch,3,750000,10,2025000,1452500,572500,Selesai,4
+ORD-00842,2026-11-01,Jabodetabek,DKI Jakarta,Jakarta,Social Commerce,Hadi,Kecantikan,Serum Wajah,1,135000,0,135000,91300,43700,Selesai,5
+ORD-00843,2026-11-01,Indonesia Timur,Bali,Denpasar,Toko Offline,Eka,Fashion,Hoodie,1,225000,25,168750,124000,44750,Selesai,1
+ORD-00844,2026-11-01,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Gita,Rumah Tangga,Set Panci,2,350000,15,0,0,0,Dibatalkan,3
+ORD-00845,2026-11-02,Sumatera,Sumatera Utara,Medan,Marketplace,Citra,Fashion,Kaos Polos,4,85000,0,340000,221700,118300,Selesai,3
+ORD-00846,2026-11-03,Sumatera,Sumatera Utara,Medan,Marketplace,Andi,Kecantikan,Serum Wajah,8,135000,0,1080000,748300,331700,Selesai,5
+ORD-00847,2026-11-03,Jawa,Jawa Timur,Surabaya,Toko Offline,Hadi,Fashion,Kaos Polos,3,85000,15,216750,159500,57250,Selesai,4
+ORD-00848,2026-11-04,Jawa,Jawa Barat,Bandung,Website,Citra,Fashion,Tas Ransel,4,275000,5,1045000,651700,393300,Selesai,4
+ORD-00849,2026-11-04,Sumatera,Sumatera Utara,Medan,Toko Offline,Citra,Fashion,Kaos Polos,1,85000,0,85000,53800,31200,Selesai,5
+ORD-00850,2026-11-05,Sumatera,Sumatera Selatan,Palembang,Toko Offline,Andi,Kecantikan,Lip Tint,3,65000,0,0,0,0,Dibatalkan,4
+ORD-00851,2026-11-05,Indonesia Timur,Sulawesi Selatan,Makassar,Marketplace,Eka,Fashion,Sneakers,5,450000,10,2025000,1243700,781300,Selesai,5
+ORD-00852,2026-11-05,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Fajar,Fashion,Hoodie,2,225000,0,0,0,0,Dibatalkan,5
+ORD-00853,2026-11-05,Jabodetabek,Jawa Barat,Depok,Social Commerce,Eka,Fashion,Tas Ransel,2,275000,10,0,0,0,Dibatalkan,3
+ORD-00854,2026-11-05,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Elektronik,Smartwatch,8,750000,5,5700000,4050600,1649400,Selesai,5
+ORD-00855,2026-11-06,Jawa,Jawa Timur,Surabaya,Toko Offline,Citra,Rumah Tangga,Set Panci,1,350000,0,0,0,0,Dibatalkan,5
+ORD-00856,2026-11-09,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Elektronik,Earphone Bluetooth,1,250000,0,250000,149300,100700,Selesai,5
+ORD-00857,2026-11-09,Jabodetabek,Jawa Barat,Bekasi,Website,Fajar,Fashion,Tas Ransel,3,275000,10,742500,534100,208400,Selesai,5
+ORD-00858,2026-11-10,Jawa,Jawa Timur,Surabaya,Toko Offline,Budi,Rumah Tangga,Set Panci,3,350000,0,1050000,625500,424500,Selesai,4
+ORD-00859,2026-11-11,Sumatera,Sumatera Selatan,Palembang,Marketplace,Dewi,Elektronik,Speaker Mini,5,320000,5,1520000,1070600,449400,Selesai,5
+ORD-00860,2026-11-11,Indonesia Timur,Bali,Denpasar,Social Commerce,Dewi,Kecantikan,Serum Wajah,2,135000,0,270000,173700,96300,Selesai,3
+ORD-00861,2026-11-12,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Fashion,Hoodie,4,225000,0,900000,554100,345900,Selesai,4
+ORD-00862,2026-11-12,Jawa,Jawa Timur,Surabaya,Social Commerce,Andi,Fashion,Sneakers,2,450000,0,900000,584100,315900,Selesai,5
+ORD-00863,2026-11-12,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Eka,Fashion,Tas Ransel,1,275000,25,206250,168500,37750,Selesai,4
+ORD-00864,2026-11-14,Jawa,Jawa Timur,Surabaya,Marketplace,Budi,Elektronik,Powerbank,3,210000,10,567000,357400,209600,Selesai,5
+ORD-00865,2026-11-14,Jawa,Jawa Tengah,Semarang,Toko Offline,Budi,Rumah Tangga,Set Panci,5,350000,10,1575000,1140900,434100,Selesai,4
+ORD-00866,2026-11-14,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Sneakers,4,450000,5,1710000,991400,718600,Selesai,5
+ORD-00867,2026-11-14,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Citra,Fashion,Sneakers,2,450000,0,900000,628600,271400,Selesai,2
+ORD-00868,2026-11-14,Jabodetabek,Jawa Barat,Depok,Toko Offline,Dewi,Fashion,Tas Ransel,1,275000,5,261250,164500,96750,Selesai,5
+ORD-00869,2026-11-15,Indonesia Timur,Bali,Denpasar,Marketplace,Citra,Elektronik,Earphone Bluetooth,1,250000,5,237500,153500,84000,Selesai,4
+ORD-00870,2026-11-15,Jabodetabek,Jawa Barat,Depok,Marketplace,Hadi,Kecantikan,Serum Wajah,3,135000,5,384750,259000,125750,Selesai,5
+ORD-00871,2026-11-16,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Hadi,Fashion,Sneakers,1,450000,10,405000,292900,112100,Selesai,5
+ORD-00872,2026-11-17,Jawa,Jawa Timur,Surabaya,Toko Offline,Eka,Elektronik,Smartwatch,4,750000,0,3000000,2001500,998500,Selesai,4
+ORD-00873,2026-11-17,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Kecantikan,Lip Tint,1,65000,0,65000,40500,24500,Selesai,3
+ORD-00874,2026-11-18,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Andi,Elektronik,Earphone Bluetooth,2,250000,0,500000,310800,189200,Selesai,4
+ORD-00875,2026-11-18,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Andi,Elektronik,Speaker Mini,3,320000,0,960000,631100,328900,Selesai,1
+ORD-00876,2026-11-19,Jabodetabek,DKI Jakarta,Jakarta,Website,Andi,Elektronik,Speaker Mini,1,320000,15,272000,210900,61100,Selesai,5
+ORD-00877,2026-11-19,Jawa,Jawa Barat,Bandung,Marketplace,Hadi,Kecantikan,Lip Tint,1,65000,0,65000,40900,24100,Selesai,4
+ORD-00878,2026-11-21,Jawa,Jawa Barat,Bandung,Website,Citra,Rumah Tangga,Blender,1,380000,15,323000,209500,113500,Selesai,5
+ORD-00879,2026-11-22,Jabodetabek,DKI Jakarta,Jakarta,Marketplace,Eka,Rumah Tangga,Set Panci,3,350000,15,892500,663400,229100,Selesai,5
+ORD-00880,2026-11-22,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Gita,Rumah Tangga,Blender,1,380000,0,380000,231400,148600,Selesai,3
+ORD-00881,2026-11-22,Jawa,Jawa Tengah,Semarang,Toko Offline,Citra,Elektronik,Powerbank,2,210000,5,399000,293000,106000,Selesai,4
+ORD-00882,2026-11-22,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Hadi,Elektronik,Smartwatch,3,750000,10,2025000,1388800,636200,Selesai,5
+ORD-00883,2026-11-22,Sumatera,Sumatera Selatan,Palembang,Marketplace,Eka,Elektronik,Smartwatch,8,750000,0,6000000,3508000,2492000,Selesai,4
+ORD-00884,2026-11-23,Jawa,Jawa Timur,Surabaya,Social Commerce,Gita,Fashion,Tas Ransel,4,275000,0,1100000,697300,402700,Selesai,4
+ORD-00885,2026-11-24,Jawa,Jawa Barat,Bandung,Marketplace,Budi,Fashion,Hoodie,1,225000,0,225000,130900,94100,Selesai,5
+ORD-00886,2026-11-24,Jawa,Jawa Tengah,Semarang,Social Commerce,Gita,Elektronik,Earphone Bluetooth,5,250000,15,0,0,0,Retur,4
+ORD-00887,2026-11-24,Indonesia Timur,Bali,Denpasar,Social Commerce,Citra,Kecantikan,Serum Wajah,4,135000,15,459000,328100,130900,Selesai,4
+ORD-00888,2026-11-25,Jawa,Jawa Timur,Surabaya,Social Commerce,Hadi,Rumah Tangga,Set Panci,3,350000,20,840000,727200,112800,Selesai,2
+ORD-00889,2026-11-25,Jawa,Jawa Tengah,Semarang,Marketplace,Eka,Elektronik,Speaker Mini,1,320000,10,288000,184400,103600,Selesai,5
+ORD-00890,2026-11-26,Jabodetabek,DKI Jakarta,Jakarta,Website,Budi,Elektronik,Smartwatch,4,750000,10,2700000,1916200,783800,Selesai,5
+ORD-00891,2026-11-27,Indonesia Timur,Bali,Denpasar,Marketplace,Budi,Fashion,Kaos Polos,2,85000,5,161500,116000,45500,Selesai,5
+ORD-00892,2026-11-27,Jabodetabek,Jawa Barat,Depok,Marketplace,Budi,Elektronik,Speaker Mini,4,320000,10,1152000,794800,357200,Selesai,3
+ORD-00893,2026-11-27,Jabodetabek,Jawa Barat,Bekasi,Website,Fajar,Fashion,Hoodie,5,225000,0,1125000,622600,502400,Selesai,4
+ORD-00894,2026-11-28,Sumatera,Sumatera Selatan,Palembang,Website,Budi,Rumah Tangga,Rice Cooker,3,420000,20,1008000,697700,310300,Selesai,4
+ORD-00895,2026-11-28,Jabodetabek,DKI Jakarta,Jakarta,Toko Offline,Eka,Elektronik,Smartwatch,1,750000,15,637500,497100,140400,Selesai,4
+ORD-00896,2026-11-29,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Budi,Elektronik,Speaker Mini,1,320000,0,320000,219300,100700,Selesai,5
+ORD-00897,2026-11-29,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Budi,Kecantikan,Lip Tint,4,65000,5,247000,157400,89600,Selesai,4
+ORD-00898,2026-11-30,Jawa,Jawa Tengah,Semarang,Marketplace,Dewi,Fashion,Tas Ransel,2,275000,0,550000,364200,185800,Selesai,4
+ORD-00899,2026-11-30,Jawa,Jawa Timur,Surabaya,Website,Citra,Elektronik,Earphone Bluetooth,2,250000,10,0,0,0,Retur,4
+ORD-00900,2026-11-30,Jabodetabek,Jawa Barat,Bekasi,Marketplace,Citra,Fashion,Tas Ransel,8,275000,15,0,0,0,Dibatalkan,3

@@ -1,24 +1,50 @@
 # Chart Builder
 
-Alat chart minimalis yang jalan 100% di browser. Upload CSV, pilih kolom, dapat rekomendasi chart, atur tampilan, dan buat kartu KPI. Data tidak dikirim ke server mana pun.
+**Tableau mini yang jalan 100% di browser.** Upload CSV, hubungkan beberapa tabel, buat *sheet* (chart dan KPI), lalu susun jadi dashboard. Tidak ada server dan tidak ada akun, jadi datamu tidak pernah keluar dari browser.
+
+> Demo: `https://RaffaHmii.github.io/chart-builder/`  
+> Contoh data: [`sample-data/data-penjualan.csv`](sample-data/data-penjualan.csv)
+
+<!-- Tambahkan screenshot di folder docs/, lalu ganti baris di bawah -->
+<!-- ![Dashboard](docs/dashboard.png) -->
 
 ## Fitur
-- Upload CSV (drag & drop di mana saja), deteksi tipe kolom otomatis (angka, tanggal, kategori)
-- Pilih sumbu X dan kolom nilai Y, tukar baris ↔ kolom
-- 16 jenis chart: bar, stacked bar, bar horizontal, line, step, area, stacked area, scatter, bubble, pie, doughnut, rose, radar, funnel, treemap, boxplot, dengan rekomendasi otomatis
-- Agregasi: sum, average, count, min, max, median
-- Format angka: ribuan, Rupiah, singkat (rb, jt, M, T / K, M, B), persen
-- Pengelompokan tanggal: per tanggal, bulan, tahun, dan kombinasinya
-- Editor interaktif: judul/subjudul (bold, italic, underline pada teks yang diblok), legend, sumbu (wrap teks), warna, margin, label bebas yang bisa digeser
-- Mode KPI: banyak kartu, perbandingan periode, sparkline, target
-- Tabel data dengan paginasi, sidebar yang bisa digeser
-- Filter data (kategori multi-pilih, rentang angka dan tanggal), pecah per kolom (color by), sort dan Top N + "Lainnya"
-- Ubah tipe kolom manual dan kolom hitung (rumus seperti `[Harga] * [Jumlah]`)
-- Label data, garis referensi (rata-rata, maks, min, target), preset tema
-- Tempel data dari Excel/Sheets (Ctrl+V), muat dari link Google Sheets
-- Undo/redo (Ctrl+Z / Ctrl+Y), insight otomatis, banyak pop-up editor sekaligus
-- Simpan dan buka pengaturan (JSON)
-- Export: PNG, JPG, SVG dengan ukuran custom (Instagram, 16:9, dll), CSV; KPI ke PNG
+
+**Data**
+- Upload CSV / JSON (drag & drop di mana saja), tempel dari Excel / Google Sheets (Ctrl+V), atau muat dari link Google Sheets
+- Deteksi tipe kolom otomatis (angka, tanggal, kategori) dan bisa diubah manual
+- **Relasi antar tabel**: tambah beberapa tabel, hubungkan lewat kolom kunci (saran relasi otomatis + persentase kecocokan)
+- Kolom hitung dengan rumus, misalnya `[Harga] * [Jumlah]`
+- Filter (kategori multi-pilih, rentang angka dan tanggal), pengelompokan tanggal (harian, bulanan, tahunan)
+
+**Chart (16 jenis)**
+- Bar, stacked bar, bar horizontal, line, step, area, stacked area, scatter, bubble, pie, doughnut, rose, radar, funnel, treemap, boxplot
+- Rekomendasi jenis chart otomatis berdasarkan tipe kolom
+- Agregasi (sum, average, count, min, max, median), format angka (Rupiah, singkat rb/jt/M/T, persen), sort dan Top N, pecah per kolom
+- Editor interaktif: judul dengan **bold/italic/underline** pada teks yang diblok, legend, sumbu (wrap teks), warna, margin, label teks yang bisa digeser
+- Label data, garis referensi (rata-rata, maks, min, target), tema siap pakai, undo/redo
+
+**Sheet ala Tableau**
+- Banyak sheet chart dengan tab, ganti nama, duplikat
+- Perubahan di sheet otomatis ikut ke dashboard (tidak perlu edit tile bolak-balik)
+
+**KPI**
+- Kartu KPI dengan nilai utama (total / periode terakhir / periode pilihan), pembanding (periode sebelumnya / tahun lalu), selisih atau persen, sparkline (garis / area / batang), dan target
+- Setiap elemen (judul, angka, keterangan, perbandingan) bisa diatur font, ukuran, warna, tebal, miring, dan rata
+- Kartu mengambang dengan ukuran sendiri, geser dan ubah ukuran dengan kursor
+- Penjelasan otomatis cara nilai dihitung, supaya angkanya jelas
+
+**Dashboard**
+- Mode **tiled** (grid 12 kolom) dan **mengambang** (bebas posisi, ukuran px, urutan tumpukan)
+- Gaya tile: warna, garis tepi, bayangan, sudut, jarak dalam, opasitas
+- Ukuran kanvas bebas, judul dan subjudul berformat
+- Export PNG, simpan dan buka proyek (JSON berisi data, sheet, dan dashboard)
+
+## Alur singkat
+1. Upload data (atau **Data contoh**).
+2. Di mode **Chart**, buat sheet: pilih kolom X dan Y, jenis chart, dan tampilan.
+3. Di mode **KPI**, buat kartu angka penting.
+4. Di mode **Dashboard**, tambahkan sheet, atur tata letak dan gaya, lalu download PNG.
 
 ## Menjalankan
 ```bash
@@ -27,10 +53,26 @@ npm run dev      # http://localhost:5173
 npm run build    # hasil di folder dist/
 ```
 
-Data contoh ada di `sample-data/data-penjualan.csv`.
+## Deploy (GitHub Pages)
+Push ke `main`. Workflow di `.github/workflows/deploy.yml` otomatis build dan deploy.  
+Pastikan **Settings → Pages → Source** diset ke **GitHub Actions**.
 
 ## Teknologi
-React, Vite, Apache ECharts, PapaParse.
+React 18, Vite, Apache ECharts, PapaParse. Tanpa backend.
+
+## Struktur
+```
+src/App.jsx      # seluruh aplikasi (data, chart, KPI, dashboard)
+src/styles.css
+sample-data/     # contoh CSV
+```
+
+## Catatan
+- Tanggal dengan format `dd/mm/yyyy` dibaca sebagai `mm/dd/yyyy` oleh browser. Gunakan `yyyy-mm-dd` untuk hasil aman.
+- Semua perhitungan dilakukan di browser, jadi data sangat besar (ratusan ribu baris) bisa terasa lambat.
 
 ## Rencana
-Upload Excel (.xlsx), warna per batang, dashboard multi-chart, pivot table.
+Upload `.xlsx`, warna per batang, klik chart untuk memfilter tile lain, filter global dashboard, autosave.
+
+## Lisensi
+MIT
